@@ -11,6 +11,7 @@ In Test 3 the teachers were GPT-6.1 Sol and Claude Opus 5.5. Their terms restric
 |---|---|---|---|---|---|
 | `gemma_regular` | Gemma 4 31B (FP8 on load) | vLLM on the college VM | off | free | Apache 2.0 |
 | `gemma_thinking` | Gemma 4 31B (FP8 on load) | vLLM on the college VM | on | free | Apache 2.0 |
+| `gemma_think_4k` | Gemma 4 31B (FP8 on load) | vLLM on the college VM | on, capped at 4,096 thinking tokens | free | Apache 2.0 |
 | `deepseek_v4_pro` | DeepSeek V4-Pro (1.6T total / 49B active, MoE) | DeepSeek API | on | $1.32 / $3.96 per 1M tokens in/out at peak, half off-peak (checked 21 Nov 2026) | MIT weights; API terms §4.2 allow distillation |
 
 - **Order:** both Gemma variants first (free). DeepSeek runs only if neither Gemma variant qualifies.

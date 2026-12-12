@@ -61,6 +61,16 @@ GEMMA_THINKING = replace(
     reasoning="on",
     extra_body={"chat_template_kwargs": {"enable_thinking": True}},
 )
+
+GEMMA_THINK_4K = replace(
+    GEMMA_THINKING,
+    id="gemma_think_4k",
+    reasoning="on-4k",
+    extra_body={"chat_template_kwargs": {"enable_thinking": True}, "thinking_token_budget": 4096},
+)
+
+
+
 DEEPSEEK_V4_PRO = Teacher(
     id="deepseek_v4_pro",
     provider="deepseek",
