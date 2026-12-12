@@ -86,7 +86,8 @@ DEEPSEEK_V4_PRO = Teacher(
     timeout_seconds=900,
     price=Price(1.32, 3.96),  # peak price, checked 21 Nov 2026
 )
-TEACHERS = {teacher.id: teacher for teacher in (GEMMA_REGULAR, GEMMA_THINKING, DEEPSEEK_V4_PRO)}
+
+TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DEEPSEEK_V4_PRO)}
 
 CHATBOT = Role("openai", "gpt-6.1-terra", "low", 4000)
 JUDGE = Role("anthropic", "claude-sonnet-5-5", "medium", 8000)
