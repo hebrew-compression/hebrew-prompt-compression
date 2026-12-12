@@ -46,17 +46,14 @@ Hebrew costs about **1.5× more tokens than English** on current LLM tokenizers.
 
 A compressor that runs locally between a chatbot backend and the LLM API, and shortens each request before it is sent:
 
-```
-chat history + retrieved docs ──► [ Hebrew compressor ] ──► shorter prompt ──► LLM API
-                                     │
-                                     ├─ splits words into morphemes (ו + ה + לקוח)
-                                     ├─ keeps or drops each unit (small Hebrew BERT)
-                                     └─ always keeps numbers, dates, names, negations
-```
+<p align="center">
+  <img src="assets/flow_diagram.png" alt="Flow: customer message, chatbot builds the request, Hebrew compressor trims it, LLM answers" width="860" />
+</p>
 
 - **Deletion only:** the compressor never rewrites, so it cannot invent facts.
 - **Morpheme-level:** Hebrew prefixes (ו ה ש ב ל כ מ) are separate units, which word-level tools can't handle.
 - **Distilled:** a strong LLM "teacher" compresses many examples; a small student model learns to copy its decisions and runs in milliseconds, with no LLM call.
+- **Local and private:** the compressor runs on your own servers, so no data leaves your infrastructure before the request goes to your LLM provider.
 
 
 ## License
