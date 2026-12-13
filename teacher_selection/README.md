@@ -15,8 +15,12 @@ In Test 3 the teachers were GPT-6.1 Sol and Claude Opus 5.5. Their terms restric
 | `gemma_think_4k` | Gemma 4 31B (FP8 on load) | vLLM on the college VM | on, capped at 4,096 thinking tokens | free | Apache 2.0 | ❌ 19/48 failed, 15 cut-off calls (thinking spills into the answer); keep 0.60; 2.73 attempts; run past the stop rule, for the record |
 | `dictalm_thinking` | DictaLM 3.0 24B Thinking (Dicta, Israel; built on Mistral-Small-3.1; FP8 on load) | vLLM on the college VM | always on, uncapped; 12,288-token limit per request (same as Gemma) | free | Apache 2.0 | ❌ Stopped after the 3-case trial: all 3 hit the 12,288-token limit |
 | `dictalm_think_4k` | DictaLM 3.0 24B Thinking (FP8 on load) | vLLM on the college VM | always on, capped at 4,096 thinking tokens | free | Apache 2.0 | ❌ 3-case trial: keep 0.997 vs target 0.5 (outputs ≈ the full text); 1/3 failed, 2 length misses, 3 attempts per case; 1 cut-off; ~5 min per case. Not run on 48 |
+| `deepseek_flash_no_think` | DeepSeek V4.1-Flash (size not published [verify]) | DeepSeek API | off | $0.30 / $1.20 per 1M tokens in/out at peak, half off-peak (checked 13 Dec 2026) | API terms §4.2 allow distillation; weights licence [verify] | ⏳ next |
+| `deepseek_flash_think_low` | DeepSeek V4.1-Flash | DeepSeek API | on, low effort | same as above | same as above | ⏳ next |
 | `deepseek_v4_pro_no_think` | DeepSeek V4-Pro (1.6T total / 49B active, MoE) | DeepSeek API | off | $1.32 / $3.96 per 1M tokens in/out at peak, half off-peak (checked 13 Dec 2026) | MIT weights; API terms §4.2 allow distillation | ⏳ next |
 | `deepseek_v4_pro_think_low` | DeepSeek V4-Pro (1.6T total / 49B active, MoE) | DeepSeek API | on, low effort | same as above | same as above | ⏳ next |
+
+13 Dec 2026, before any DeepSeek call: test in order of projected 10K cost; choose the cheapest that passes the rule.
 
 13 Dec 2026, before any DeepSeek call: test in order of projected 10K cost; choose the cheapest that passes the rule.
 
