@@ -116,6 +116,13 @@ DEEPSEEK_FLASH_THINK_LOW = replace(
     price=Price(0.30, 1.20),
 )
 
+DEEPSEEK_FLASH_THINK_HIGH = replace(
+    DEEPSEEK_FLASH_THINK_LOW,
+    id="deepseek_flash_think_high",
+    reasoning="high",
+    reasoning_effort="high",
+    max_output_tokens=64_000,
+)
 
 DICTALM_THINKING = replace(
     GEMMA_REGULAR,
@@ -133,7 +140,7 @@ DICTALM_THINK_4K = replace(
     max_workers=7,
 )
 
-TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DICTALM_THINKING, DICTALM_THINK_4K, DEEPSEEK_V4_PRO, DEEPSEEK_V4_PRO_NO_THINK, DEEPSEEK_V4_PRO_THINK_LOW, DEEPSEEK_FLASH_NO_THINK, DEEPSEEK_FLASH_THINK_LOW)}
+TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DICTALM_THINKING, DICTALM_THINK_4K, DEEPSEEK_V4_PRO, DEEPSEEK_V4_PRO_NO_THINK, DEEPSEEK_V4_PRO_THINK_LOW, DEEPSEEK_FLASH_NO_THINK, DEEPSEEK_FLASH_THINK_LOW, DEEPSEEK_FLASH_THINK_HIGH)}
 
 CHATBOT = Role("openai", "gpt-6.1-terra", "low", 4000)
 JUDGE = Role("anthropic", "claude-sonnet-5-5", "medium", 8000)
@@ -147,6 +154,7 @@ DEFAULT_OUTPUT_TOKENS = {
     "deepseek_v4_pro_think_low": 5000,
     "deepseek_flash_no_think": 1500,
     "deepseek_flash_think_low": 5000,
+    "deepseek_flash_think_high": 30000,
     "chatbot": 800,
     "judge": 1500,
 }
