@@ -7,13 +7,15 @@ In Test 3 the teachers were GPT-6.1 Sol and Claude Opus 5.5. Their terms restric
 
 ## Candidates
 
+## Candidates
+
 | ID | Model | Runs on | Thinking | Cost | License | Verdict (12–13 Dec 2026) |
 |---|---|---|---|---|---|---|
 | `gemma_regular` | Gemma 4 31B (FP8 on load) | vLLM on the college VM | off | free | Apache 2.0 | ❌ 14/48 failed (bar ≤ 2); keep 0.60; 2.35 attempts per case |
 | `gemma_thinking` | Gemma 4 31B (FP8 on load) | vLLM on the college VM | on | free | Apache 2.0 | ❌ Stopped after the 3-case trial: all 3 hit the 12,288-token limit (10.5K–11.5K output tokens) |
 | `gemma_think_4k` | Gemma 4 31B (FP8 on load) | vLLM on the college VM | on, capped at 4,096 thinking tokens | free | Apache 2.0 | ❌ 19/48 failed, 15 cut-off calls (thinking spills into the answer); keep 0.60; 2.73 attempts; run past the stop rule, for the record |
-| `dictalm_thinking` | DictaLM 3.0 24B Thinking (Dicta, Israel; built on Mistral-Small-3.1; FP8 on load) | vLLM on the college VM | always on | free | Apache 2.0 | ⏳ next on the VM |
-| `dictalm_no_think` | DictaLM 3.0 24B Thinking (FP8 on load) | vLLM on the college VM | off, through the chat template | free | Apache 2.0 | ⏳ runs only if the chat template has an `enable_thinking` switch (checked on the VM first) |
+| `dictalm_thinking` | DictaLM 3.0 24B Thinking (Dicta, Israel; built on Mistral-Small-3.1; FP8 on load) | vLLM on the college VM | always on, uncapped; 12,288-token limit per request (same as Gemma) | free | Apache 2.0 | ❌ Stopped after the 3-case trial: all 3 hit the 12,288-token limit |
+| `dictalm_think_4k` | DictaLM 3.0 24B Thinking (FP8 on load) | vLLM on the college VM | always on, capped at 4,096 thinking tokens | free | Apache 2.0 | ❌ 3-case trial: keep 0.997 vs target 0.5 (outputs ≈ the full text); 1/3 failed, 2 length misses, 3 attempts per case; 1 cut-off; ~5 min per case. Not run on 48 |
 | `deepseek_v4_pro` | DeepSeek V4-Pro (1.6T total / 49B active, MoE) | DeepSeek API | on | $1.32 / $3.96 per 1M tokens in/out at peak, half off-peak (checked 11 Dec 2026) | MIT weights; API terms §4.2 allow distillation | ⏳ next |
 
 - **Order:** both Gemma variants first (free). DeepSeek runs only if neither Gemma variant qualifies.
@@ -47,6 +49,7 @@ In Test 3 the teachers were GPT-6.1 Sol and Claude Opus 5.5. Their terms restric
 - **Choosing between Gemma variants:** a variant wins if it is ≥ 5 points better. Under 5 points it is a tie (48 cases give about ±2–4 points of noise); then compare failures, cut-offs, facts kept and Q2 (negations and conditions).
 - **Gemma vs DeepSeek:** if both qualify, use Gemma (clean provenance, free, runs on our GPU). If only DeepSeek qualifies, use it, disclose where the labels came from, and keep the teacher pluggable. If neither qualifies, try the fallbacks.
 - **gemma_think_4k (added 12 Dec 2026, before its trial):** uncapped thinking hit the 12,288-token limit on 3/3 trial cases, so thinking is capped at 4,096 tokens (vLLM `thinking_token_budget`), the most that still fits 2 requests in parallel. Same rule as the others. Stop if its 3-case trial breaks the rule as often as gemma_regular did.
+13 Dec 2026, before the dictalm_think_4k trial: replies are read from the text after the last </think>, if present. This applies to every teacher (no effect when the marker is absent). Reason: when the thinking cap is hit, DictaLM continues reasoning in the answer and closes it with </think> (curl test, 13 Dec).
 
 ## What we measure
 - Tokens saved (%)

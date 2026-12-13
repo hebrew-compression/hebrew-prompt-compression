@@ -56,10 +56,9 @@ class ChatCompletionsProvider:
             self._model_reported = True
             print(f"{self.name}: serving model {response.model}")
         choice, usage = response.choices[0], response.usage
+        text = strip_spilled_thinking(choice.message.content or "")
         error = finish_error(choice.finish_reason)
-        return Reply(
-            choice.message.content or "", usage.prompt_tokens, usage.completion_tokens, error
-        )
+        return Reply(text, usage.prompt_tokens, usage.completion_tokens, error)
 
     def is_retryable(self, error: Exception) -> bool:
         """True for 429, 5xx and connection errors."""
@@ -68,6 +67,17 @@ class ChatCompletionsProvider:
     def is_billing_error(self, error: Exception) -> bool:
         """True when the account is out of credit."""
         return mentions_billing(error, openai.APIStatusError)
+
+
+def strip_spilled_thinking(text: str) -> str:
+    """Keep only the text after the last </think>; unchanged when there is none.
+
+    When a thinking cap is hit, DictaLM keeps reasoning in the answer and closes it
+    with </think> (curl test, 13 Dec 2026).
+    """
+    if "</think>" in text:
+        return text.rsplit("</think>", 1)[1].lstrip()
+    return text
 
 
 def finish_error(reason: str) -> str:

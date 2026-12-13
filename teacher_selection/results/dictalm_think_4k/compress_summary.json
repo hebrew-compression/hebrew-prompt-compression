@@ -1,0 +1,24 @@
+{
+  "cases": 3,
+  "failed": 1,
+  "length_misses": 2,
+  "mean_actual_keep": 0.997,
+  "mean_attempts": 3,
+  "cases_run": 3,
+  "new_calls": 9,
+  "cached_calls": 0,
+  "minutes": 15.156,
+  "minutes_per_case": 5.052,
+  "usage": [
+    {
+      "role": "dictalm_think_4k",
+      "model": "dicta-il/DictaLM-3.0-24B-Thinking",
+      "calls": 9,
+      "cost_usd": 0.0,
+      "mean_output_tokens": 5350,
+      "max_output_tokens": 11422,
+      "output_limit": 10000,
+      "cut_off": 1
+    }
+  ]
+}

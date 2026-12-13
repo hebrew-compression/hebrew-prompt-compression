@@ -95,6 +95,14 @@ DICTALM_THINKING = replace(
     extra_body={},   # drop Gemma's enable_thinking flag; DictaLM always thinks
 )
 
+DICTALM_THINK_4K = replace(
+    DICTALM_THINKING,
+    id="dictalm_think_4k",
+    reasoning="on-4k",
+    extra_body={"thinking_token_budget": 4096},
+    max_workers=7,
+)
+
 DICTALM_NO_THINK = replace(
     DICTALM_THINKING,
     id="dictalm_no_think",
@@ -102,7 +110,7 @@ DICTALM_NO_THINK = replace(
     extra_body={"chat_template_kwargs": {"enable_thinking": False}},
 )
 
-TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DICTALM_THINKING, DICTALM_NO_THINK, DEEPSEEK_V4_PRO)}
+TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DICTALM_THINKING, DICTALM_THINK_4K, DEEPSEEK_V4_PRO)}
 
 CHATBOT = Role("openai", "gpt-6.1-terra", "low", 4000)
 JUDGE = Role("anthropic", "claude-sonnet-5-5", "medium", 8000)
