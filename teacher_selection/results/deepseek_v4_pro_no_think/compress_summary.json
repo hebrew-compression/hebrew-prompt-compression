@@ -1,0 +1,24 @@
+{
+  "cases": 3,
+  "failed": 0,
+  "length_misses": 3,
+  "mean_actual_keep": 0.982,
+  "mean_attempts": 3,
+  "cases_run": 3,
+  "new_calls": 9,
+  "cached_calls": 0,
+  "minutes": 0.845,
+  "minutes_per_case": 0.282,
+  "usage": [
+    {
+      "role": "deepseek_v4_pro_no_think",
+      "model": "deepseek-v4-pro",
+      "calls": 9,
+      "cost_usd": 0.0559,
+      "mean_output_tokens": 1148,
+      "max_output_tokens": 1671,
+      "output_limit": 32000,
+      "cut_off": 0
+    }
+  ]
+}
