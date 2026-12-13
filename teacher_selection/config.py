@@ -84,7 +84,22 @@ DEEPSEEK_V4_PRO = Teacher(
     max_output_tokens=32_000,  # [verify] DeepSeek's max output
     max_workers=4,
     timeout_seconds=900,
-    price=Price(1.32, 3.96),  # peak price, checked 21 Nov 2026
+    price=Price(1.32, 3.96),  # peak price, checked 13 Dec 2026
+)
+
+DEEPSEEK_V4_PRO_NO_THINK = replace(
+    DEEPSEEK_V4_PRO,
+    id="deepseek_v4_pro_no_think",
+    reasoning="off",
+    extra_body={"thinking": {"type": "disabled"}},
+    reasoning_effort=None,
+)
+
+DEEPSEEK_V4_PRO_THINK_LOW = replace(
+    DEEPSEEK_V4_PRO,
+    id="deepseek_v4_pro_think_low",
+    reasoning="low",
+    reasoning_effort="low",
 )
 
 DICTALM_THINKING = replace(
@@ -103,21 +118,21 @@ DICTALM_THINK_4K = replace(
     max_workers=7,
 )
 
-DICTALM_NO_THINK = replace(
-    DICTALM_THINKING,
-    id="dictalm_no_think",
-    reasoning="off",
-    extra_body={"chat_template_kwargs": {"enable_thinking": False}},
-)
-
-TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DICTALM_THINKING, DICTALM_THINK_4K, DEEPSEEK_V4_PRO)}
+TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DICTALM_THINKING, DICTALM_THINK_4K, DEEPSEEK_V4_PRO, DEEPSEEK_V4_PRO_NO_THINK, DEEPSEEK_V4_PRO_THINK_LOW)}
 
 CHATBOT = Role("openai", "gpt-6.1-terra", "low", 4000)
 JUDGE = Role("anthropic", "claude-sonnet-5-5", "medium", 8000)
 EVAL_PRICES = {"gpt-6.1-terra": Price(1.0, 5.0), "claude-sonnet-5-5": Price(2.0, 10.0)}
 
 BUDGET_CAPS = {"openai": 3.0, "anthropic": 3.0, "deepseek": 8.0}
-DEFAULT_OUTPUT_TOKENS = {"deepseek_v4_pro": 8000, "chatbot": 800, "judge": 1500}
+
+DEFAULT_OUTPUT_TOKENS = {
+    "deepseek_v4_pro": 8000,
+    "deepseek_v4_pro_no_think": 1500,
+    "deepseek_v4_pro_think_low": 5000,
+    "chatbot": 800,
+    "judge": 1500,
+}
 
 # The README's decision rule, in percent; set before running.
 ACCURACY_BAR = 92
