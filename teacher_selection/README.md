@@ -12,6 +12,8 @@ In Test 3 the teachers were GPT-6.1 Sol and Claude Opus 5.5. Their terms restric
 | `gemma_regular` | Gemma 4 31B (FP8 on load) | vLLM on the college VM | off | free | Apache 2.0 | ❌ 14/48 failed (bar ≤ 2); keep 0.60; 2.35 attempts per case |
 | `gemma_thinking` | Gemma 4 31B (FP8 on load) | vLLM on the college VM | on | free | Apache 2.0 | ❌ Stopped after the 3-case trial: all 3 hit the 12,288-token limit (10.5K–11.5K output tokens) |
 | `gemma_think_4k` | Gemma 4 31B (FP8 on load) | vLLM on the college VM | on, capped at 4,096 thinking tokens | free | Apache 2.0 | ❌ 19/48 failed, 15 cut-off calls (thinking spills into the answer); keep 0.60; 2.73 attempts; run past the stop rule, for the record |
+| `dictalm_thinking` | DictaLM 3.0 24B Thinking (Dicta, Israel; built on Mistral-Small-3.1; FP8 on load) | vLLM on the college VM | always on | free | Apache 2.0 | ⏳ next on the VM |
+| `dictalm_no_think` | DictaLM 3.0 24B Thinking (FP8 on load) | vLLM on the college VM | off, through the chat template | free | Apache 2.0 | ⏳ runs only if the chat template has an `enable_thinking` switch (checked on the VM first) |
 | `deepseek_v4_pro` | DeepSeek V4-Pro (1.6T total / 49B active, MoE) | DeepSeek API | on | $1.32 / $3.96 per 1M tokens in/out at peak, half off-peak (checked 11 Dec 2026) | MIT weights; API terms §4.2 allow distillation | ⏳ next |
 
 - **Order:** both Gemma variants first (free). DeepSeek runs only if neither Gemma variant qualifies.

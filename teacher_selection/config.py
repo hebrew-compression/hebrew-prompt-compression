@@ -87,7 +87,22 @@ DEEPSEEK_V4_PRO = Teacher(
     price=Price(1.32, 3.96),  # peak price, checked 21 Nov 2026
 )
 
-TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DEEPSEEK_V4_PRO)}
+DICTALM_THINKING = replace(
+    GEMMA_REGULAR,
+    id="dictalm_thinking",
+    model="dicta-il/DictaLM-3.0-24B-Thinking",
+    reasoning="on",
+    extra_body={},   # drop Gemma's enable_thinking flag; DictaLM always thinks
+)
+
+DICTALM_NO_THINK = replace(
+    DICTALM_THINKING,
+    id="dictalm_no_think",
+    reasoning="off",
+    extra_body={"chat_template_kwargs": {"enable_thinking": False}},
+)
+
+TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DICTALM_THINKING, DICTALM_NO_THINK, DEEPSEEK_V4_PRO)}
 
 CHATBOT = Role("openai", "gpt-6.1-terra", "low", 4000)
 JUDGE = Role("anthropic", "claude-sonnet-5-5", "medium", 8000)
