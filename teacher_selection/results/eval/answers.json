@@ -1726,5 +1726,437 @@
   ],
   "json_failed": false,
   "input_sha": "dfb3bf241a8c18e0"
+ },
+ "ins_01|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "עד 12 ימים.",
+   "90 ש״ח ליום, עד 7 ימים.",
+   "ב-2 בנובמבר."
+  ],
+  "json_failed": false,
+  "input_sha": "190d1e35b55a3cc5"
+ },
+ "ins_02|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "150 ש״ח לטיפול.",
+   "לא.",
+   "280 ש״ח לכל טיפול."
+  ],
+  "json_failed": false,
+  "input_sha": "f23cbd9b3bd0da38"
+ },
+ "ins_03|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "עד 600 ש״ח, בכפוף להצגת חשבונית מס ודוח בעל המקצוע.",
+   "לא, הוא רשאי להגיש את התביעה לחברת הביטוח שלו.",
+   "5,000 ש״ח."
+  ],
+  "json_failed": false,
+  "input_sha": "498a037640523a8e"
+ },
+ "ins_04|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "11 דולר ליום.",
+   "לא, לא ניתן להוסיף את הכיסוי בחו״ל.",
+   "20 בדצמבר."
+  ],
+  "json_failed": false,
+  "input_sha": "d94ac11067a98b08"
+ },
+ "ins_05|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "3 ימי עסקים לאחר קבלת ההודעה.",
+   "לא, לפוליסה אין ערך פדיון.",
+   "186 ש״ח."
+  ],
+  "json_failed": false,
+  "input_sha": "9c7524529515a499"
+ },
+ "ins_06|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 10 ימי עסקים ממועד הפנייה.",
+   "לא, לא ינוכו דמי טיפול.",
+   "ב־4 בנובמבר."
+  ],
+  "json_failed": false,
+  "input_sha": "84b19e76f9980e18"
+ },
+ "ins_07|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "3,500 ש״ח.",
+   "לא, נזק לרכב לא יכוסה.",
+   "3,840 ש״ח לשנה."
+  ],
+  "json_failed": false,
+  "input_sha": "a30a3b1c225985ee"
+ },
+ "ins_08|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "עד 8 מגה־בייט לקובץ.",
+   "רק אם המעבדה מורשית מטעם החברה; לא צוין אם היא מורשית.",
+   "77340"
+  ],
+  "json_failed": false,
+  "input_sha": "6dfbaf383ffddf69"
+ },
+ "tel_01|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "400 ש״ח לחודש.",
+   "לא, החיוב לא יבוטל אם נשלחה הודעת ניצול.",
+   "מ־3 עד 10 באוקטובר."
+  ],
+  "json_failed": false,
+  "input_sha": "45836cd4c8a95dd5"
+ },
+ "tel_02|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "149 ש״ח.",
+   "כאשר הבדיקה בוצעה בכבל.",
+   "15 ש״ח בחודש."
+  ],
+  "json_failed": false,
+  "input_sha": "057e282b8ccfa556"
+ },
+ "tel_03|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "הנחה של 5% מהיתרה.",
+   "לא, התשלומים ימשיכו להיגבות במועדיהם.",
+   "ב-1 בדצמבר."
+  ],
+  "json_failed": false,
+  "input_sha": "3d7ed8d1848d7b8b"
+ },
+ "tel_04|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "עד 31 באוקטובר.",
+   "יועבר למסלול חופשי 59.",
+   "בן 27."
+  ],
+  "json_failed": false,
+  "input_sha": "f7dee62e721151b2"
+ },
+ "tel_05|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "169 ש״ח לחודש.",
+   "לא, השירות יופסק במעבר.",
+   "6GB."
+  ],
+  "json_failed": false,
+  "input_sha": "031a354daf358758"
+ },
+ "tel_06|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "תוך 15 דקות באפליקציה, לאחר אימות זהות ושחרור החסימה.",
+   "לא, אין זיכוי על ימי החסימה.",
+   "14:10"
+  ],
+  "json_failed": false,
+  "input_sha": "7eafa408c5dc9665"
+ },
+ "tel_07|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "189 ש״ח לחודש למשך 12 חודשים.",
+   "המחיר החדש לא יחול עד שיחלפו 21 יום מהודעה תקינה.",
+   "באוגוסט."
+  ],
+  "json_failed": false,
+  "input_sha": "c0d1dd0997fac44a"
+ },
+ "tel_08|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "200 ש״ח לכל אירוע.",
+   "לא, הפיצוי אינו כולל אובדן הכנסות.",
+   "ב-10 בנובמבר."
+  ],
+  "json_failed": false,
+  "input_sha": "c818a4dcce6013b8"
+ },
+ "bank_01|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 5 ימי עסקים.",
+   "לא, אין צורך בהודעה נפרדת.",
+   "28 באוקטובר."
+  ],
+  "json_failed": false,
+  "input_sha": "d868236f705d78e2"
+ },
+ "bank_02|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "לפחות 30 יום מראש.",
+   "לא, למעט עמלת תפעול של 60 ש״ח.",
+   "600,000 ש״ח."
+  ],
+  "json_failed": false,
+  "input_sha": "c915a35f309e5612"
+ },
+ "bank_03|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "עד 15,000 ש״ח, בכפוף לאישור מנהל הסניף.",
+   "כן, אם הוגדרו לפני ההעברה.",
+   "85,000 ש״ח."
+  ],
+  "json_failed": false,
+  "input_sha": "9927a56576f7827c"
+ },
+ "bank_04|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "45 ש״ח",
+   "לא, עמלת הבנק אינה כוללת עמלות בנקים מתווכים.",
+   "2,000 יורו"
+  ],
+  "json_failed": false,
+  "input_sha": "81250bf1b5160069"
+ },
+ "bank_05|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 7 ימי עסקים, בתנאי שאין חובות פתוחים.",
+   "את קרן הפיקדון בלבד, 40,000 ש״ח, ללא ריבית וללא עמלת שבירה.",
+   "10 צ׳קים."
+  ],
+  "json_failed": false,
+  "input_sha": "11064ff5aa9ce7c8"
+ },
+ "bank_06|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "5,000 ש״ח ביום.",
+   "לא מצוין אם הכרטיס נחסם.",
+   "עד 18:00."
+  ],
+  "json_failed": false,
+  "input_sha": "9f447605236ecee1"
+ },
+ "bank_07|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "5 ש״ח לחודש.",
+   "לא.",
+   "5 פעולות בחודש."
+  ],
+  "json_failed": false,
+  "input_sha": "f27593de603cfc8d"
+ },
+ "bank_08|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 2 ימי עסקים מקבלת המסמכים.",
+   "לא, ביטול לפני העמדת ההלוואה אינו כרוך בתשלום.",
+   "20931"
+  ],
+  "json_failed": false,
+  "input_sha": "aa83f8d502e822a4"
+ },
+ "health_01|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "45 ש״ח.",
+   "אם חלפו לפחות 6 חודשים מהבדיקה הקודמת.",
+   "במרץ השנה."
+  ],
+  "json_failed": false,
+  "input_sha": "32dd31e66585bc57"
+ },
+ "health_02|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 2 ימי עסקים.",
+   "כאשר הבדיקה מתבצעת באחד ממכוני הרשת המועדפת.",
+   "ב-19 בנובמבר."
+  ],
+  "json_failed": false,
+  "input_sha": "db8b1eae95df5afc"
+ },
+ "health_03|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "168 ש״ח לחודש.",
+   "אישור רציפות על הביטוח המשלים בקופה הקודמת.",
+   "12 באוקטובר."
+  ],
+  "json_failed": false,
+  "input_sha": "f910120df2a78b4f"
+ },
+ "health_04|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "17 ש״ח לכל מרשם, או 10% ממחיר התרופה, הגבוה מביניהם.",
+   "לא, הוא ישלם מחיר מלא.",
+   "2 תרופות."
+  ],
+  "json_failed": false,
+  "input_sha": "9bebdacd3ea08b67"
+ },
+ "health_05|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "ב-1 לחודש שלאחר הבקשה, לאחר אימות זהות.",
+   "לא, דמי החבר לא יוחזרו.",
+   "אליה ויונתן."
+  ],
+  "json_failed": false,
+  "input_sha": "f91a0e3da52dbc0c"
+ },
+ "health_06|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "עד 22:00.",
+   "לא. תור לרופאה לפי בחירת המטופל תלוי בזמינותה.",
+   "מ-08:30."
+  ],
+  "json_failed": false,
+  "input_sha": "2cc4d05edbc14d9d"
+ },
+ "health_07|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "55 ש״ח לחודש.",
+   "אם אישור השירות הומצא בתוך 60 יום ממועד השינוי.",
+   "בתחילת אוקטובר."
+  ],
+  "json_failed": false,
+  "input_sha": "e938ca15a300e036"
+ },
+ "health_08|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 14 ימי עסקים מאישור התיק בבדיקה הרפואית.",
+   "אם הרופא קבע בכתב שנדרש ליווי, ועד 3,000 ש״ח.",
+   "58402"
+  ],
+  "json_failed": false,
+  "input_sha": "a04adce529819bd8"
+ },
+ "shop_01|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 7 ימי עסקים.",
+   "הטקסט לא מפרט מקרים שבהם לא יינתן החזר.",
+   "660417"
+  ],
+  "json_failed": false,
+  "input_sha": "3bb39bed34da9820"
+ },
+ "shop_02|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "10% מסכום הזיכוי, בכפוף לאישור מסירה.",
+   "כשההחזרה בוצעה באמצעות נקודת איסוף הרשת.",
+   "ב-24 באוקטובר."
+  ],
+  "json_failed": false,
+  "input_sha": "2a754a5b1e710fc9"
+ },
+ "shop_03|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 48 שעות ממועד המסירה, בצירוף תמונות.",
+   "לא, אם הקרע הוא פגם נסתר שלא ניתן היה להבחין בו בעת המסירה.",
+   "6,490 ש״ח."
+  ],
+  "json_failed": false,
+  "input_sha": "fe60f2b28cef2e86"
+ },
+ "shop_04|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "29 ש״ח.",
+   "לא, ההטבה אינה חלה על אילת.",
+   "160 ש״ח."
+  ],
+  "json_failed": false,
+  "input_sha": "21988083b79ce470"
+ },
+ "shop_05|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "100 ש״ח.",
+   "לא יינתן זיכוי מלא.",
+   "3 תשלומים."
+  ],
+  "json_failed": false,
+  "input_sha": "48ae33731c2236ae"
+ },
+ "shop_06|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "200 ש״ח לפחות, ללא משלוח ולאחר ניכוי מוצרים במבצע.",
+   "רק אם סכום הסל ללא מוצרי המבצע עולה על 200 ש״ח.",
+   "180 ש״ח."
+  ],
+  "json_failed": false,
+  "input_sha": "e670dd86c3060e70"
+ },
+ "shop_07|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "199 ש״ח לשנה.",
+   "אם הביטול בתוך 30 יום מהחידוש ולא השתמשה בהטבות מאז, או אם לא נשלחה תזכורת והביטול בתוך 60 יום מהחידוש.",
+   "49 ש״ח."
+  ],
+  "json_failed": false,
+  "input_sha": "fb8ef401d2c425ca"
+ },
+ "shop_08|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "עד 2,000 ש״ח.",
+   "לא, משום שערך המוצר נמוך מ-2,000 ש״ח.",
+   "4471"
+  ],
+  "json_failed": false,
+  "input_sha": "793ebbad54b701ab"
+ },
+ "util_01|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 14 יום ממועד הפקת החשבון.",
+   "כזיכוי, ולא כהחזר כספי.",
+   "450 ש״ח."
+  ],
+  "json_failed": false,
+  "input_sha": "0a553494ca002ad7"
+ },
+ "util_02|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 4 שעות, ובלבד שהחידוש יהיה עד 18:00.",
+   "כאשר הודעות ההתראה לא נשלחו כנדרש.",
+   "870 ש״ח."
+  ],
+  "json_failed": false,
+  "input_sha": "c0ee3faeac617d2b"
+ },
+ "util_03|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 30 יום מסגירת החשבון, בניכוי חובות פתוחים.",
+   "לא. יש להגיש בקשה חדשה בצירוף ספח תעודת זהות.",
+   "ב-1 בדצמבר."
+  ],
+  "json_failed": false,
+  "input_sha": "01d2f19ef7f98570"
+ },
+ "util_04|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "30% על עד 3.5 מ״ק לחודש.",
+   "אם החשבון יועבר על שמו, בתנאי שהוא מתגורר בנכס דרך קבע ובהסכמת בתו בכתב.",
+   "מגיל 67."
+  ],
+  "json_failed": false,
+  "input_sha": "88a42c1d62062e8f"
+ },
+ "util_05|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "הנחה של 20% בין 23:00 ל-07:00.",
+   "בתחילת תקופת החיוב הבאה; אם הבקשה הוגשה בשלושת ימיה האחרונים, בתקופה שלאחריה.",
+   "לפני חודשיים, בספטמבר."
+  ],
+  "json_failed": false,
+  "input_sha": "e6a10e7443c52962"
+ },
+ "util_06|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "בתוך 5 ימי עסקים.",
+   "לפי נתונים מזיכרון המונה עם חידוש התקשורת. אם הנתונים אבדו, לפי ממוצע הצריכה ב-30 הימים שקדמו לתקלה.",
+   "מאז 11 בנובמבר."
+  ],
+  "json_failed": false,
+  "input_sha": "be3de079db30aae4"
+ },
+ "util_07|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "45 ש״ח למנויים.",
+   "כשהטכנאי יזם אותה ללא בקשת הלקוח וללא ליקוי.",
+   "לא צוין מתי הזמינה. ב־18 באוקטובר נגמר הגז."
+  ],
+  "json_failed": false,
+  "input_sha": "30d6008494c4bb15"
+ },
+ "util_08|he|deepseek_flash_think_high_v2|0.5": {
+  "answers": [
+   "140 קוט״ש לכל קילוואט לכל חודש עיכוב.",
+   "העודפים נצברים כזיכוי עד 24 חודשים; יתרה שלא נוצלה תשולם בתעריף מופחת.",
+   "ב־3 בספטמבר."
+  ],
+  "json_failed": false,
+  "input_sha": "2ebb86e4fac3c924"
  }
 }
