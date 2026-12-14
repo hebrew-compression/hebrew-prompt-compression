@@ -1294,5 +1294,437 @@
   ],
   "json_failed": false,
   "input_sha": "9a6f8c3b573c9240"
+ },
+ "ins_01|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   false
+  ],
+  "json_failed": false,
+  "input_sha": "48123269dba60210"
+ },
+ "ins_02|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "272f4e01a8c10294"
+ },
+ "ins_03|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "bf2af53910d58349"
+ },
+ "ins_04|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "f3be8e9c84cff480"
+ },
+ "ins_05|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   false
+  ],
+  "json_failed": false,
+  "input_sha": "e4aaee8f83541309"
+ },
+ "ins_06|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "ca4cc7fce8be7d7b"
+ },
+ "ins_07|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "0067b14e5979fd8d"
+ },
+ "ins_08|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "5562d77c5cacf44c"
+ },
+ "tel_01|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "1be4a555457b3d9a"
+ },
+ "tel_02|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "5ab84be85cca3660"
+ },
+ "tel_03|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "54155dbfca7d5fee"
+ },
+ "tel_04|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "ac10cf070bdbb28c"
+ },
+ "tel_05|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   false
+  ],
+  "json_failed": false,
+  "input_sha": "d7e36581aa3edd02"
+ },
+ "tel_06|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "90419697e728f946"
+ },
+ "tel_07|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "d9ddd7f4cccf725a"
+ },
+ "tel_08|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "d8c7f7b10d32a8ee"
+ },
+ "bank_01|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "cede46faa08d6ffa"
+ },
+ "bank_02|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "73170176be316559"
+ },
+ "bank_03|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "131a52e16e8c815b"
+ },
+ "bank_04|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "0805f84231e09ed3"
+ },
+ "bank_05|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   false,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "be5925702c22c684"
+ },
+ "bank_06|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   false,
+   false
+  ],
+  "json_failed": false,
+  "input_sha": "e197ee6614061737"
+ },
+ "bank_07|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "44c7e21d64add58a"
+ },
+ "bank_08|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "82f1ad691e117949"
+ },
+ "health_01|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "b982f0f2c417f0f5"
+ },
+ "health_02|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "b11981f4fdb1eecb"
+ },
+ "health_03|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "5ef0a54e2251b0d8"
+ },
+ "health_04|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   false
+  ],
+  "json_failed": false,
+  "input_sha": "96dc91a6b8a33308"
+ },
+ "health_05|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "24c87ff593d7fe04"
+ },
+ "health_06|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "77ab348475508ce5"
+ },
+ "health_07|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "e2ede1fd97df04a7"
+ },
+ "health_08|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "d1f37df23ca1acfe"
+ },
+ "shop_01|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "ff6f45be3184271a"
+ },
+ "shop_02|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "399f606db36b070a"
+ },
+ "shop_03|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "8bdb03cdf2e52065"
+ },
+ "shop_04|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "fbfc0ecc1defb57e"
+ },
+ "shop_05|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "be80760fb7163a69"
+ },
+ "shop_06|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "71b36dc5f73b779a"
+ },
+ "shop_07|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "6f8695d6a24dd019"
+ },
+ "shop_08|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "429d26b3e7ad7ca4"
+ },
+ "util_01|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   false,
+   true,
+   false
+  ],
+  "json_failed": false,
+  "input_sha": "b7af89563d39af0c"
+ },
+ "util_02|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "d20ca077ea85d76e"
+ },
+ "util_03|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   false
+  ],
+  "json_failed": false,
+  "input_sha": "f1f5ebe652742d68"
+ },
+ "util_04|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   false
+  ],
+  "json_failed": false,
+  "input_sha": "38f5d2ae94ddcc86"
+ },
+ "util_05|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   false
+  ],
+  "json_failed": false,
+  "input_sha": "57237b9f01a35ee1"
+ },
+ "util_06|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "043c8e6ad7c66631"
+ },
+ "util_07|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "3d8c0e67d3a45278"
+ },
+ "util_08|he|deepseek_flash_think_high_k54|0.54": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "ed265267af7bc264"
  }
 }
