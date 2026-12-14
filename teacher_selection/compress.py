@@ -15,7 +15,6 @@ from config import (
     DEFAULT_OUTPUT_TOKENS,
     FAKE,
     FAKE_DIR,
-    KEEP_RATE,
     LANGUAGE,
     RESULTS_DIR,
     SPEC_PATH,
@@ -128,7 +127,7 @@ def main() -> None:
         load_dotenv()
     prompts = load_prompts(SPEC_PATH)
     cases = load_cases(DATA_DIR, LANGUAGE, args.limit)
-    method = Method(LANGUAGE, teacher.id, KEEP_RATE)
+    method = Method(LANGUAGE, teacher.id, teacher.keep_rate)
     role = Role(teacher.provider, teacher.model, teacher.reasoning, teacher.max_output_tokens)
     roles = resolve_roles({teacher.id: role}, FAKE if args.fake else None, {FAKE: FAKE})
     client = build_client(teacher, args.fake)

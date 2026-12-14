@@ -135,7 +135,7 @@ def load_compressions(
         if not path.exists():
             sys.exit(f"{teacher}: no compressions.json at {path}; run compress.py first")
         store = JsonStore(path)
-        method = Method(LANGUAGE, teacher, KEEP_RATE)
+        method = Method(LANGUAGE, teacher, TEACHERS[teacher].keep_rate)  
         # A teacher stage that stopped early leaves a partial file, which score_rows would accept.
         missing = sum(record_key(case, method) not in store for case in cases)
         if missing:
@@ -399,7 +399,7 @@ def main() -> None:
         roles=resolve_roles(roles, FAKE if args.fake else None, {FAKE: FAKE}),
         prompts=load_prompts(SPEC_PATH),
         cases={LANGUAGE: cases},
-        methods=[ORIGINAL, *[Method(LANGUAGE, teacher, KEEP_RATE) for teacher in teachers]],
+        methods=[ORIGINAL, *[Method(LANGUAGE, t, TEACHERS[t].keep_rate) for t in teachers]],
         compressions=load_compressions(results_dir, teachers, cases),
     )
     teacher_stats = load_teacher_stats(results_dir, teachers)

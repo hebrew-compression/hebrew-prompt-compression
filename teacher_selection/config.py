@@ -37,6 +37,7 @@ class Teacher:
     max_workers: int
     timeout_seconds: float
     price: Price
+    keep_rate: float = KEEP_RATE #if not initalzed the keep rate is 0.5 
 
 
 GEMMA_REGULAR = Teacher(
@@ -140,7 +141,13 @@ DICTALM_THINK_4K = replace(
     max_workers=7,
 )
 
-TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DICTALM_THINKING, DICTALM_THINK_4K, DEEPSEEK_V4_PRO, DEEPSEEK_V4_PRO_NO_THINK, DEEPSEEK_V4_PRO_THINK_LOW, DEEPSEEK_FLASH_NO_THINK, DEEPSEEK_FLASH_THINK_LOW, DEEPSEEK_FLASH_THINK_HIGH)}
+DEEPSEEK_FLASH_THINK_HIGH_K54 = replace(
+    DEEPSEEK_FLASH_THINK_HIGH,
+    id="deepseek_flash_think_high_k54",
+    keep_rate=0.54,
+)
+
+TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DICTALM_THINKING, DICTALM_THINK_4K, DEEPSEEK_V4_PRO, DEEPSEEK_V4_PRO_NO_THINK, DEEPSEEK_V4_PRO_THINK_LOW, DEEPSEEK_FLASH_NO_THINK, DEEPSEEK_FLASH_THINK_LOW, DEEPSEEK_FLASH_THINK_HIGH,DEEPSEEK_FLASH_THINK_HIGH_K54)}
 
 CHATBOT = Role("openai", "gpt-6.1-terra", "low", 4000)
 JUDGE = Role("anthropic", "claude-sonnet-5-5", "medium", 8000)
@@ -155,6 +162,7 @@ DEFAULT_OUTPUT_TOKENS = {
     "deepseek_flash_no_think": 1500,
     "deepseek_flash_think_low": 5000,
     "deepseek_flash_think_high": 30000,
+    "deepseek_flash_think_high_k54": 30000,
     "chatbot": 800,
     "judge": 1500,
 }
