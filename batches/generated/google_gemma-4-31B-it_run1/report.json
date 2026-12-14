@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "model": "google/gemma-4-31B-it",
+    "run": 1,
+    "prompt_file": "batches/prompts/batch_prompt_v2.md",
+    "existing": [
+      "batches/feasibility/cases_he.json"
+    ],
+    "chunk_size": 5,
+    "ids": [
+      "ins_02",
+      "ins_04",
+      "ins_05",
+      "tel_06",
+      "tel_07",
+      "bank_01",
+      "bank_08",
+      "health_02",
+      "health_03",
+      "shop_04",
+      "shop_06",
+      "util_05",
+      "it_06",
+      "it_07",
+      "travel_03",
+      "travel_08"
+    ],
+    "limit": null,
+    "temperature": 0.7,
+    "seed": null,
+    "max_model_len": 12288,
+    "started_utc": "2026-12-06T19:26:26+00:00"
+  },
+  "complete": false,
+  "cases": 4,
+  "planned": 128,
+  "failed_ids": [
+    "ins_1_02",
+    "ins_1_04",
+    "ins_1_05",
+    "tel_1_06",
+    "tel_1_07",
+    "bank_1_01",
+    "health_1_02",
+    "health_1_03",
+    "shop_1_04",
+    "shop_1_06",
+    "util_1_05",
+    "it_1_06",
+    "it_1_07",
+    "travel_1_08"
+  ],
+  "stopped": null,
+  "warnings": {
+    "ins_1_01": [
+      "total has 194 words, position 1 targets ~220-275",
+      "history has 69 words, position 1 targets ~100-120"
+    ],
+    "ins_1_03": [
+      "total has 377 words, position 3 targets ~560-680",
+      "history has 248 words, position 3 targets ~390-450",
+      "doc has 129 words, position 3 targets ~180-230"
+    ],
+    "bank_1_08": [
+      "total has 410 words, position 8 targets ~580-680",
+      "history has 280 words, position 8 targets ~390-450",
+      "doc has 130 words, position 8 targets ~180-220"
+    ],
+    "travel_1_03": [
+      "total has 427 words, position 3 targets ~560-680",
+      "history has 295 words, position 3 targets ~390-450",
+      "doc has 132 words, position 3 targets ~180-230"
+    ]
+  }
+}

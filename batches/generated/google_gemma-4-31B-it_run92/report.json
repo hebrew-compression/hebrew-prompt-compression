@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "model": "google/gemma-4-31B-it",
+    "run": 92,
+    "prompt_file": "batches/prompts/batch_prompt_v2.md",
+    "existing": [
+      "batches/feasibility/cases_he.json"
+    ],
+    "chunk_size": 1,
+    "doc_boost": 1.3,
+    "thinking": false,
+    "ids": [
+      "ins_02",
+      "ins_04",
+      "ins_05",
+      "tel_06",
+      "tel_07",
+      "bank_01",
+      "bank_08",
+      "health_02",
+      "health_03",
+      "shop_04",
+      "shop_06",
+      "util_05",
+      "it_06",
+      "it_07",
+      "travel_03",
+      "travel_08"
+    ],
+    "limit": null,
+    "temperature": 0.7,
+    "seed": 7,
+    "max_model_len": 12288,
+    "started_utc": "2026-12-06T21:01:14+00:00"
+  },
+  "complete": false,
+  "cases": 11,
+  "planned": 128,
+  "failed_ids": [
+    "tel_92_06",
+    "tel_92_07",
+    "bank_92_01",
+    "shop_92_04",
+    "shop_92_06"
+  ],
+  "stopped": null,
+  "warnings": {
+    "ins_92_02": [
+      "total has 277 words, position 2 targets ~350-430",
+      "history has 136 words, position 2 targets ~190-220",
+      "doc has 141 words, position 2 targets ~170-210"
+    ],
+    "ins_92_04": [
+      "total has 172 words, position 4 targets ~210-250",
+      "history has 41 words, position 4 targets ~60-80"
+    ],
+    "ins_92_05": [
+      "total has 271 words, position 5 targets ~350-410",
+      "history has 131 words, position 5 targets ~180-200",
+      "doc has 140 words, position 5 targets ~160-190"
+    ],
+    "bank_92_08": [
+      "total has 498 words, position 8 targets ~580-680",
+      "history has 344 words, position 8 targets ~390-450",
+      "doc has 154 words, position 8 targets ~180-220"
+    ],
+    "health_92_02": [
+      "total has 311 words, position 2 targets ~350-430",
+      "history has 168 words, position 2 targets ~190-220",
+      "doc has 143 words, position 2 targets ~170-210"
+    ],
+    "health_92_03": [
+      "total has 398 words, position 3 targets ~560-680",
+      "history has 254 words, position 3 targets ~390-450",
+      "doc has 144 words, position 3 targets ~180-230"
+    ],
+    "util_92_05": [
+      "total has 251 words, position 5 targets ~350-410",
+      "history has 120 words, position 5 targets ~180-200",
+      "doc has 131 words, position 5 targets ~160-190"
+    ],
+    "it_92_06": [
+      "total has 199 words, position 6 targets ~230-270",
+      "history has 75 words, position 6 targets ~95-110"
+    ],
+    "it_92_07": [
+      "total has 318 words, position 7 targets ~360-410",
+      "doc has 131 words, position 7 targets ~150-180"
+    ],
+    "travel_92_03": [
+      "total has 499 words, position 3 targets ~560-680",
+      "history has 349 words, position 3 targets ~390-450",
+      "doc has 150 words, position 3 targets ~180-230"
+    ],
+    "travel_92_08": [
+      "total has 476 words, position 8 targets ~580-680",
+      "history has 317 words, position 8 targets ~390-450",
+      "doc has 159 words, position 8 targets ~180-220"
+    ]
+  }
+}

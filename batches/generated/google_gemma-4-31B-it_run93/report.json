@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "model": "google/gemma-4-31B-it",
+    "run": 93,
+    "prompt_file": "batches/prompts/batch_prompt_v2.md",
+    "existing": [
+      "batches/feasibility/cases_he.json"
+    ],
+    "chunk_size": 1,
+    "doc_boost": 1.3,
+    "thinking": true,
+    "ids": [
+      "ins_02",
+      "ins_04",
+      "ins_05",
+      "tel_06",
+      "tel_07",
+      "bank_01",
+      "bank_08",
+      "health_02",
+      "health_03",
+      "shop_04",
+      "shop_06",
+      "util_05",
+      "it_06",
+      "it_07",
+      "travel_03",
+      "travel_08"
+    ],
+    "limit": null,
+    "temperature": 0.7,
+    "seed": 7,
+    "max_model_len": 12288,
+    "started_utc": "2026-12-06T21:36:26+00:00"
+  },
+  "complete": false,
+  "cases": 10,
+  "planned": 128,
+  "failed_ids": [
+    "ins_93_04",
+    "bank_93_08",
+    "health_93_02",
+    "health_93_03",
+    "shop_93_04",
+    "shop_93_06"
+  ],
+  "stopped": null,
+  "warnings": {
+    "it_93_06": [
+      "doc has 178 words, position 6 targets ~130-160"
+    ],
+    "travel_93_08": [
+      "history has 338 words, position 8 targets ~390-450"
+    ]
+  }
+}
