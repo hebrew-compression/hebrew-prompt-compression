@@ -44,6 +44,17 @@ from hebrew_token_tax.test3 import (
 
 MS_PER_MINUTE = 60_000
 
+RULE_ANCHOR = "Never delete numbers, dates, names, negations or conditions."
+
+def with_extra_rule(prompts: dict[str, str], teacher: Teacher) -> dict[str, str]:
+    """Creates a copy of the prompts dict with the teacher's extra rule after RULE_ANCHOR"""
+    if not teacher.extra_rule:
+        return prompts
+    key = f"teacher_{LANGUAGE}"
+    template = prompts[key]
+    if template.count(RULE_ANCHOR) != 1:
+        sys.exit("RULE_ANCHOR not found exactly once in the teacher prompt")
+    return {**prompts, key: template.replace(RULE_ANCHOR, f"{RULE_ANCHOR}\n{teacher.extra_rule}")}
 
 def parse_args() -> argparse.Namespace:
     """Read the command line."""
@@ -126,6 +137,7 @@ def main() -> None:
     if teacher.api_key_env and not args.fake:
         load_dotenv()
     prompts = load_prompts(SPEC_PATH)
+    prompts = with_extra_rule(prompts, teacher) 
     cases = load_cases(DATA_DIR, LANGUAGE, args.limit)
     method = Method(LANGUAGE, teacher.id, teacher.keep_rate)
     role = Role(teacher.provider, teacher.model, teacher.reasoning, teacher.max_output_tokens)

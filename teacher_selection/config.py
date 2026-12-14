@@ -38,6 +38,7 @@ class Teacher:
     timeout_seconds: float
     price: Price
     keep_rate: float = KEEP_RATE #if not initalzed the keep rate is 0.5 
+    extra_rule: str = ""  # one rule inserted into the teacher prompt; empty = original sepc prompt unchanged
 
 
 GEMMA_REGULAR = Teacher(
@@ -147,13 +148,26 @@ DEEPSEEK_FLASH_THINK_HIGH_K54 = replace(
     keep_rate=0.54,
 )
 
-TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DICTALM_THINKING, DICTALM_THINK_4K, DEEPSEEK_V4_PRO, DEEPSEEK_V4_PRO_NO_THINK, DEEPSEEK_V4_PRO_THINK_LOW, DEEPSEEK_FLASH_NO_THINK, DEEPSEEK_FLASH_THINK_LOW, DEEPSEEK_FLASH_THINK_HIGH,DEEPSEEK_FLASH_THINK_HIGH_K54)}
+
+KEEP_CONTEXT_RULE = (
+    "The shortened text must still make clear what each kept number, date or name refers to. "
+    "Keep the words that say who did what and when (for example, keep 'the refund was approved' "
+    "together with 'on 3 March', not 'on 3 March' alone). "
+    "To make room, delete greetings, thanks, politeness, filler and anything already said earlier first."
+)
+DEEPSEEK_FLASH_THINK_HIGH_V2 = replace(
+    DEEPSEEK_FLASH_THINK_HIGH,
+    id="deepseek_flash_think_high_v2",
+    extra_rule=KEEP_CONTEXT_RULE,
+)
+
+TEACHERS = {t.id: t for t in (GEMMA_REGULAR, GEMMA_THINKING, GEMMA_THINK_4K, DICTALM_THINKING, DICTALM_THINK_4K, DEEPSEEK_V4_PRO, DEEPSEEK_V4_PRO_NO_THINK, DEEPSEEK_V4_PRO_THINK_LOW, DEEPSEEK_FLASH_NO_THINK, DEEPSEEK_FLASH_THINK_LOW, DEEPSEEK_FLASH_THINK_HIGH,DEEPSEEK_FLASH_THINK_HIGH_K54,DEEPSEEK_FLASH_THINK_HIGH_V2)}
 
 CHATBOT = Role("openai", "gpt-6.1-terra", "low", 4000)
 JUDGE = Role("anthropic", "claude-sonnet-5-5", "medium", 8000)
 EVAL_PRICES = {"gpt-6.1-terra": Price(1.0, 5.0), "claude-sonnet-5-5": Price(2.0, 10.0)}
 
-BUDGET_CAPS = {"openai": 3.0, "anthropic": 3.0, "deepseek": 8.0}
+BUDGET_CAPS = {"openai": 3.0, "anthropic": 3.0, "deepseek": 12.0}
 
 DEFAULT_OUTPUT_TOKENS = {
     "deepseek_v4_pro": 8000,
@@ -163,6 +177,7 @@ DEFAULT_OUTPUT_TOKENS = {
     "deepseek_flash_think_low": 5000,
     "deepseek_flash_think_high": 30000,
     "deepseek_flash_think_high_k54": 30000,
+    "deepseek_flash_think_high_v2": 30000,
     "chatbot": 800,
     "judge": 1500,
 }
