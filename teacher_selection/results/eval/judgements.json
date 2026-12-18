@@ -2158,5 +2158,437 @@
   ],
   "json_failed": false,
   "input_sha": "accad6588efa2219"
+ },
+ "ins_01|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "f36b519c9b0e3382"
+ },
+ "ins_02|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "c83aeca4bca84834"
+ },
+ "ins_03|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "4260cfca5b6441b9"
+ },
+ "ins_04|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "226bb24e6772954e"
+ },
+ "ins_05|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "0b26ef6cd3fddbdd"
+ },
+ "ins_06|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "997ed517319fda99"
+ },
+ "ins_07|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "261012820b88a794"
+ },
+ "ins_08|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "78207f5b8f7a55d3"
+ },
+ "tel_01|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "ba11a0e523c7bce5"
+ },
+ "tel_02|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "ce1d56eacf664eb0"
+ },
+ "tel_03|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "045ffa2ab84b562b"
+ },
+ "tel_04|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "ac10cf070bdbb28c"
+ },
+ "tel_05|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "b073592f3ad9549a"
+ },
+ "tel_06|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "4d52e8379943e852"
+ },
+ "tel_07|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "8209658459c001e1"
+ },
+ "tel_08|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "8ae3e3c246fe95d6"
+ },
+ "bank_01|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "08bde940e6998f04"
+ },
+ "bank_02|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "d2a1720e8bad32c0"
+ },
+ "bank_03|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "71ebd7814cd9933b"
+ },
+ "bank_04|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "5033a838cfb7c1bc"
+ },
+ "bank_05|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   false
+  ],
+  "json_failed": false,
+  "input_sha": "868603d3d5738db0"
+ },
+ "bank_06|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "f02070fdac8723ba"
+ },
+ "bank_07|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   false
+  ],
+  "json_failed": false,
+  "input_sha": "4f368f8695bd20b3"
+ },
+ "bank_08|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "7ee98ec1c71dea29"
+ },
+ "health_01|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "c70afebf6670da22"
+ },
+ "health_02|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "c4c257641ee36406"
+ },
+ "health_03|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "9eb3a25233619d53"
+ },
+ "health_04|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "ffb393a6fd9d710d"
+ },
+ "health_05|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "e09ae970b31d6983"
+ },
+ "health_06|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "4edc259ae374492e"
+ },
+ "health_07|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   false,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "c542ed55a62ccfa7"
+ },
+ "health_08|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "e429050944795856"
+ },
+ "shop_01|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "2d194243e5c1e893"
+ },
+ "shop_02|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "a4950842e146f592"
+ },
+ "shop_03|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "c5cbbe12246ecd43"
+ },
+ "shop_04|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "fbfc0ecc1defb57e"
+ },
+ "shop_05|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "be80760fb7163a69"
+ },
+ "shop_06|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "4c32baa9750d3e4a"
+ },
+ "shop_07|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "677ea3588983153b"
+ },
+ "shop_08|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "45bcdd2068b0313f"
+ },
+ "util_01|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "f951bb655a70497e"
+ },
+ "util_02|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "04b47164bb57ebf9"
+ },
+ "util_03|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "3375d5431a5b0b3a"
+ },
+ "util_04|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "ea07b68598825ddc"
+ },
+ "util_05|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "bd33de60bc523a81"
+ },
+ "util_06|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "043c8e6ad7c66631"
+ },
+ "util_07|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "63cdbeb3769d2273"
+ },
+ "util_08|he|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "81339dfc20969b2f"
  }
 }
