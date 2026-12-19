@@ -15,12 +15,12 @@ from config import (
     DEFAULT_OUTPUT_TOKENS,
     FAKE,
     FAKE_DIR,
-    LANGUAGE,
-    RESULTS_DIR,
+    LANGUAGES,
     SPEC_PATH,
     TEACHERS,
     TRIAL_CASES,
     Teacher,
+    results_path,
 )
 from dotenv import load_dotenv
 from providers import ChatCompletionsProvider
@@ -46,11 +46,11 @@ MS_PER_MINUTE = 60_000
 
 RULE_ANCHOR = "Never delete numbers, dates, names, negations or conditions."
 
-def with_extra_rule(prompts: dict[str, str], teacher: Teacher) -> dict[str, str]:
+def with_extra_rule(prompts: dict[str, str], teacher: Teacher, language: str) -> dict[str, str]:
     """Creates a copy of the prompts dict with the teacher's extra rule after RULE_ANCHOR"""
     if not teacher.extra_rule:
         return prompts
-    key = f"teacher_{LANGUAGE}"
+    key = f"teacher_{language}"
     template = prompts[key]
     if template.count(RULE_ANCHOR) != 1:
         sys.exit("RULE_ANCHOR not found exactly once in the teacher prompt")
@@ -60,6 +60,7 @@ def parse_args() -> argparse.Namespace:
     """Read the command line."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--teacher", choices=TEACHERS, required=True)
+    parser.add_argument("--lang", choices=LANGUAGES, required=True)
     parser.add_argument("--limit", type=int, help="only the first N cases (default: all)")
     parser.add_argument("--fake", action="store_true", help="offline replies, separate cache")
     parser.add_argument("--confirm-spend", action="store_true", help="allow paid calls")
@@ -137,13 +138,13 @@ def main() -> None:
     if teacher.api_key_env and not args.fake:
         load_dotenv()
     prompts = load_prompts(SPEC_PATH)
-    prompts = with_extra_rule(prompts, teacher) 
-    cases = load_cases(DATA_DIR, LANGUAGE, args.limit)
-    method = Method(LANGUAGE, teacher.id, teacher.keep_rate)
+    prompts = with_extra_rule(prompts, teacher, args.lang) 
+    cases = load_cases(DATA_DIR, args.lang, args.limit)
+    method = Method(args.lang, teacher.id, teacher.keep_rate)
     role = Role(teacher.provider, teacher.model, teacher.reasoning, teacher.max_output_tokens)
     roles = resolve_roles({teacher.id: role}, FAKE if args.fake else None, {FAKE: FAKE})
     client = build_client(teacher, args.fake)
-    output_dir = (FAKE_DIR / "results" if args.fake else RESULTS_DIR) / teacher.id
+    output_dir = results_path(args.lang, args.fake) / teacher.id
     store = JsonStore(output_dir / "compressions.json")
     jobs = pending_jobs(cases, method, store, prompts)
 

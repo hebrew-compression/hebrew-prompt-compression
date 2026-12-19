@@ -22,17 +22,18 @@ from config import (
     FAKE_DIR,
     JUDGE,
     KEEP_RATE,
-    LANGUAGE,
+    LANGUAGE_NAMES,
+    LANGUAGES,
     MAX_FAILED,
     ORIGINAL_RANGE,
     RELATIVE_MAX_DROP,
     REPO_ROOT,
-    RESULTS_DIR,
     SAVINGS_BAR,
     SAVINGS_BORDERLINE,
     SPEC_PATH,
     TEACHERS,
     TRIAL_CASES,
+    results_path,
 )
 from dotenv import load_dotenv
 from matplotlib.figure import Figure
@@ -68,7 +69,7 @@ from hebrew_token_tax.test3 import (
     summarize,
 )
 
-ORIGINAL = Method(LANGUAGE, "original", None)
+ORIGINAL_NAME = "original"
 TEST3_SUMMARY = REPO_ROOT / "feasibility_test" / "results" / "03_summary.csv"
 TEST3_METHODS = {"original": "original", "teacher_sol": "Sol", "teacher_opus": "Opus"}
 TODAY, TEST3 = "today", "Test 3"
@@ -98,7 +99,7 @@ class EvalInputs:
     @property
     def trial_cases(self) -> dict[str, list[dict[str, Any]]]:
         """The cases a full paid run must have evaluated before."""
-        return {LANGUAGE: self.cases[LANGUAGE][:TRIAL_CASES]}
+        return {language: cases[:TRIAL_CASES] for language, cases in self.cases.items()}
 
 
 def parse_args() -> argparse.Namespace:
@@ -107,6 +108,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--teachers", nargs="+", choices=TEACHERS, help="default: all with a compressions.json"
     )
+    parser.add_argument("--lang", choices=LANGUAGES, required=True)
     parser.add_argument("--limit", type=int, help="only the first N cases (default: all)")
     parser.add_argument("--fake", action="store_true", help="offline replies, separate cache")
     parser.add_argument("--confirm-spend", action="store_true", help="allow paid calls")
@@ -122,20 +124,21 @@ def find_teachers(results_dir: Path) -> list[str]:
 
 
 def load_compressions(
-    results_dir: Path, teachers: Sequence[str], cases: list[dict[str, Any]]
+    results_dir: Path, language: str, teachers: Sequence[str], cases: list[dict[str, Any]]
 ) -> JsonStore:
     """The original texts plus every teacher's compressions; exits if a case is missing."""
     originals = JsonStore(None)
+    original = Method(language, ORIGINAL_NAME, None)
     for case in cases:
         record = {"text": context(case), "latency_ms": 0.0, "teacher_failed": False, "attempts": 0}
-        originals.set(record_key(case, ORIGINAL), record)
+        originals.set(record_key(case, original), record)
     stores = []
     for teacher in teachers:
         path = results_dir / teacher / "compressions.json"
         if not path.exists():
             sys.exit(f"{teacher}: no compressions.json at {path}; run compress.py first")
         store = JsonStore(path)
-        method = Method(LANGUAGE, teacher, TEACHERS[teacher].keep_rate)  
+        method = Method(language, teacher, TEACHERS[teacher].keep_rate)
         # A teacher stage that stopped early leaves a partial file, which score_rows would accept.
         missing = sum(record_key(case, method) not in store for case in cases)
         if missing:
@@ -150,7 +153,7 @@ def load_compressions(
 def load_teacher_stats(results_dir: Path, teachers: Sequence[str]) -> pd.DataFrame:
     """Cut-offs, time and output tokens per teacher, from its compress_summary.json."""
     columns = ("cut_offs", "minutes_per_case", "output_tokens_per_call")
-    stats = {ORIGINAL.name: dict.fromkeys(columns, NOT_APPLICABLE)}
+    stats = {ORIGINAL_NAME: dict.fromkeys(columns, NOT_APPLICABLE)}
     for teacher in teachers:
         path = results_dir / teacher / "compress_summary.json"
         if not path.exists():
@@ -232,11 +235,11 @@ def method_numbers(rows: pd.DataFrame, teacher_stats: pd.DataFrame) -> pd.DataFr
     return numbers.join(teacher_stats).reset_index().assign(run=TODAY)
 
 
-def test3_numbers() -> pd.DataFrame:
-    """Test 3's Hebrew rows at the same keep rate, in method_numbers' columns."""
+def test3_numbers(language: str) -> pd.DataFrame:
+    """Test 3's rows for one language at the same keep rate, in method_numbers' columns."""
     summary = pd.read_csv(TEST3_SUMMARY)
     chosen = summary[
-        (summary["language"] == LANGUAGE)
+        (summary["language"] == language)
         & summary["method"].isin(TEST3_METHODS)
         & (summary["rate"].isna() | (summary["rate"] == KEEP_RATE))
     ]
@@ -283,7 +286,7 @@ def accuracy_bar(original_correct: float) -> tuple[float, str]:
 
 def rule_check(numbers: pd.DataFrame, bar: float) -> pd.DataFrame:
     """Pass or fail per teacher and rule; no overall verdict."""
-    teachers = numbers[numbers["method"] != ORIGINAL.name]
+    teachers = numbers[numbers["method"] != ORIGINAL_NAME]
     marks = {True: "✓", False: "✗"}
     saved = (teachers["savings_pct"] >= SAVINGS_BAR).map(marks)
     is_borderline = (teachers["savings_pct"] - SAVINGS_BAR).abs() <= SAVINGS_BORDERLINE
@@ -360,18 +363,23 @@ def plot_saved_vs_correct(comparison: pd.DataFrame, bar: float, path: Path) -> N
 
 
 def write_report(
-    results_dir: Path, numbers: pd.DataFrame, teachers: Sequence[str], n_cases: int, spend: float
+    results_dir: Path,
+    language: str,
+    numbers: pd.DataFrame,
+    teachers: Sequence[str],
+    n_cases: int,
+    spend: float,
 ) -> None:
     """Write both charts and summary.md."""
-    original = numbers[numbers["method"] == ORIGINAL.name]
+    original = numbers[numbers["method"] == ORIGINAL_NAME]
     bar, bar_reason = accuracy_bar(original["accuracy_pct"].item())
-    comparison = pd.concat([numbers, test3_numbers()], ignore_index=True)
+    comparison = pd.concat([numbers, test3_numbers(language)], ignore_index=True)
     plot_correct_facts(comparison, results_dir / CORRECT_FACTS_PNG)
     plot_saved_vs_correct(comparison, bar, results_dir / SAVED_CORRECT_PNG)
     questions = question_type_table(comparison).assign(run=comparison["run"])
     blocks = [
+        f"# {LANGUAGE_NAMES[language]} results",
         f"{time.strftime('%d %b %Y')} | teachers: {', '.join(teachers)} | {n_cases} cases",
-        "## Results",
         markdown_table(results_table(comparison)),
         "## Correct % per question type",
         markdown_table(questions[["method", "run", *QUESTION_TYPES]]),
@@ -391,16 +399,20 @@ def main() -> None:
     args = parse_args()
     if not args.fake:
         load_dotenv()
-    results_dir = FAKE_DIR / "results" if args.fake else RESULTS_DIR
+    lang = args.lang
+    results_dir = results_path(lang, args.fake)
     teachers = args.teachers or find_teachers(results_dir)
-    cases = load_cases(DATA_DIR, LANGUAGE, args.limit)
+    cases = load_cases(DATA_DIR, lang, args.limit)
     roles = {"chatbot": CHATBOT, "judge": JUDGE}
     inputs = EvalInputs(
         roles=resolve_roles(roles, FAKE if args.fake else None, {FAKE: FAKE}),
         prompts=load_prompts(SPEC_PATH),
-        cases={LANGUAGE: cases},
-        methods=[ORIGINAL, *[Method(LANGUAGE, t, TEACHERS[t].keep_rate) for t in teachers]],
-        compressions=load_compressions(results_dir, teachers, cases),
+        cases={lang: cases},
+        methods=[
+            Method(lang, ORIGINAL_NAME, None),
+            *[Method(lang, t, TEACHERS[t].keep_rate) for t in teachers],
+        ],
+        compressions=load_compressions(results_dir, lang, teachers, cases),
     )
     teacher_stats = load_teacher_stats(results_dir, teachers)
 
@@ -415,7 +427,7 @@ def main() -> None:
     numbers = method_numbers(rows, teacher_stats)
     # The cache also holds teacher calls, which are not part of the eval.
     spend = sum(row["cost $"] for row in client.spend_by_stage() if row["stage"] in roles)
-    write_report(results_dir, numbers, teachers, len(cases), spend)
+    write_report(results_dir, lang, numbers, teachers, len(cases), spend)
     console_columns = ["method", "length_misses", "mean_actual_keep", "output_tokens_per_call",
                        "json_failures"]
     print(numbers[console_columns].to_string(index=False, float_format="%.3f"))
