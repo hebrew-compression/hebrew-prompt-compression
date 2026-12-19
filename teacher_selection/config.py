@@ -10,12 +10,13 @@ from hebrew_token_tax.test3 import Role
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = REPO_ROOT / "feasibility_test" / "data" / "03"
 SPEC_PATH = REPO_ROOT / "feasibility_test" / "notebooks" / "03_spec.md"
-RESULTS_DIR = REPO_ROOT / "teacher_selection" / "results"
+LANGUAGE = "he"
+RESULTS_DIR = REPO_ROOT / "teacher_selection" / "results" / LANGUAGE
 CACHE_DIR = REPO_ROOT / "teacher_selection" / "data" / "cache"
 FAKE = "fake"
 FAKE_DIR = CACHE_DIR / FAKE
 
-LANGUAGE = "he"
+
 KEEP_RATE = 0.5
 TRIAL_CASES = 3
 

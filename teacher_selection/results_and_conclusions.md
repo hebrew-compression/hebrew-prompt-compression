@@ -2,7 +2,7 @@
 
 Setup, decision rule and dated notes: [README.md](README.md). Hebrew, 48 test cases, same chatbot and judge as Test 3. Sol and Opus are from Test 3 (20 Nov 2026) and serve only as the quality ceiling; `original` is today's control run.
 
-![Tokens saved vs correct, and correct by question type](results/flash_v2_k40_charts.png)
+![Tokens saved vs correct, and correct by question type](results/he/flash_v2_k40_charts.png)
 
 ## Status (18 Dec 2026)
 
@@ -115,8 +115,8 @@ Keep 0.4 costs about 10% more per case than keep 0.5: the mean output is the sam
 
 ## Files
 
-- `results/<teacher_id>/compressions.json`, `compress_summary.json`: teacher outputs and run stats, per candidate.
-- `results/summary.md`, `results/summary.csv`: written by `evaluate.py` (overwritten on every run).
-- `results/eval/answers.json`, `judgements.json`: chatbot answers and judge verdicts (cached, reused across runs).
-- `results/flash_v2_k40_charts.png`: the chart above (drawn separately, not by `evaluate.py`).
+- `results/he/<teacher_id>/compressions.json`, `compress_summary.json`: teacher outputs and run stats, per candidate.
+- `results/he/summary.md`, `results/he/summary.csv`: written by `evaluate.py` (overwritten on every run).
+- `results/he/eval/answers.json`, `judgements.json`: chatbot answers and judge verdicts (cached, reused across runs).
+- `results/he/flash_v2_k40_charts.png`: the chart above (drawn separately, not by `evaluate.py`).
 - `results/Teacher_Selection_Eval.pdf`: one-page Hebrew summary of the latest results (v2 and keep 0.4). Earlier versions are in the git history.
