@@ -1,6 +1,7 @@
+# Hebrew results
+
 18 Dec 2026 | teachers: deepseek_flash_think_high_v2, deepseek_flash_think_high_v2_k40 | 48 cases
 
-## Results
 
 | method | run | saved % | correct % | drop vs own original | original correct % (same cases) | facts kept % | failed | cut-off calls | min/case |
 |---|---|---|---|---|---|---|---|---|---|

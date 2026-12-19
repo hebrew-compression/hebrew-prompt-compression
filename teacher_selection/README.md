@@ -2,8 +2,8 @@
 
 Choose the open-weight teacher that will label the training data for the student.
 
-- [Hebrew results: all teacher runs and charts](results/he/)
-- [English results: all teacher runs and charts](results/en/)
+- [Hebrew results: all teacher runs and charts](results/he/summary.md)
+- [English results: all teacher runs and charts](results/en/summary.md)
 
 **Candidates, results and conclusions: [results_and_conclusions.md](results_and_conclusions.md).**
 
