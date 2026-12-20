@@ -71,17 +71,22 @@ from hebrew_token_tax.test3 import (
 
 ORIGINAL_NAME = "original"
 TEST3_SUMMARY = REPO_ROOT / "feasibility_test" / "results" / "03_summary.csv"
-TEST3_METHODS = {"original": "original", "teacher_sol": "Sol", "teacher_opus": "Opus"}
+TEST3_METHODS = {
+    "original": "original",
+    "teacher_sol": "Sol",
+    "teacher_opus": "Opus",
+    "llmlingua2_large": "LLMLingua-2",
+    "translate+llmlingua2_large": "Translate+LLMLingua-2",
+}
 TODAY, TEST3 = "today", "Test 3"
 NOT_APPLICABLE = "-"
 CORRECT_FACTS_PNG = "correct_facts.png"
 SAVED_CORRECT_PNG = "saved_vs_correct.png"
 BLUE, ORANGE, GREEN, VIOLET = "#257de0", "#f47230", "#00b894", "#6a4ce2"
 GRAY, INK = "#666666", "#191919"
-# Per run, in row order: the original first, then the teachers.
 DOT_STYLES = {
     TODAY: (("o", GRAY), ("s", BLUE), ("^", ORANGE), ("D", GREEN), ("v", VIOLET)),
-    TEST3: (("o", INK), ("P", INK), ("X", INK)),
+    TEST3: (("o", INK), ("P", INK), ("X", INK), ("h", INK), ("*", INK)),
 }
 BAR_WIDTH = 0.38
 
@@ -323,7 +328,7 @@ def plot_correct_facts(comparison: pd.DataFrame, path: Path) -> None:
         )
         ax.bar_label(bars, fmt="%.1f", fontsize=12, padding=2)
     ticks = [label.replace(" (", "\n(") for label in chart_labels(comparison)]
-    ax.set_xticks(range(len(comparison)), ticks, fontsize=12)
+    ax.set_xticks(range(len(comparison)), ticks, fontsize=12, rotation=20, ha="right")
     ax.tick_params(axis="y", labelsize=11)
     ax.set_ylim(0, 100)
     ax.spines[["top", "right"]].set_visible(False)
