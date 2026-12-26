@@ -1,0 +1,866 @@
+{
+ "ins_01|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "01c647affbccf3de"
+ },
+ "ins_02|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "f5895f924d09e33d"
+ },
+ "ins_03|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "42494279b8e84940"
+ },
+ "ins_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "01c647affbccf3de"
+ },
+ "ins_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "51105a7e94b5f935"
+ },
+ "ins_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "30e25785ba6e4bfe"
+ },
+ "ins_04|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "050a5e6755092078"
+ },
+ "ins_05|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "64b306c24f68411f"
+ },
+ "ins_06|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "a3a4c350e0818437"
+ },
+ "ins_07|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "a4dc6122f5f878d8"
+ },
+ "ins_08|en|original|None": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "b182ce8f304e47a7"
+ },
+ "tel_01|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "b5b964e380409c31"
+ },
+ "tel_02|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "d66fcebc05bcbf2f"
+ },
+ "tel_03|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "edce71f587dae470"
+ },
+ "tel_04|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "9a95616408265eea"
+ },
+ "tel_05|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "4b2eaf0c6a44b54a"
+ },
+ "tel_06|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "f075dd431b69f6c1"
+ },
+ "tel_07|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "a59ecb9289fe0872"
+ },
+ "tel_08|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "13ea44dedf30a9fe"
+ },
+ "bank_01|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "fb0f1acf36ba6161"
+ },
+ "bank_02|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "d5ab6d8319aef1c7"
+ },
+ "bank_03|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "40c7af8c68895228"
+ },
+ "bank_04|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "46c5cb30d2c8e857"
+ },
+ "bank_05|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "9a684eb570516181"
+ },
+ "bank_06|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "fad44378afb9d868"
+ },
+ "bank_07|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "bf7313cb7cf012cd"
+ },
+ "bank_08|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "240cf3c995641d02"
+ },
+ "health_01|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "8274627e4b41936b"
+ },
+ "health_02|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "de7647f2992f1648"
+ },
+ "health_03|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "95bd2469544ceb69"
+ },
+ "health_04|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "88725551f351da18"
+ },
+ "health_05|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "edbd90c350fa4e22"
+ },
+ "health_06|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "993969af83fb8327"
+ },
+ "health_07|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "357af34a641ca9f4"
+ },
+ "health_08|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "17ed3f7647ccb8e7"
+ },
+ "shop_01|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "c8aa731d98eda263"
+ },
+ "shop_02|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "c5f76ffafdd59435"
+ },
+ "shop_03|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "5f478d961e4f8278"
+ },
+ "shop_04|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "69d4e0c6219c9bbf"
+ },
+ "shop_05|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "a93990df1efe4cc0"
+ },
+ "shop_06|en|original|None": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "eb21a544dce2ec20"
+ },
+ "shop_07|en|original|None": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "85ef4f93e26c9ffc"
+ },
+ "shop_08|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "8cf12fe4890e7d29"
+ },
+ "util_01|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "3d24bcdcd35492a2"
+ },
+ "util_02|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "75801400173b7ed5"
+ },
+ "util_03|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "ccf31513cb0bb40a"
+ },
+ "util_04|en|original|None": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "7072c6e4ec0f8fb1"
+ },
+ "util_05|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "0d6b27f6d0dc5fac"
+ },
+ "util_06|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "fbb7434a86d7e9fa"
+ },
+ "util_07|en|original|None": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "492b7cc4a92a8f4f"
+ },
+ "util_08|en|original|None": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "934ea9cd877a9d49"
+ },
+ "ins_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "4b6dd032946c4f32"
+ },
+ "ins_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "d5b70d26a602b925"
+ },
+ "ins_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "d909d91d7f7c0d5d"
+ },
+ "ins_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "942d3fd31f7ccf3b"
+ },
+ "ins_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "2128a83313b0ba11"
+ },
+ "tel_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "b5b964e380409c31"
+ },
+ "tel_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "fbe4d0dcba7db788"
+ },
+ "tel_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "072443960aa72d34"
+ },
+ "tel_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "46bd92fb182d0559"
+ },
+ "tel_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "4b2eaf0c6a44b54a"
+ },
+ "tel_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "1101d88e07b62c14"
+ },
+ "tel_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "7a72ac758931fc23"
+ },
+ "tel_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "3058df4c10730ef7"
+ },
+ "bank_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "1169925d0e1b7add"
+ },
+ "bank_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "f4c7193a5551ca10"
+ },
+ "bank_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "aafc00ef4f014812"
+ },
+ "bank_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "46c5cb30d2c8e857"
+ },
+ "bank_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "d45ef3a531b86f6a"
+ },
+ "bank_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "8890da95ca67fc90"
+ },
+ "bank_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "7ad7734ee86ef745"
+ },
+ "bank_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "240cf3c995641d02"
+ },
+ "health_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "c70632a2c8bbd776"
+ },
+ "health_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "de7647f2992f1648"
+ },
+ "health_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "9b376f91e19e5b7e"
+ },
+ "health_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "88725551f351da18"
+ },
+ "health_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "7b416b72ba6f2713"
+ },
+ "health_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "993969af83fb8327"
+ },
+ "health_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "357af34a641ca9f4"
+ },
+ "health_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "d7b2118d742dd822"
+ },
+ "shop_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "7e5171ed60736e62"
+ },
+ "shop_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "8fdfaf04c5049c9b"
+ },
+ "shop_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "aa42b6c31b29e4be"
+ },
+ "shop_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "69d4e0c6219c9bbf"
+ },
+ "shop_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "f6e84ed3f3cfc7ee"
+ },
+ "shop_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "23f74b5b661ad6b9"
+ },
+ "shop_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "ae93aff89e96f076"
+ },
+ "shop_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "8cf12fe4890e7d29"
+ },
+ "util_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "3d24bcdcd35492a2"
+ },
+ "util_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "2e3d7817c0e5086a"
+ },
+ "util_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "254006958ce6279a"
+ },
+ "util_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "71242e5763cf1090"
+ },
+ "util_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "faa18350f93a2675"
+ },
+ "util_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "1f4c752001d9d18e"
+ },
+ "util_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   true,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "492b7cc4a92a8f4f"
+ },
+ "util_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "correct": [
+   true,
+   false,
+   true
+  ],
+  "json_failed": false,
+  "input_sha": "934ea9cd877a9d49"
+ }
+}

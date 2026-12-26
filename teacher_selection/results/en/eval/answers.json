@@ -1,0 +1,866 @@
+{
+ "ins_01|en|original|None": {
+  "answers": [
+   "Up to 12 days.",
+   "NIS 90 per day for up to 7 days.",
+   "November 2."
+  ],
+  "json_failed": false,
+  "input_sha": "d13eaa351ea47500"
+ },
+ "ins_02|en|original|None": {
+  "answers": [
+   "NIS 150 per treatment.",
+   "No.",
+   "NIS 280 per treatment."
+  ],
+  "json_failed": false,
+  "input_sha": "4182a925f05810dc"
+ },
+ "ins_03|en|original|None": {
+  "answers": [
+   "Up to NIS 600, provided he submits a tax invoice and the plumber's report.",
+   "No.",
+   "NIS 5,000."
+  ],
+  "json_failed": false,
+  "input_sha": "17a4abcecd06390a"
+ },
+ "ins_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Up to 12 days.",
+   "NIS 90 per day for up to 7 days.",
+   "November 2."
+  ],
+  "json_failed": false,
+  "input_sha": "3bd43cd38776701e"
+ },
+ "ins_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 150.",
+   "No.",
+   "NIS 280."
+  ],
+  "json_failed": false,
+  "input_sha": "ffd5d9a0b584da4d"
+ },
+ "ins_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 600, provided he presents a tax invoice and the professional's report.",
+   "No.",
+   "NIS 5,000."
+  ],
+  "json_failed": false,
+  "input_sha": "c3e5200c08238c45"
+ },
+ "ins_04|en|original|None": {
+  "answers": [
+   "$11 per day.",
+   "No, it cannot be added once abroad.",
+   "December 20."
+  ],
+  "json_failed": false,
+  "input_sha": "38bc920f94361e04"
+ },
+ "ins_05|en|original|None": {
+  "answers": [
+   "3 business days after the notice is received, or on a later date Gilad specifies.",
+   "No. The policy has no surrender value or refund of premiums from previous periods.",
+   "NIS 186."
+  ],
+  "json_failed": false,
+  "input_sha": "fc776b902384e18d"
+ },
+ "ins_06|en|original|None": {
+  "answers": [
+   "Within 10 business days of the inquiry.",
+   "No, there are no handling fees.",
+   "November 4."
+  ],
+  "json_failed": false,
+  "input_sha": "77405bed522c1bfd"
+ },
+ "ins_07|en|original|None": {
+  "answers": [
+   "NIS 3,500.",
+   "No, damage to the car will not be covered.",
+   "NIS 3,840 per year."
+  ],
+  "json_failed": false,
+  "input_sha": "2a916c89c0c75987"
+ },
+ "ins_08|en|original|None": {
+  "answers": [
+   "8 MB per file.",
+   "Only if the lab is authorized; repairs at unauthorized private labs are not reimbursed.",
+   "77340"
+  ],
+  "json_failed": false,
+  "input_sha": "a86fdc0c5232010a"
+ },
+ "tel_01|en|original|None": {
+  "answers": [
+   "NIS 400 per month.",
+   "No.",
+   "October 3 to 10."
+  ],
+  "json_failed": false,
+  "input_sha": "78ca20579f641141"
+ },
+ "tel_02|en|original|None": {
+  "answers": [
+   "NIS 149.",
+   "When performed on a computer connected to the router by cable.",
+   "NIS 15."
+  ],
+  "json_failed": false,
+  "input_sha": "8855132d69d9a0eb"
+ },
+ "tel_03|en|original|None": {
+  "answers": [
+   "5% of the remaining balance.",
+   "No, the installments continue on their original dates unless she requests immediate repayment.",
+   "December 1."
+  ],
+  "json_failed": false,
+  "input_sha": "a9b4487d807ac3d0"
+ },
+ "tel_04|en|original|None": {
+  "answers": [
+   "By October 31 each year.",
+   "They are automatically moved to the Free 59 plan.",
+   "27 years old."
+  ],
+  "json_failed": false,
+  "input_sha": "a88a5d773301a2f8"
+ },
+ "tel_05|en|original|None": {
+  "answers": [
+   "NIS 169 per month.",
+   "No.",
+   "6GB."
+  ],
+  "json_failed": false,
+  "input_sha": "620a06bb39fa8055"
+ },
+ "tel_06|en|original|None": {
+  "answers": [
+   "Within 15 minutes.",
+   "No, no credit is given for blocked days.",
+   "14:10."
+  ],
+  "json_failed": false,
+  "input_sha": "6918460f16e060d8"
+ },
+ "tel_07|en|original|None": {
+  "answers": [
+   "NIS 189 per month for 12 months.",
+   "It will not apply until 21 days after proper notice is sent.",
+   "In August, by phone."
+  ],
+  "json_failed": false,
+  "input_sha": "bcdbf3a681950600"
+ },
+ "tel_08|en|original|None": {
+  "answers": [
+   "NIS 200 per incident.",
+   "No, compensation excludes lost income and other indirect damage.",
+   "November 10."
+  ],
+  "json_failed": false,
+  "input_sha": "80e3678c3813c3af"
+ },
+ "bank_01|en|original|None": {
+  "answers": [
+   "Within 5 business days of receiving the dispute notice.",
+   "No, it will be reviewed as part of the same dispute.",
+   "October 28."
+  ],
+  "json_failed": false,
+  "input_sha": "fb9b920be988c76f"
+ },
+ "bank_02|en|original|None": {
+  "answers": [
+   "At least 30 days in advance.",
+   "No, only an operational fee of NIS 60.",
+   "NIS 600,000."
+  ],
+  "json_failed": false,
+  "input_sha": "9bf3dd2d22ef753e"
+ },
+ "bank_03|en|original|None": {
+  "answers": [
+   "Up to NIS 15,000, subject to the branch manager's approval.",
+   "Yes, her standing orders will continue to be executed.",
+   "NIS 85,000."
+  ],
+  "json_failed": false,
+  "input_sha": "017384e2f2631c25"
+ },
+ "bank_04|en|original|None": {
+  "answers": [
+   "NIS 45.",
+   "No, intermediary bank fees are not included.",
+   "2,000 euros."
+  ],
+  "json_failed": false,
+  "input_sha": "9eab9502830d5bdf"
+ },
+ "bank_05|en|original|None": {
+  "answers": [
+   "Within 7 business days of receiving the request, provided there are no outstanding debts.",
+   "The NIS 40,000 principal only, without accrued interest or an early-withdrawal fee.",
+   "10 checks."
+  ],
+  "json_failed": false,
+  "input_sha": "f3980dd71843ee01"
+ },
+ "bank_06|en|original|None": {
+  "answers": [
+   "NIS 5,000 per day.",
+   "No, debit cards continue to operate as usual.",
+   "18:00."
+  ],
+  "json_failed": false,
+  "input_sha": "64bf7f9a203d659f"
+ },
+ "bank_07|en|original|None": {
+  "answers": [
+   "NIS 5 per month.",
+   "No.",
+   "About 5 transactions per month."
+  ],
+  "json_failed": false,
+  "input_sha": "5cd246f5af1cc9b6"
+ },
+ "bank_08|en|original|None": {
+  "answers": [
+   "Within 2 business days.",
+   "No, there is no fee.",
+   "20931"
+  ],
+  "json_failed": false,
+  "input_sha": "bba9d1e2271f00da"
+ },
+ "health_01|en|original|None": {
+  "answers": [
+   "NIS 45.",
+   "At least six months must have passed since his previous checkup.",
+   "In March; the exact date is not stated."
+  ],
+  "json_failed": false,
+  "input_sha": "a442b9ae916192c1"
+ },
+ "health_02|en|original|None": {
+  "answers": [
+   "Within 2 business days.",
+   "When the test is done at a preferred-network institute.",
+   "November 19."
+  ],
+  "json_failed": false,
+  "input_sha": "7ea2e8ce4d18533e"
+ },
+ "health_03|en|original|None": {
+  "answers": [
+   "NIS 168 per month.",
+   "A continuity certificate from the previous fund.",
+   "October 12."
+  ],
+  "json_failed": false,
+  "input_sha": "81db5f0f5513d4f2"
+ },
+ "health_04|en|original|None": {
+  "answers": [
+   "NIS 17 per prescription.",
+   "No, he will pay the full price.",
+   "2 medications."
+  ],
+  "json_failed": false,
+  "input_sha": "c3810f4df06b2309"
+ },
+ "health_05|en|original|None": {
+  "answers": [
+   "On the 1st of the following month, after identity verification of the registered payer.",
+   "No, this month's membership fees will not be refunded.",
+   "Elia and Yonatan."
+  ],
+  "json_failed": false,
+  "input_sha": "5bb2a627504011bf"
+ },
+ "health_06|en|original|None": {
+  "answers": [
+   "Until 22:00.",
+   "No, it depends on her availability.",
+   "Since 08:30 this morning."
+  ],
+  "json_failed": false,
+  "input_sha": "e88995e74895cf1f"
+ },
+ "health_07|en|original|None": {
+  "answers": [
+   "NIS 55 per month.",
+   "If the military service certificate is submitted within 60 days of the rate change.",
+   "At the beginning of October."
+  ],
+  "json_failed": false,
+  "input_sha": "6c73afc95efa2df5"
+ },
+ "health_08|en|original|None": {
+  "answers": [
+   "Within 14 business days of medical review approval.",
+   "If a doctor required an escort in writing, up to NIS 3,000.",
+   "58402"
+  ],
+  "json_failed": false,
+  "input_sha": "718478daa9175986"
+ },
+ "shop_01|en|original|None": {
+  "answers": [
+   "Within 7 business days, automatically.",
+   "If the delay was caused by an incorrect address or customer unavailability at the time of delivery.",
+   "660417"
+  ],
+  "json_failed": false,
+  "input_sha": "556696c3b75f50c2"
+ },
+ "shop_02|en|original|None": {
+  "answers": [
+   "10% of the credit amount, subject to presenting a drop-off confirmation.",
+   "When the item is returned via a chain pickup point.",
+   "October 24."
+  ],
+  "json_failed": false,
+  "input_sha": "cdaff0604aac98b1"
+ },
+ "shop_03|en|original|None": {
+  "answers": [
+   "Within 48 hours of delivery.",
+   "No, not if the tear was a hidden defect that could not have been noticed at delivery.",
+   "NIS 6,490."
+  ],
+  "json_failed": false,
+  "input_sha": "e945e1588f7ac96e"
+ },
+ "shop_04|en|original|None": {
+  "answers": [
+   "NIS 29.",
+   "No.",
+   "NIS 160."
+  ],
+  "json_failed": false,
+  "input_sha": "69433b2a0cd57a2c"
+ },
+ "shop_05|en|original|None": {
+  "answers": [
+   "NIS 100.",
+   "It will be inspected, and he will not receive full credit.",
+   "3 installments."
+  ],
+  "json_failed": false,
+  "input_sha": "c2181b36cdc1802f"
+ },
+ "shop_06|en|original|None": {
+  "answers": [
+   "NIS 200, excluding delivery fees and promotional products.",
+   "Only if the order amount excluding promotional products exceeds NIS 200; otherwise, the 1+1 products must be removed.",
+   "NIS 180."
+  ],
+  "json_failed": false,
+  "input_sha": "6f0b7216aa47f2e8"
+ },
+ "shop_07|en|original|None": {
+  "answers": [
+   "NIS 199 per year.",
+   "If she cancels within 30 days of renewal without using membership benefits since renewal, or within 60 days if no reminder was sent.",
+   "NIS 49."
+  ],
+  "json_failed": false,
+  "input_sha": "107a4d2961a28924"
+ },
+ "shop_08|en|original|None": {
+  "answers": [
+   "NIS 2,000.",
+   "No, because the product value does not exceed NIS 2,000.",
+   "4471."
+  ],
+  "json_failed": false,
+  "input_sha": "ea4fe5f47628389e"
+ },
+ "util_01|en|original|None": {
+  "answers": [
+   "Within 14 days of the bill being issued.",
+   "As a credit on her next bill.",
+   "About NIS 450."
+  ],
+  "json_failed": false,
+  "input_sha": "364e5a7b254ffc9f"
+ },
+ "util_02|en|original|None": {
+  "answers": [
+   "Within 4 hours after the full debt is paid.",
+   "If the warning notices were not sent properly.",
+   "NIS 870."
+  ],
+  "json_failed": false,
+  "input_sha": "20cc2db799f5f92a"
+ },
+ "util_03|en|original|None": {
+  "answers": [
+   "Within 30 days, less any outstanding debts.",
+   "No. She must submit a new request with the ID card appendix.",
+   "December 1."
+  ],
+  "json_failed": false,
+  "input_sha": "7ad35a8884bb88a0"
+ },
+ "util_04|en|original|None": {
+  "answers": [
+   "30% on up to 3.5 cubic meters per month.",
+   "The account must be transferred to Shaul’s name, with his daughter’s written consent.",
+   "Since age 67."
+  ],
+  "json_failed": false,
+  "input_sha": "a40b026c57203986"
+ },
+ "util_05|en|original|None": {
+  "answers": [
+   "20% on consumption from 23:00 to 07:00, on the energy component only.",
+   "At the start of the next billing period, unless requested in the last three days of the current period, in which case it takes effect in the following period.",
+   "Two months ago, in September."
+  ],
+  "json_failed": false,
+  "input_sha": "241537a5dd430433"
+ },
+ "util_06|en|original|None": {
+  "answers": [
+   "Within 5 business days.",
+   "Based on data retrieved from the meter's memory once communication is restored. If that data is lost, the charge will be based on average consumption during the 30 days before the fault.",
+   "Since November 11."
+  ],
+  "json_failed": false,
+  "input_sha": "eed7be40b4b7184d"
+ },
+ "util_07|en|original|None": {
+  "answers": [
+   "NIS 45.",
+   "When the technician initiates it without a customer request or a defect.",
+   "October 18."
+  ],
+  "json_failed": false,
+  "input_sha": "6a8aaf7ceed62665"
+ },
+ "util_08|en|original|None": {
+  "answers": [
+   "140 kWh per installed kilowatt for each month of delay.",
+   "Not immediately. Surplus is credited toward future bills for up to 24 months; any unused balance is then paid at a reduced rate.",
+   "September 3."
+  ],
+  "json_failed": false,
+  "input_sha": "f912a159b602e0cf"
+ },
+ "ins_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "$11 per day.",
+   "No, it cannot be added during the stay abroad.",
+   "December 20."
+  ],
+  "json_failed": false,
+  "input_sha": "59e19b3e61920a0f"
+ },
+ "ins_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "3 business days after the company receives the notice.",
+   "No, the Ogen Family policy has no surrender value.",
+   "NIS 186."
+  ],
+  "json_failed": false,
+  "input_sha": "4b14583554f4ef69"
+ },
+ "ins_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 10 business days of the inquiry.",
+   "No handling fees will be deducted.",
+   "November 4."
+  ],
+  "json_failed": false,
+  "input_sha": "151e5a0dc1181093"
+ },
+ "ins_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 3,500 per own-damage claim.",
+   "No, damage to the car will not be covered.",
+   "NIS 3,840 per year."
+  ],
+  "json_failed": false,
+  "input_sha": "25c098bb1ed43f52"
+ },
+ "ins_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "8 MB per file.",
+   "No, repairs at an unauthorized private lab are not reimbursed.",
+   "77340"
+  ],
+  "json_failed": false,
+  "input_sha": "e7f062194ae08790"
+ },
+ "tel_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 400 per month.",
+   "No.",
+   "October 3 to 10."
+  ],
+  "json_failed": false,
+  "input_sha": "baecc04224bd896f"
+ },
+ "tel_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 149.",
+   "When the computer is connected to the router by cable.",
+   "NIS 15 per month."
+  ],
+  "json_failed": false,
+  "input_sha": "671dfe03db6edd09"
+ },
+ "tel_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "A 5% discount on the balance.",
+   "No. The remaining installments continue on their original dates unless she requests immediate repayment.",
+   "December 1."
+  ],
+  "json_failed": false,
+  "input_sha": "d7d6345b51031f23"
+ },
+ "tel_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "By October 31 each year.",
+   "They are moved to Free 59.",
+   "27 years old."
+  ],
+  "json_failed": false,
+  "input_sha": "c07b4cb7ebb17981"
+ },
+ "tel_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 169 per month.",
+   "No.",
+   "6GB."
+  ],
+  "json_failed": false,
+  "input_sha": "15343849a34ca883"
+ },
+ "tel_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 15 minutes, provided identity is verified by email code and the block is released.",
+   "No, there is no credit for blocked days.",
+   "14:10."
+  ],
+  "json_failed": false,
+  "input_sha": "0723d0f5f1b3f3c5"
+ },
+ "tel_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 189 per month for 12 months.",
+   "It does not apply until 21 days after proper notice is sent; she is credited for any improperly charged difference.",
+   "In August, by phone."
+  ],
+  "json_failed": false,
+  "input_sha": "f74e7536f8d92e46"
+ },
+ "tel_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 200 per incident.",
+   "No, compensation does not include lost income.",
+   "November 10."
+  ],
+  "json_failed": false,
+  "input_sha": "82924c650ca0ab71"
+ },
+ "bank_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 5 business days of receiving the notice.",
+   "No, a separate notice is not required.",
+   "October 28."
+  ],
+  "json_failed": false,
+  "input_sha": "0944ab6d4ef2f5c6"
+ },
+ "bank_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "At least 30 days in advance.",
+   "No early repayment fee, except for a NIS 60 operational fee.",
+   "NIS 600,000."
+  ],
+  "json_failed": false,
+  "input_sha": "004f2f9106ce36e7"
+ },
+ "bank_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Up to NIS 15,000, subject to branch manager approval.",
+   "Yes, standing orders will continue to be executed.",
+   "NIS 85,000."
+  ],
+  "json_failed": false,
+  "input_sha": "e84a8174504afcda"
+ },
+ "bank_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 45.",
+   "No, intermediary bank fees are not included.",
+   "2,000 euros."
+  ],
+  "json_failed": false,
+  "input_sha": "6cf9c30ce92fd4c4"
+ },
+ "bank_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 7 business days of receipt, provided there are no debts.",
+   "The principal only, without interest or an early-withdrawal fee.",
+   "10 checks."
+  ],
+  "json_failed": false,
+  "input_sha": "b538f18c990bf2ab"
+ },
+ "bank_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 5,000 per day, provided the payee is on the approved list.",
+   "No, the lock does not block the card.",
+   "Until 18:00."
+  ],
+  "json_failed": false,
+  "input_sha": "0d179b29c5a6e7e4"
+ },
+ "bank_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 5 per month.",
+   "No.",
+   "5 transactions per month."
+  ],
+  "json_failed": false,
+  "input_sha": "e360fba9b0e2ad4c"
+ },
+ "bank_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 2 business days.",
+   "No, there is no fee.",
+   "20931"
+  ],
+  "json_failed": false,
+  "input_sha": "0e07228f00f7baf2"
+ },
+ "health_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 45.",
+   "At least six months must have passed since his previous checkup.",
+   "In March."
+  ],
+  "json_failed": false,
+  "input_sha": "5d9497721c4958e7"
+ },
+ "health_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 2 business days.",
+   "When the test is done at a preferred-network institute.",
+   "November 19."
+  ],
+  "json_failed": false,
+  "input_sha": "5fc5aeef0932db28"
+ },
+ "health_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 168 per month.",
+   "A continuity certificate from her previous fund.",
+   "October 12."
+  ],
+  "json_failed": false,
+  "input_sha": "bc8434ff58780ecd"
+ },
+ "health_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 17 per prescription.",
+   "No, he will pay the full price.",
+   "2 medications."
+  ],
+  "json_failed": false,
+  "input_sha": "bacaef1bfa13b01b"
+ },
+ "health_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "On the 1st of the following month.",
+   "No, this month's fees are not refundable.",
+   "Elia and Yonatan."
+  ],
+  "json_failed": false,
+  "input_sha": "4e1f89e00508d64f"
+ },
+ "health_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Until 22:00.",
+   "No, it depends on her availability.",
+   "Since 08:30 this morning."
+  ],
+  "json_failed": false,
+  "input_sha": "f30a0170dc0ea1ad"
+ },
+ "health_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 55 per month.",
+   "If the military service certificate is submitted within 60 days of the rate change.",
+   "At the beginning of October."
+  ],
+  "json_failed": false,
+  "input_sha": "49ce4c033ba0b19d"
+ },
+ "health_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 14 business days after approval by medical review.",
+   "If a doctor required an escort in writing, up to NIS 3,000.",
+   "58402"
+  ],
+  "json_failed": false,
+  "input_sha": "9dbca7b8a915c8f6"
+ },
+ "shop_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 7 business days.",
+   "If the delay was caused by an incorrect address or the customer being unavailable at delivery.",
+   "660417"
+  ],
+  "json_failed": false,
+  "input_sha": "cb3232c4dc3c9a6a"
+ },
+ "shop_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "10% of the credit amount, subject to presenting drop-off confirmation.",
+   "When the item is returned via a chain pickup point.",
+   "October 24."
+  ],
+  "json_failed": false,
+  "input_sha": "de893592a1eac3c7"
+ },
+ "shop_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 48 hours.",
+   "No, if the tear could not have been noticed at delivery.",
+   "NIS 6,490."
+  ],
+  "json_failed": false,
+  "input_sha": "f1958bfd4603756e"
+ },
+ "shop_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 29.",
+   "No.",
+   "NIS 160."
+  ],
+  "json_failed": false,
+  "input_sha": "4841db9b18f8c4f9"
+ },
+ "shop_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 100.",
+   "No credit will be given.",
+   "3 installments."
+  ],
+  "json_failed": false,
+  "input_sha": "9f9299135efbdc94"
+ },
+ "shop_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 200, excluding delivery fees.",
+   "Only if the 1+1 products are removed or the amount excluding promotional products exceeds NIS 200.",
+   "NIS 180."
+  ],
+  "json_failed": false,
+  "input_sha": "812ece10e9a79b41"
+ },
+ "shop_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 199 per year.",
+   "If she cancels within 30 days of renewal without having used the benefits since renewal, or within 60 days if no reminder was sent.",
+   "NIS 49."
+  ],
+  "json_failed": false,
+  "input_sha": "a94044529e457b89"
+ },
+ "shop_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 2,000.",
+   "No, because the product value does not exceed NIS 2,000.",
+   "4471."
+  ],
+  "json_failed": false,
+  "input_sha": "1757a5f353a4fe3f"
+ },
+ "util_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 14 days of the bill being issued.",
+   "As a credit on her next bill.",
+   "About NIS 450."
+  ],
+  "json_failed": false,
+  "input_sha": "3464474cf9124528"
+ },
+ "util_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 4 hours.",
+   "When the warnings were not sent properly.",
+   "NIS 870."
+  ],
+  "json_failed": false,
+  "input_sha": "bed4822bef8ac467"
+ },
+ "util_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 30 days, less any debts.",
+   "No, a new request must be submitted.",
+   "December 1."
+  ],
+  "json_failed": false,
+  "input_sha": "2f4b66fa0c536fa6"
+ },
+ "util_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "30% on up to 3.5 cubic meters per month.",
+   "The account must be transferred to Shaul's name, with his daughter's written consent, provided he lives there permanently.",
+   "Since age 67."
+  ],
+  "json_failed": false,
+  "input_sha": "7d0ab9b489e7e6bb"
+ },
+ "util_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "20% on energy consumption from 23:00 to 07:00; no discount at other hours.",
+   "At the start of the next billing period, unless requested in the last three days of the current period, in which case it takes effect the period after next.",
+   "Two months ago, in September."
+  ],
+  "json_failed": false,
+  "input_sha": "8173bd8149ad9d5b"
+ },
+ "util_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "Within 5 business days.",
+   "Using the meter's stored data once communication is restored. If that data is lost, the charge is based on average consumption during the 30 days before the fault.",
+   "Since November 11."
+  ],
+  "json_failed": false,
+  "input_sha": "742bc1ba2d91569f"
+ },
+ "util_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "NIS 45.",
+   "When the technician initiates it without a customer request or a defect.",
+   "October 18."
+  ],
+  "json_failed": false,
+  "input_sha": "f1d5bb183e58efc7"
+ },
+ "util_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "answers": [
+   "140 kWh per installed kilowatt for each month of delay.",
+   "Not immediately. Surplus is credited toward future bills for up to 24 months; any unused balance is then paid at a reduced rate.",
+   "September 3."
+  ],
+  "json_failed": false,
+  "input_sha": "545b294e94e97c64"
+ }
+}

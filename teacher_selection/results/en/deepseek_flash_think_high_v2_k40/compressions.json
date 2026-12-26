@@ -1,0 +1,482 @@
+{
+ "ins_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "I filed claim three weeks ago haven't heard back. Agent: Michal. claim number? 48213. assessor came November 2. assessor's report reached yesterday. Nativ Plus processing up to 21 business days from receipt report. car off road two weeks. ride to work costs 60 shekels. private Galil Garage.\n\nNativ Plus Plan. Ofek Insurance complete review notify policyholder within 21 business days receiving report. replacement vehicle up to 12 days, provided vehicle off road due covered damage located network garage. not provided when repaired outside network; policyholder receive NIS 90 per day up to 7 days. deductible own-damage NIS 1,450 not apply windshield claims. Coverage not include damage while driven by driver not listed policy. policyholder may request written update any time, company respond within 3 business days. request replacement vehicle must be submitted to service center before vehicle collected from garage, delivered within 24 hours request. replacement not provided windshield-only or third-party claims.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40641711229946526,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "ins_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: This is the third time I'm calling you this week!! nobody gets back to me Agent: Avi. Customer: Ronit Sagi. I've been insured under Briut Zahav for 4 years and I paid the physiotherapist, Dr. Merav Alon, by bank transfer, and I sent you photos of the receipts. Agent: you submitted 6 receipts of NIS 280 each. Customer: I submitted them on October 1! It's been 'being processed' for a month and a half. message saying only part will be refunded. Agent: The referral from the orthopedist is in your file, so that's not the problem. Customer: the call center told me it would arrive by end of October. if this isn't sorted out today, I'm filing a complaint. Agent: I don't want you to call a fourth time. Briut Zahav Policy. The policyholder is entitled to reimbursement for physiotherapy treatments, up to 12 treatments per calendar year, at a rate of 70% of the treatment cost and no more than NIS 150 per treatment. A condition for reimbursement is a referral from a physician, issued before the first treatment began. Treatments performed before the referral date are not eligible. A reimbursement request must be submitted within 90 days of the treatment date, and the company will transfer the reimbursement within 30 days of receiving all required documents. Reimbursement is calculated on the basis of the original receipt only; a photo of a receipt or a bank transfer confirmation does not constitute proof.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.3993453355155483,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "ins_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "I don't know. HaDekalim Street, third floor, 11 years; ten days ago, Tuesday night, my wife heard dripping. Pipe burst upstairs neighbor's. Neighbor Moshe said insurance but doesn't remember with whom. We called plumber same night, paid NIS 1,200 for finding leak; contractor says replacing parquet cost NIS 18,000. I'm insured under Bayit Batuach Murhav. two kids.\nShimon, this is Dana.\nfan running a week and a half. I'm not sure whether claim from you or neighbor's insurance. Someone told me if it came from neighbor, it's not your business. contractor wants NIS 5,000 deposit this week, if I get back. One more thing, drying machine company Yavesh-Tech, NIS 250 per day, eight days.\nNot something I can tell you. Don't worry.\nI called plumber myself, not through service, two in morning, didn't occur to me. I don't get deductible both structure contents. bookcase ruined, not sure saved. Saw number policy page, didn't understand whether per damage or per year.\nspoke agent Thursday, didn't get back. don't want wait another week. not trying profit.\nSection 4 – Bayit Batuach Murhav.\nWhere source is another apartment, policyholder may file claim with Hof Mivtachim Insurance; no obligation to first contact third party's insurer.\nDeductible is NIS 950 per damage event and not calculated on annual basis.\nLocating and repairing source by plumber on behalf company, available 24 hours a day.\nIf policyholder hired private professional without coordination, reimbursed up to NIS 600 only for locating and repairing damage, provided that tax invoice and professional's report presented.\nCoverage does not include replacing pipes deteriorated due to age or rust, and does not include gradual damage caused by continuous dripping.\ndeposit paid to contractor is not refunded, but factored into insurance benefits after claim is approved by assessor.\ncompany will send assessor to apartment within 5 business days of claim being opened.\nDamage reported within 14 days of discovery; late reporting does not void coverage, but may reduce benefits if additional damage caused by delay.\nWhere temporary evacuation apartment required due to damage, company pay alternative accommodation costs up to NIS 400 per night and no more than 10 nights.\nReimbursement for drying apartment with dedicated equipment only if drying by supplier approved in advance by company.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40064446831364126,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "ins_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Adi from Knafayim Travel Insurance.\nCustomer: Globus Basic. Austria 9 days, from December 20.\npolicy issued 3 days ago, haven't added extensions.\npolicy does not include skiing, snowboarding or winter sport.\nPolicyholder must purchase Snow Add-on $11 per day, all days and not only skiing days.\nadd-on may be purchased up to 48 hours before departure from Israel only; after that time, during stay abroad, cannot be added.\ncovers helicopter rescue up to $50,000, refund ski-lift pass paid in advance not used due to injury, up to $300.\ndoes not apply skiing outside marked slopes and does not apply policyholders over 70.\nSki equipment not included Snow Add-on.\nCancelling add-on after departure from Israel not entitle policyholder refund.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.41403508771929826,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "ins_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "I want to cancel life insurance.\nLiat from Ogen Life.\nGilad Peretz. Ogen Family policy. no retention, don't have time.\npolicy has been active since March 2019, monthly premium NIS 186. coverage NIS 1,200,000, beneficiary Shira Peretz.\nno reason to pay twice. charged on 10th of month, not going to fund month for nothing. if need to sign, email it, not by mail, no patience for branches.\nrequest isn't enough unless recorded as declaration, I can record you, it'll take 2 minutes.\nAfter 8 years of payments no sense it vanishes.\n\npolicyholder may cancel by recorded declaration. cancellation will take effect 3 business days after notice received by company. Premium paid for month cancellation takes effect refunded on a pro-rata basis within 14 days of cancellation date. Ogen Family policy has no surrender value and no refund of premiums paid in previous periods. Cancellation does not cancel coverage for insured event occurred before cancellation took effect. policyholder who cancelled policy and wishes to renew within 60 days may do so without medical underwriting, provided no change in health; after 60 days, rejoining under current terms required. policyholder will receive confirmation within 7 days of cancellation. cancellation request not recorded as declaration will not considered cancellation notice. If policyholder holds additional policy, cancellation will apply only to policy specified in notice and not other policies.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4036036036036036,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "ins_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: got charged twice 89 shek this month for dog insurance\nTomer from Parvati Insurance. pet's name? Shoko. Kelavlav Mugan. not ok, two charges nov 4\nregular payment on 4th every month, one charge. when money back? dont tell another month\nWhere charged more than once same insurance month, excess charge refunded original payment method within 10 business days inquiry. refund not subject handling fees. If double charge continues two consecutive months or more, policyholder receive 15% discount following month's premium. refund not made cash or transfer account other than one payment collected. refunding does not affect coverage, coverage continues without interruption. inquiry double charge submitted within 6 months of charge date; after that reviewed company's sole discretion. In event of general payment processing malfunction, company send notice policyholders within 3 business days, no need contact service center refund.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40524781341107874,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "ins_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: Noam got license two weeks ago, he's 18. I'd like him drive my car.\nAgent: Hana, Roi from Derech HaMelech Insurance. Noam policy needs updated. Mekif Mishpachti plan drivers aged 24 and over only.\nCustomer: I pay NIS 3,840 per year. last year I had one claim headlight. whether he can drive tomorrow, has to get work at seven morning, at bakery, and there's no bus at that hour.\nMekif Nahag Tzair – Policy Extension for Driver Under 24. policyholder on Mekif Mishpachti plan may add driver between 17 and 23 switching to plan. Additional premium 62% existing annual premium, pro rata until end insurance year. Driver with less than one year driving experience considered new driver, increased deductible NIS 3,500 on every own-damage claim. Coverage additional driver take effect only after written confirmation from company and additional premium paid, not from date telephone inquiry. Driving new driver without accompanying driver during accompaniment period required law is not covered, company will not pay insurance benefits for damage insured vehicle. Third-party coverage not affected. Young driver extension may cancelled any time, excess premium refunded pro rata. Extension request may submitted on company's website or service center, company send written confirmation within one business day. Policyholder must present copy additional driver's license; confirmation completed driving lessons not required. Young driver cannot added policy on which more than 2 claims filed last three years, without special underwriting approval.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4020442930153322,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "tel_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Assaf Barak. I got NIS 310 charge data abroad, don't understand why. bought Masa Plus package. Assaf, Noy Gali Communications. Customer: I was Georgia, October 3 to 10. Agent: package activated October 3. extra charge 3.1GB beyond allowance. Georgia on package's list. sent message October 6 you'd used allowance. Customer: rep said unlimited. not pay something nobody explained. Masa Plus Package. includes 5GB data and 60 call minutes for 30 days from activation, price NIS 59, 45 destinations listed Gali Communications website. not unlimited. Once allowance used up, browsing NIS 10 per 100MB up to NIS 400 per month. customer may block after allowance used up. charge not cancelled if usage notice sent customer. Incoming calls abroad not included. additional package may be purchased any time activated immediately purchase. only destinations on list; data destination not on list charged even if active. notice sent SMS only not email. customer who disputes charge may submit written objection company respond within 14 days receiving.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.39901477832512317,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "tel_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: paying for Sib 1000 getting 90 Mbps for two weeks can't work\nAgent: Yaron from Sib-Net.\nCustomer: Ido Shemesh. don't tell me to restart router, done ten times.\nCustomer: two meters from router last week worked want technician not paying a cent can't wait all day called November 4.\nAgent: schedule technician paying for visit depends whether fault our side or yours depends router whether ours or not.\nCustomer: your router joined March pay NIS 15 month for it If you don't fix this week want credit whole period If replace router bring new one works not another used.\ncustomer Sib 1000 entitled maximum 1,000 Mbps wired.\nwireless not guaranteed speed test valid only when computer to router by cable.\nvisit within 3 business days of inquiry.\nnot charged when fault company's infrastructure or router supplied by company.\nWhen fault customer's private equipment or home network customer charged NIS 149.\nIf more than 7 consecutive days wired speed lower than 40% plan speed customer credited pro rata days provided reported to service center.\nNo credit preceding first report.\ncustomer whose fault not fixed within 30 days of report may disconnect without exit fees.\nrouter remains property company must returned within 14 days of disconnection not returned charged NIS 350.\nvisits scheduled Sunday to Thursday between 08:00 and 20:00 Fridays until 13:00.\ncustomer not present scheduled time not cancel at least 4 hours advance charged even if fault company's infrastructure.\ntechnician may replace faulty router no additional cost.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.41680672268907565,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "tel_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: waited quarter hour.\nWe have Family 4 Lines package three years.\ndaughter Yael moving Haifa, son enlisting next month.\nonly line left, no point paying NIS 219 month four lines.\nyear ago bought phone in installments, don't remember how much left.\nwhat happens if cancel everything move another company.\nMargalit, this is Kobi from Orbit Cellular.\nif cancel, things to consider.\ndon't want bill for thousands shekels.\nwhen joined rep told no commitment, friend says family packages always penalty.\nif don't cancel everything, other three lines keep mine, still pay family package price?\nAgent: 8 payments NIS 74 left on device.\nif cancel pay all once?\nson, when enlists, soldiers plans.\nIf moves to soldiers' plan, is part package or come out?\ndon't like pressure.\nby when decide.\nYael starting contract another company December 1, asked whether needs do anything or whether ports number.\ndon't want her left without phone day or two when in new city.\nhusband asked: if cancel son's phone locked to you? he wants keep using in army.\npackage not include commitment period, customer may cancel or reduce lines any time without exit fees.\npackage price NIS 219 per month, only when at least 3 lines active.\nIf fewer than 3 lines remain, remaining moved single-line plan at price list starting next billing cycle.\nPorting number to another company, at initiative of receiving company, not require customer contact Orbit Cellular; line disconnected only once porting completed, no interruption in service.\nCancelling package not cancel device purchase agreement.\nremaining installments device continue collected original dates, immediate repayment not required unless customer requests.\ncustomer who asks settle balance single payment receive discount 5% of balance.\nline moved to soldiers' plan separate and not counted number lines family package, even if registered same account holder.\nsoldiers' plan requires presenting military ID within 30 days of switch.\nrequest cancel or reduce lines take effect end billing cycle in which submitted, bill sent within 10 days of closure.\ncustomer who wishes keep device cancelled line may do so, not locked Orbit Cellular network.\nWhen moving single-line plan, phone number voicemail kept, no additional payment required.\nrequest reduce lines submitted personal area, without speak agent.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4008810572687225,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "tel_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Maya from Keshet Mobile. How old are you? 27. Agent: don't have active discount. Customer: letter from registrar from september. Student 39 Plan. degree at recognized institution. NIS 39 per month, compared with NIS 59. valid proof enrollment current year. not available over 30 at joining. 100GB data and calls within Israel does not include calls abroad. enrollment renewed every year by October 31; customer does not renew proof moved to Free 59. no switching fee and does not require replacing SIM. certificate programs or short courses not eligible. discount cannot combined with another discount on same line take effect at next billing cycle after documents approved. customer up to 30 on another plan switch via app, uploading photo proof enrollment. proof reviewed within 2 business days, customer receive notice approval or rejection. limited one line per student and cannot transferred to family member.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40793201133144474,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "tel_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: lost phone yesterday\nAgent: Guy from Zerem Cellular blocking now\nCustomer: Dor Almog.\nAgent: line blocked 14:10 Zerem Free plan no usage charged\nCustomer: buying phone tmrw has eSIM when does it work? cant be bothered going branch and dont feel like waiting mail do i keep paying month while line blocked? no sense\nDuring blocking customer pay monthly fee no credit blocked days. physical SIM NIS 25 by mail within 3 business days or branch. eSIM does not involve payment activated within 15 minutes provided that customer verifies identity code email. eSIM cannot activated while line blocked; release block requested before activation. block not released within 90 days lead disconnection line. phone number retained throughout blocking. customer who finds device may release block. When replacement card issued previous card deactivated cannot reactivated. eSIM issued only on device supports technology customer responsible checking before request. Contacts and photos stored on device not restored by company.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "tel_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: November bill price of Triple Tedder from NIS 149 to NIS 239. I didn't receive advance notice.\nAgent: Orna, Sagi from Tedder Communications. you joined on November 1, 2025 promotional price one year, promotion ended end October.\nAgent: notice sent October 12 to old email address on your account. no arrears in past year.\nCustomer: I updated it in August by phone and that's not my fault.\nAgent: notice didn't reach your current address.\nCustomer: if the new price stays, I'm considering leaving. I'd rather not pay courier unless I have to.\n\npromotional price given 12 months from joining. At end price updated to NIS 239 per month. company will send customer notice of new price at least 21 days before change. If notice not sent, price not apply until 21 days passed from date proper notice sent, customer credited difference for period charged improperly. customer may choose retention price NIS 189 per month additional 12 months, provided no payment arrears past year. Ending service does not involve exit fees. Upon ending service, set-top box and router returned within 14 days; equipment not returned charged NIS 290 set-top box and NIS 350 router. Returning equipment via courier costs NIS 39. objection to charge may be filed within 6 months bill date. credit for improper charge given next bill, not refund. customer who asks to end service receive confirmation disconnection date, final charge pro rata up to disconnection date.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.3996655518394649,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "tel_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "dental clinic on HaRimonim Street, Business Pro package with 5 lines. From Sunday morning until Tuesday evening, the landlines didn't work. Patients couldn't call and some didn't show up. secretary, Tova, spent three days calling patients. we lost at least 12 appointments and each appointment is NIS 450. I want compensation, not a ten-shekel credit. Lia from Migdal Kesher. infrastructure fault opened on November 8 and was closed on November 10. Benny Rosenthal. Nobody sent us any notice, not SMS not email. Tova tried calling your call center on Monday with no answer. you pay NIS 640 a month and you're not registered for alerts. nobody told me about alerts service. I've spoken with another company and they're ready to port five numbers. They told me there's a commitment until March 2027 and if I leave before then I pay a penalty. if I'm leaving because of your fault do I pay a penalty? reception number I can't lose even for single day. company guarantees 99.5% availability of landline telephony services. fault lasting more than 24 consecutive hours entitles customer compensation at 1/30 of monthly fee for each day plus NIS 200 per incident. Compensation does not include loss of income profits or indirect damage. customer registered for alerts will receive notice of fault within two hours of opening; customer not registered will not receive notice. commitment period is 24 months. Leaving before the end exit fee NIS 150 per line no exit fees charged if during 90 days preceding request a fault of more than 48 consecutive hours was recorded. numbers continue to operate until porting completed. router and PBX must be returned within 21 days of disconnection equipment not returned will be charged NIS 1,800. compensation request must be submitted in writing within 60 days of the fault being closed. Compensation will be given as a credit and not as cash or check. customer wishes to register for alerts service at no cost. During porting company will allow temporary call forwarding to mobile number free of charge for up to 7 days.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40186915887850466,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "bank_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Gefen Gold statement NIS 1,240 charge from store that I didn't make. Nadav from Gefen Bank. Hadas Koren. charge October 28. I haven't given it, not even partner. Hadas. charge from same site, NIS 9.90, day before. I didn't make that either. Gefen Bank Cards. customer who disputes transaction they did not make may submit notice within 30 days receiving statement. Upon receipt, card blocked bank temporarily credit customer with amount within 5 business days. bank investigate dispute within 45 days credit final if not proven transaction made by customer. No credit for transaction made by family member or person to whom customer gave card or details. Charges up to NIS 10 from same merchant as part same dispute, no need separate notice. replacement card following dispute not involve fee, sent within 7 business days to address registered with bank.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "bank_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: don't know. Bracha Ohayon, account at branch on HaNevi'im Street for more than 30 years. A week ago my son, in Canada, transferred money, NIS 85,000. yesterday morning, everything is blocked. I can't transfer, the card doesn't work. I didn't do anything wrong, he's working high-tech for ten years. Agent: Eliezer from Karmim Bank. account restricted related to transfer from abroad. Customer: Nobody called, nobody sent, nothing. pay the contractor a NIS 12,000 deposit by Thursday, otherwise he takes another job. the electricity, I don't want them cutting off my electricity. pension comes on the 1st of the month, will that be blocked? Customer: branch, yesterday, they told me it could take a month. I can't wait a month. my son can send document from his bank in Canada. deposit, I hope nothing happened to it. Customer: I'm not good with computer, granddaughter, Avigail, helps me and only comes home on weekends. Agent: I won't ask for password or code. incoming transfer from abroad exceeding NIS 50,000 may result in temporary restriction, until the review of the source of funds has been completed. bank will send customer notice of the restriction within one business day. standing orders continue to be executed, as will fixed charges set up before transfer date, and incoming credits received. outgoing transfers and debit card will not be permitted until the review is completed. customer must provide confirmation from sending institution attesting to identity of sender, and document explaining purpose of transfer. review will be completed within 7 business days receipt all documents. Documents may be submitted at branch, through website, or attorney-in-fact authorized in writing. customer may request release up to NIS 15,000, subject to branch manager's approval. Bank representatives do not ask password or card details in phone call. customer who has not provided documents within 30 days of notice may be required to return funds to sender. restriction does not affect deposits and savings, will continue to earn interest. customer may file complaint with bank's Public Inquiries Officer.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40047675804529204,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "bank_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Sapir from Eshkol Bank. Germany. 2,000 euros. to brother's account, first time i'm sending app today\nEshkol Basic 15:20.\ntransfer abroad via app or website fee 0.2% of amount, no less than NIS 45 no more than NIS 250. branch double fee. Transfers to eurozone reach account within one business day, other countries within 3 business days. fee not include fees intermediary banks abroad, which may deducted from amount. transfer exceeding NIS 50,000 in single day via app not possible, must carried out branch. transfer after 14:00 treated as if next business day. transfer may be cancelled only as long as not sent beneficiary's bank. regular beneficiaries abroad transfers not require verification. transfer to new beneficiary exceeding NIS 10,000 require identity verification one-time code.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4175084175084175,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "bank_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: close account. no patience. Hila from Rimon Bank. Whose account? Nir Avraham. not interested offers. Agent: account has NIS 23,400, NIS 40,000 maturing January 20, 4 standing orders and Rimon Business card. Customer: break deposit now transfer. standing orders, I don't want them, as of today. checkbook, 10 checks. don't tell me come branch, don't have time, work until seven evening. Agent: deposit if closed before maturity, standing orders transferred depending how close. If choose switching service if use form some on you. what date everything done? nothing to do with you by end of month. salary 10th of month what if account closed? Rimon Bank. account closed within 7 business days of receipt, provided no debts. Closing not involve fee. deposit broken before maturity date refunded principal only, without interest, no early-withdrawal fee. Standing orders transferred receiving bank only if customer chose switching service; when closing form customer updating beneficiary. Unused checks must returned or destroyed, check after closed not honored. Credit cards cancelled closing date, future charges already approved collected from balance before transferred. balance transferred receiving bank within one business day of closing date. confirmation closure sent customer within 10 days. customer not receiving credits to account after closed. Credits within 90 days of closure forwarded receiving bank, later returned sender. documents available customer 12 months after closed.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4007220216606498,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "bank_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "app locked after password wrong 3 times blocked 24 hours. need pay rent today. Ofir from Arazim Bank. Bar Yosef. Arazim Young Account. landlord waiting till 18:00 after that starts trouble. lock kicked in at 11:40. rent 3,900. cant come branch at work. card working or blocked. After 3 failed login attempts app locked 24 hours. lock does not block account itself: cards operate. lock released before end service center verifying identity. Release not possible if phone number changed last 30 days. After release customer required choose new password. During lock transfer up to NIS 5,000 per day through agent without fee provided payee on approved list. new password does not involve payment. customer locked 3 times in one month asked verify identity at branch. Releasing lock does not involve fee carried out during service center's hours until 22:00.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.41002949852507375,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "bank_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: third story bank this month. Two and a half weeks ago I was approved Green Car Loan NIS 95,000 car from dealership Ramat Gan. signed documents branch November 2. Today 15th money hasn't gone through. dealership telling if they don't get payment by Wednesday releasing car I lose price locked in, price gone up NIS 6,000. someone called Thursday said document missing didn't say which nobody gotten back.\nAgent: Keren Tzukim Bank. Customer: Avner Shalom.\nAgent: What's missing sales invoice from dealership car's chassis number. car order sent isn't enough doesn't have chassis number. You should have been notified November 5 found no record notice sent. failure our side.\nCustomer: bank sat on file two weeks without telling me. how long it'll take from moment send invoice? if because delay I lose car cancel loan do I pay fee? I don't intend pay. Interest start from signing date or day money goes through?\nAgent: I'm recording complaint I'll forward Public Inquiries Officer.\nCustomer: record demanding compensation price difference NIS 6,000 if happens. I'm not saying it will happen if it does documented I warned you. dealership said can send invoice directly tomorrow if you give them address. if first payment can be postponed?\nAgent: I've recorded demand complaint number 20931. I'll give address sending invoice.\nloan up to NIS 150,000. Disbursement conditional sales invoice dealer vehicle's chassis number; car order or price quote not sufficient. funds transferred dealer within 2 business days receipt all documents. invoice sent directly dealer consumer credit department's email priority. Interest accrue only from date funds transferred dealer not signing date. bank notify borrower missing document within 3 business days signing date. borrower cancel within 14 days disbursement without fee; cancellation before loan disbursed not involve payment. bank not responsible price changes dealer not compensate price differences unless delay bank's negligence. Complaints handled by Public Inquiries Officer respond writing within 30 days. borrower request one-month postponement first payment without fee. loan not disbursed within 60 days signing date cancelled automatically all fees refunded. bank provide repayment schedule within 5 business days loan's disbursement.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "health_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Rivka, Itai is 7, I'd like to book checkup and scaling. Is that covered?\nLiron from Noga Health Services.\nmembers of Noga Plus since September 1, 2025.\nItai had checkup in March, clinic Kiryat Bialik.\ndentist said come every six months.\nChildren up to 18 members entitled to checkup and scaling once per calendar year, no co-payment, at Noga clinics.\nadditional checkup same calendar year with co-payment NIS 45, provided at least 6 months since previous checkup.\ngeneral anesthesia not included.\nFissure sealing children 6 to 14 with no co-payment.\nTreatment by private dentist outside network not eligible for reimbursement.\nEligibility begins after qualifying period of 3 months from joining.\nappointment scheduled within 21 days at most.\nA child did not attend appointment and did not cancel in advance will be charged no-show fee of NIS 25.\nAppointments for children afternoon, until 19:00.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40974212034383956,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "health_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: transferred twice. Shoshana Friedman, my husband and I switched to your fund about a month ago, on October 12, from another fund we'd been with twenty years. We moved to Kfar Vradim and your clinic, a five-minute walk, we had to drive to Nahariya. I want join Rikma Mushlam. I won't get anything the first year.\nAgent: Aviv from Rikma Health Fund.\nCustomer: if you move from another fund where you had supplementary insurance. paid every month, never missed. don't understand. daughter abroad back in three weeks. I'm 66 my husband, he's 69. With previous fund we paid about NIS 310 a month. If it's lot more, need think. if I join today, what date does it start? I don't want pay whole month if it only starts at end.\nson, Elchanan, lives in Be'er Sheva. family discount, if so worthwhile. if complicated, I'll know what to tell them.\nRikma Mushlam Plan\nMember joining plan entitled services after qualifying period: 3 months private specialist consultations, 6 months tests diagnosis, 12 months surgery.\nMember transferred another fund joined plan within 90 days transfer, was member supplementary plan previous fund continuously at least 12 months, exempt qualifying periods, provided that they submit continuity certificate from previous fund.\nExemption does not apply services not included previous plan.\nMonthly membership fee member aged 60 to 69 NIS 168, NIS 168 more spouse same age.\nEligibility begins 1st of month following joining.\nAdult children over 18 not included parents' membership must join separately; family discount 5% given three or more memberships same address.\nContinuity certificate can be submitted personal area, email or branch.\nFund confirm receipt document within 5 business days.\nMember joining plan may submit claims only services provided after eligibility begins.\nPrivate specialist consultation involves co-payment NIS 120 per visit limited 6 visits per year.\nJoining plan done personal area, call center or branch, no medical examination required.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4005069708491762,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "health_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Rotem Dror Health Fund. Yoav. antibiotics. in basket. prescription yesterday. Dror Basic? you've picked up 2 medications this month. buying at pharmacy, not yours. whether pharmacy has agreement. When purchasing medication included in health basket, by prescription, member pay co-payment NIS 17 per prescription at Dror pharmacies or pharmacies with agreement, or 10% of medication price, whichever higher. When purchasing at pharmacy has no agreement with fund, no discount member pay full price. quarterly co-payment cap NIS 340 per member; once reached, no further co-payment until end quarter. Medications not in basket not included in cap. prescription valid 30 days from issue date. Senior 50% discount co-payment, subject to income test. prescription chronic medication renewed without visiting doctor. spouse registered same account not included member's cap each separate cap.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4174757281553398,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "health_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Cancel Inbar Kesef. Today. I don't use it. Three years paying and haven't been to doctor once. Naama from Inbar Health Fund. membership under? Ariel Katz. I want refund I paid this month, NIS 74, because didn't use. don't charge me again. member since January 2023, two children, Elia and Yonatan, registered. If they're on it, cancel them too. basic coverage isn't affected, only supplementary. monthly charge on 1st of month. Joining takes one click. three lines: when takes effect, this month's payment. cancellation will take effect on 1st of following month, fees for month in which request submitted not refunded. Cancelling parent's membership does not automatically cancel membership of children registered; names of children whose membership cancelled must be stated explicitly. member who cancelled membership and wishes to rejoin within 24 months required to complete full qualifying periods and seniority not recognized. member who cancelled plan while undergoing pre-approved treatment not yet completed will continue to receive treatment until it ends provided treatment completed within 60 days. Confirmation of cancellation sent within 7 days. cancellation in call will take effect only after identity verification of member registered as payer. member who wishes to cancel only children's membership while keeping own may do so.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40476190476190477,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "health_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: app wont let book GP appointment, error 502\nAgent: Eden from Yuval Health Fund.\nCustomer: Lior Hadad. appointment with Dr. Wallach before thursday,\nAgent: general fault in app since 08:30 this morning.\nCustomer: only after 16:00 dont book other doctor, i only want her\nDuring general fault booking through call center involves no waiting time, call center extended hours until 22:00. appointment with family doctor scheduled within 3 working days at most. appointment with specific doctor patient's choice is not guaranteed within this time frame, according to doctor's availability. patient did not attend appointment and did not cancel it up to two hours before its time will be charged no-show fee NIS 30. Medical letters that do not require examination can be requested issued within 2 working days. patient may ask join waiting list earlier appointment with doctor they chose, notice sent if appointment becomes available.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40947075208913647,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "health_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: Pnina Golan. November charge Shahar Mishpachti plan from NIS 196 to NIS 251, didn't understand.\nAgent: Matan from Shahar Health Fund. membership are three children.\nCustomer: Nobody told us, not that I saw.\nAgent: one of children. He moved category.\nCustomer: Raphael. He turned 18 beginning October. soldier in regular service, earns almost nothing.\nAgent: whether special for soldiers.\nCustomer: if discount, whether retroactive this month, don't want to run to branch twice. Raphael only comes once every two weeks.\nChildren up to 18 child rate NIS 22 per month, three or more pay only two. When child reaches 18 young adult rate NIS 55 per month starting month following birthday. soldier regular service entitled continue child rate until end service, provided military service certificate presented. discount apply from month certificate submitted and not retroactive, except if within 60 days of rate change. Notice of change age category sent payer by email only, 30 days before change. service certificate submitted via personal area, no need come branch. discount for soldiers does not apply career soldiers. At end regular service, member charged young adult rate, without notice. member who disputes charge may file objection via personal area within 6 months of charge date, response within 14 days. credit for overcharge on following month's bill.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4083969465648855,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "health_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "fourth time calling. Yehuda Mor, Nitzan Ilit member eight years. July I had knee surgery in Vienna, after offered appointment only eight months. I got prior approval dated June 20. on August 4, submitted hospital invoice, 21,000 euros, surgery summary, receipts hotel and flights. More than three months passed since then, I haven't received single shekel. agent couldn't find file. I'm 64, don't have energy. Tehila Nitzan Health Fund. won't end until you know where stands. invoice English, don't understand why needs translating. you only refund up to amount, didn't say how much. how much supposed get, not roughly. file completed October 29, after translated surgery summary received, approved medical review two days ago. delay summary German, not invoice. notice missing translation should sent earlier. nobody told summary needed translation, found out September. hotel and flights? paid almost 2,500 euros, including wife, accompanied me. how long from approval until money in account? I was told once two weeks once month. compensation delay, or at least interest, because we paid surgery out of savings. I'm not someone complains for nothing, three months long, nobody explains. recorded request, reference 58402, will be forwarded to Public Complaints Commissioner. member underwent surgery abroad after prior approval is entitled reimbursement surgery hospitalization expenses up to NIS 70,000 per surgery, provided performed within 120 days approval. documents other than Hebrew, English, Arabic or Russian must submitted translation; invoices English do not require translation. Flight accommodation expenses reimbursed up to NIS 6,000. escort reimbursed only if doctor required escort writing, up to NIS 3,000. reimbursement transferred member's account within 14 business days file approved medical review. fund notify member missing document within 10 business days receiving file. No interest or linkage differentials paid until file completed; however delay transferring beyond timeline entitle member linkage differentials. Complaints handled Public Complaints Commissioner within 30 days. member may request advance up to 30% expected reimbursement, after file approved. request reconsider reimbursement amount submitted within 60 days receiving notice. reimbursement transferred only to bank account registered fund.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4028776978417266,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "shop_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "I ordered robot vacuum November 9 paid NIS 35 express shipping, I was promised delivery within 2 business days. It hasn't arrived. Elad from ClickMart. order number? 660417. name Moran Adler. morning, ten, order left warehouse November 12, because one of items out of stock. It's with courier and should arrive tomorrow. nobody updated me. if it went out late do I get express fee back? If order not delivered on time, shipping fee refunded to customer in full, within 7 business days. refund not given if delay caused by incorrect address or customer unavailability at delivery. If item out of stock, customer notified within 24 hours and may cancel at no cost. customer who not notified about out-of-stock item entitled, in addition to refund, to NIS 20 coupon for next order.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.3987915407854985,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "shop_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: returned coat 3 weeks ago haven't seen NIS 480, not small change\nAgent: Shani from Trendy-Box.\nCustomer: Sahar Gabay. returned through pickup point October 24. don't tell me it didn't arrive\nAgent: warehouse, inspection, credit, it doesn't move same pace.\nCustomer: NIS 25 return fee. Trendy Club member, returns free\nAgent: return fee cases where there isn't. depends on type return, which point\nCustomer: coat tags on, didn't wear once, full 480 back, when, not roughly. written twice nobody answered\nitem returned within 14 days of receipt provided not used and tags attached.\nreturn via pickup point return fee NIS 25, deducted from credit amount.\nTrendy Club members exempt return fees, provided returned via chain pickup point.\ncourier from home costs NIS 39\ncredit made within 14 business days of item arriving warehouse, and not from date dropped off pickup point.\nIf credit not made within 30 days drop-off point, customer entitled compensation 10% credit amount subject to presenting drop-off confirmation.\nUnderwear and swimwear cannot be returned.\ncustomer who prefers store credit instead of cash refund receive extra 5% on credit amount.\ncustomer who returned item bought on sale credited amount paid and not full price.\ninquiry about return not credited submitted and response given within 3 business days.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4069767441860465,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "shop_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: I'm Tzipora Dahari, ten days ago, November 5, I ordered sofa, Luna model, for NIS 6,490, plus coffee table, I paid for Assembly Plus, NIS 290, I have no one to put it together.\n\nYesterday movers came, two guys, said eight more deliveries. They assembled sofa. in the evening I see tear ten centimeters long in fabric inner side, one of legs wobbles, as if they didn't screw all the way. table they didn't assemble, left in box said not included.\n\nAgent: Nissim from Bayit VaNoi Online.\n\nThe sofa, not sure whether tear repaired or replaced. table I didn't understand why not included. It doesn't say on website it only covers some things, nobody explained.\n\nI didn't take photos while here, didn't see tear. Only took photos evening. I signed form, didn't read.\n\nif you took them same day, that counts.\n\nif technician needs come or something needs replacing, how long? Friday dinner in two weeks, grandchildren, don't want them see torn sofa table in box. I don't want pay another delivery.\n\ndefect or damage during delivery or assembly must be reported within 48 hours, with photos; may be taken after movers left. Signing delivery form does not constitute waiver defect could not noticed at delivery. defect reported on time company will send technician inspect within 7 business days. If technician determines defect cannot fully repaired defective part replaced and if not possible entire product replaced. Return delivery replacement due defect caused by company do not involve payment. Assembly Plus includes sofas beds wardrobes only does not include tables chairs shelves NIS 120 per item. customer did not receive explanation service at time purchase may request cancellation Assembly Plus fee full refund. Delivery time replacement part up to 21 days. Customer may request preferred date technician's visit subject to availability. Customer who will not be home at scheduled technician visit may arrange date no cost provided notice at least 24 hours. If entire product replaced defective product dismantled removed by company. Compensation delay replacement part beyond 21 days given at rate 5% product price.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40828402366863903,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "shop_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: free shipping?\nAgent: Hodaya from Salsala Online. Depends on order and membership.\nCustomer: Salsala VIP 160 shekels. to Eilat Gal here, it needs to get here today, ordered 15 min ago\nVIP members, membership fee NIS 19 per month, free shipping order NIS 150 or more.\nlower amount charged shipping fee NIS 14.\nbenefit not apply to Eilat, the Arava and Golan Heights, where shipping fee NIS 29 per order regardless of amount.\nSame-day delivery available orders placed by 11:00, and not available remote areas listed.\nmembership not renewed by monthly billing date cancelled, benefit not apply to orders placed after that date.\nbenefit once per day.\norder to Eilat delivered within 3 business days placed.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4006849315068493,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "shop_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "same laptop 700 shekels less somewhere else, Orit from Gadgetopia.\nAmir Stern. Order 88213. don't sell something else\nAmir. Order NIS 4,890 placed November 13, you paid 3 installments. handed last night, expected tomorrow.\nNot interested, don't want. not paying, haven't received laptop. don't tell me fine print, nobody reads\npackage on way, can't stop, two options,\nif receive package, not opening. when money goes back card, first installment came out and don't want another next month\nwhether refuse or accept and return.\nGadgetopia. customer cancel transaction within 14 days receiving product. Cancellation before handed shipping does not involve payment. After handed shipping, one of two options: refusing package upon delivery, in which case 5% transaction price or NIS 100, whichever lower, charged; or accepting returning service point, under same terms. product returned sealed packaging credited full, less fee only. product whose packaging opened, if used, credit will not be given. credit to credit card within 14 days product received warehouse; in installment, installments cancelled installment collected refunded. Gadgetopia does not undertake match price another store. Laptops launch promotion subject same cancellation terms. customer who will not be home time delivery may give refusal, package returned without another attempt.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.39959839357429716,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "shop_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: coupon doesnt work, invalid code. FRESH30.\nTal from Fresh-Li.\nCoral Abutbul. Fresh-Li Subscription member, 180 shek in cart. coupon's 30 shek off\nsent November 1. cart has products from 1+1 deal.\nwant to order before todays slot closes, dont want lose coupon, only one this month\nFresh-Li.\nNIS 30 coupon valid order at least NIS 200, excluding delivery fees.\ncoupon not valid 1+1 unless removed or order amount without promotion products exceeds NIS 200.\ncoupon single use only, 21 days from date sent.\nFresh-Li members up to 2 coupons month.\ncoupon expired will not renewed.\ncoupon cannot exchanged cash or combined another coupon same order.\ncustomer service, apply discount manually if coupon valid.\ncoupon entered order cancelled returned account remain valid until end validity.\ncoupon sent sign-up promotion cannot transferred another user.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4104938271604938,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "shop_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: Osnat Revivo. NIS 199 charge from Hadar Store from November 3, Hadar Prime renewal. I don't remember agreeing to automatic renewal. Agent: Amit. Customer: I joined a year ago, NIS 49 first year, and I never got reminder. this year I hardly bought, maybe three orders. I haven't ordered since renewal. email on file. I changed email summer and not sure updated it. If reminder went there.\nmembership renews automatically end year, list price NIS 199 per year, unless cancelled before renewal date. promotional price first year not apply renewal years. company send reminder 14 days before billing date, to email registered. customer cancels within 30 days renewal date, not placed order using benefits since renewal, full refund. Cancellation after 30 days or after using benefits pro-rata refund only, less handling fee NIS 20. If reminder not sent customer entitled full refund any time first 60 days after renewal. refund to credit card within 7 business days. email can be updated and membership cancelled in personal area. benefits end immediately upon cancellation, orders before cancellation delivered as usual. customer may disable automatic renewal in advance, membership end at end year with no further charge. cancelled membership can be renewed any time at list price.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40117416829745595,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "shop_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: don't know. I ordered smartwatch for NIS 1,350, according to tracking package delivered on Thursday, November 12, at 14:37. I was home, nobody knocked on door or called. I checked in case someone threw box. Nothing. I don't want ping-pong. My name Shlomo Biton.\nAgent: Shlomo, Rinat from Mahir-Ship. I'm not going to transfer. Courier marked delivered at 14:37, without signature.\nCustomer: I live in eight-story building with coded door. he leave without asking? In order I selected hand delivery only. It appears order confirmation email. I've never had problems.\nAgent: hand delivery only note. Courier not supposed leave package without signature. I'm opening investigation, number 4471.\nCustomer: if package isn't found? birthday next Tuesday, whether order something else. If order again, who pays? not willing pay twice same gift. camera at apartment entrance, no courier on it at time.\nAgent: courier reported two more deliveries without signature that same day, checking those too.\nCustomer: whether file police complaint, without police complaint nothing. I don't want waste day if not necessary, my wife doesn't know yet I want it to stay that way.\nAgent: I'm opening procedure package marked delivered not received.\n\nPackage Marked Delivered Not Received – Mahir-Ship. customer package not received may open investigation within 7 days reported date. investigation completed within 5 business days. Where hand delivery only, shipment marked delivered without recipient's signature, responsibility Mahir-Ship, customer compensated up to NIS 2,000, without needing wait investigation to end. compensation transferred within 10 business days investigation opened. no police complaint required, unless value of product exceeds NIS 2,000. customer must provide purchase invoice and order confirmation includes delivery instruction. camera footage not mandatory. If package found after compensation paid, customer may choose whether to return compensation or package. Re-shipping replacement product not involve shipping fees. Mahir-Ship inform merchant investigation's results. customer received compensation not charged shipping fees replacement order even if placed another website same merchant.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.3992490613266583,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "util_01|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Nechama Shapira. I got bill for September–October of NIS 1,180, usually pay about 450. Something doesn't look right. Ilan from Nitzotz Electric. reading was estimate, not actual reading, meter reader couldn't get to meter. I was abroad beginning October. can take photo. if I used less, will I get money back to my bank account? I already paid direct debit November 10. When meter cannot be read, bill issued. customer may send photo within 14 days bill issued, corrected within 5 business days. No interest or late fees on bill under review. If bill issued based estimate for 3 consecutive periods, customer required allow access meter or schedule reading; otherwise visit fee NIS 85. Nitzotz Fixed plan, 7% discount applies to consumption and not affected bill correction. refund overcharge as credit on next bill, not cash refund, unless customer explicitly requests otherwise.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4011299435028249,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "util_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: You cut off electricity this morning without notice\nReut from Or-Li Energy.\nHaim Saada. debt NIS 870 nobody sent. No letter, no message, nothing.\nAgent: disconnection today 09:15 debt two bills.\nCustomer: I didn't get! don't tell me NIS 250 reconnection fee? not paying\nAgent: cases charged and it isn't. notices sent to HaNarkis Street.\nCustomer: I don't wait until tomorrow. I've been on Or-Li Basic six years never had debt these two months tough. HaNarkis Street? I moved a year ago updated you\ncustomer will be sent first notice at least 21 days before disconnection second notice at least 3 days before by mail and text message.\nNo disconnection if both notices not sent as required.\nDisconnections not carried out Fridays holiday eves or after 14:00.\nAfter full debt paid supply restored within 4 hours provided payment by 18:00; payment after time supply restored by 10:00 next day.\nReconnection fee NIS 250 charged to customer; not charged if warnings not sent properly.\nIn such case customer credited compensation NIS 100.\ncustomer cannot pay debt in full may request arrangement up to 6 installments supply restored upon first installment.\nHouseholds person dependent on electrical medical equipment lives not disconnected due to debt provided registered with company in advance.\ninquiry into notices completed within 2 business days.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4048507462686567,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "util_03|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Esther Buzaglo. Living nine years at 14 HaTe'ena Street in Afula, we've bought place on HaZayit Street, we get keys on December 1. Old apartment lease ends on December 31, landlord wants me keep paying for water until end, but we'll have moved out before. Sellers closing account, but don't know if need open a new account or if transfers automatically. Old apartment had a reduced rate because five people, don't want lose at new apartment. Esther, Yigal from Maayanot HaEmek. If I stay registered until December 31, no longer living, someone moves in, I don't want pay water. When we moved in paid deposit NIS 400, don't know if it comes back. Final meter reading closes account. Deposit I need check. Purchase contract, but haven't registered at Land Registry yet. If sellers didn't close account, don't want their debts pass. People got bill for thousands of shekels for previous tenants' debt. Documents needed, matter of sellers. want check procedure. We are five people, three kids. Old apartment already registered, don't remember. Winter we don't use much, but summer, with three kids, that's a lot.\n\nMoving and Updating the Property Occupant – Maayanot HaEmek. Customer leaving property must give notice at least 7 days, final meter reading taken on move-out date. From final reading customer not charged water even if lease not yet ended provided details next occupant or property owner have been provided. Deposit paid when account opened refunded within 30 days account closed, less debts. New occupant will open account in their name presenting purchase contract or lease; no need registration Land Registry. Debts previous occupant not transferred new occupant provided reported moving property within 30 days receiving possession. Under Tiered Household Rate reduced-price water quantity determined according number people registered property. Registration number people not transferred automatically new property, new request submitted with ID card appendix. update take effect from start billing period in which request submitted, not apply previous periods. no appointment. meter reading not involve payment. customer did not give notice leaving property continue charged until date notice.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40116959064327484,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "util_04|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Morag from Mei HaGiva. How old?\n68. Shaul. live apartment HaShikma Street\nShaul. receive old-age pension?\nyes. since age 67\nregistered account holder?\nno. daughter. account in her name, living alone two years\nMei HaGiva. senior citizen receiving old-age pension entitled to 30% discount on water rate up to 3.5 cubic meters per month. Discount only when account registered eligible person or spouse. If account registered another person's name, can be transferred eligible person's name, provided eligible lives permanently. Discount from start billing period in which request submitted, not given retroactively. must be submitted with confirmation receiving pension, processed within 10 business days. More than one discount only highest, cannot combined. does not apply business property. Renewal not required eligibility valid. Transferring account does not involve payment, requires written consent account holder.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4012158054711246,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "util_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: Switch to night plan. AC, after eleven\nDafna Kochav Energy. Whose account?\nOmri Leibovitz. ten-minute break and don't have energy\nOmri. Kochav Day 15% discount 07:00 to 17:00. smart meter, can switch.\nto start today. don't have time for technicians, don't want anyone coming house\nswitch doesn't require technician, you switched two months ago, in September. matters for cost, because limit switches.\nwhen starts, if not worth, back without penalty, not stuck on plan doesn't suit me. cost if anything, as number, not roughly\ntiming, cost switching back. Three answers\nKochav Energy. Kochav Night 20% discount 23:00 to 07:00, does not discount other hours. Kochav Day 15% discount 07:00 to 17:00. Switching requires smart meter does not require visit. request take effect start next billing period, not immediately. customer may switch once every 6 months no cost; additional switch within period fee NIS 30. no exit penalty discount plans, customer move general plan any time. discount on energy only does not apply fixed charges. switch via app without talking agent. customer who switched Kochav Night whose consumption during discount hours less than 30% total consumption receive recommendation return plan. request submitted last three days billing period take effect only period after next one.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4171779141104294,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "util_06|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "app hasnt shown usage 4 days, no data. Oz Hashmal-Plus Direct. Orel Nagar. Smart 24 plan. meter hasn't sent data since November 11. dont send technician when im not home, i only get back at 7 in evening, weekends at parents. data displayed with delay up to 24 hours. If no data more than 72 hours, fault handled remotely within 5 business days. If cannot be fixed remotely, technician visit scheduled with customer, no entry without their presence. During fault, bill calculated on data from meter's memory once communication restored, not according estimate. visit not involve payment. visits Sunday to Thursday until 20:00. If memory data lost, charge determined according average consumption 30 days preceding fault. customer receive notification once data display restored. request visit between 17:00 and 20:00 no extra cost. recurring fault same meter within 90 days handled replacing meter.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.42011834319526625,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "util_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: Jacqueline Houri. I received gas bill for October, two charges aren't clear: NIS 45 delivery fee and NIS 120 safety inspection. never paid.\nAgent: Jacqueline, Ziv from Gaz HaBayit Tzafon. see both charges. two charges.\nCustomer: I've had Gaz Shaket subscription for four years.\nAgent: last order urgent.\nCustomer: October 18 gas ran out I called, they came two hours later. safety inspection, I didn't ask, technician didn't say payment or problem.\nAgent: whether charged or not.\nCustomer: if split two payments, if mistake offset next bill, no need refund to my bank.\nAgent: opening Gaz Shaket terms.\nGaz Shaket – Gaz HaBayit Tzafon.\nGaz Shaket subscription includes delivery for regular order, within 2 business days, no charge.\nurgent order, supplied within 4 hours, delivery fee NIS 45, even subscribers.\nperiodic safety inspection once every 5 years, does not involve payment for subscribers.\nadditional safety inspection charged NIS 120 only if at customer's request or due to defect.\ntechnician-initiated check no request and no defect will not be charged.\ncharges more than NIS 100 split up to 3 installments without interest.\nBackup cylinders available subscribers NIS 9 per month, to avoid urgent orders.\ncustomer disputes charge request inspection report, company provide within 5 business days.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 1,
+  "requested_keep": 0.4,
+  "actual_keep": 0.40234375,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "ins_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: trying two days to file claim through app phone's cracked screen, photo upload freezes at 99% 'unsupported file' error. nothing works. photos with sister's phone, mine barely responds to touch. can't submit.\n\nAgent: Ori, Shiran from Rakia Digital Insurance. device insured Gadget Pro plan. format photos and how big?\n\nCustomer: No idea, photo 14 MB. uploaded 5 photos one of frame has scratch half a year ago. moved them to computer there saved HEIC extension.\n\nAgent: problem file size or format. checking guidelines.\n\nCustomer: phone fell on November 6 on bus, I bought it a year and three months ago for NIS 4,290. I went private repair lab gave quote NIS 1,100. Can I get it fixed there and send receipt? what's deadline to file this, more than a week don't want to miss it. phone is work tool, without navigation can't go out deliveries.\n\nCustomer: complaint: Sunday call center waited 40 minutes call dropped. Nobody got back. not first time, last month update address app crashed.\n\nAgent: complaint reference number 77340. device purchased Israel? original invoice? If so, email photos today, I'll add note app malfunction to file.\n\nclaim must submitted app or personal area, at least 3 photos. system supports JPG or PNG only, up to 8 MB per file; other formats or exceeding limit not accepted. policyholder unable upload files may send claims department's email, claim deemed submitted date email sent. claim must submitted within 30 days incident. deductible screen damage 15% device's purchase price, no less than NIS 350. device repaired authorized lab only, within 4 business days device handed over. private lab not authorized not reimbursed, policyholder may lose coverage. During repair replacement device available, provided insured device purchased less than 24 months ago. Coverage not include cosmetic damage not affect functionality such as scratches frame. Complaints handled Public Inquiries Department, respond in writing within 21 days. policyholder may hand over device at one of service centers or picked up home no cost. If repair not possible, device replaced equivalent device, less depreciation 1.5% per month purchase date. Coverage not apply devices purchased outside Israel, unless original purchase invoice attached.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 2,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "tel_05|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Move me Basic 29. paying 129 Ultra 5G barely use. half a year don't come close allowance\nAlon Nativ Telecom. Whose name line under?\nRoni Dahan.\nyou used 6GB last month billing cycle starts 15th every month is today NIS 129 promotional price when joined.\nstart today. don't want pay 129 this month only 29.\nTzfiya+ switch before I approve.\nDon't need never opened. don't want stuck. why no one offer before?\nIt's 15:30 now in time.\nswitch plans any time.\nswitch to cheaper plan take effect next billing cycle while more expensive plan immediately.\nswitch request received first day billing cycle by 20:00 take effect same cycle.\nWhen switching plans no double charge,\nTzfiya+ included in Ultra 5G only, not in Basic 29; upon switching discontinued content purchased through it no longer viewable.\nPromotional price time joining not retained after plan change: customer who returns Ultra 5G charged standard NIS 169 per month.\nBasic 29 includes 10GB data once allowance used speed reduced 1 Mbps no additional charge.\nplan change does not change phone number and does not require replacing SIM.\ncustomer receive SMS confirming switch effective date within 24 hours.\ncustomer who switched cheaper plan and asks return previous plan within 30 days not charged switching fee, price set standard price list.\nswitch via service center requires identity verification line owner, not carried for anyone not registered line owner.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 2,
+  "requested_keep": 0.4,
+  "actual_keep": 0.39965397923875434,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "bank_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Customer: I want to pay off mortgage early and you want to take NIS 18,000 fee\nAgent: Inbal from Maalot Bank. loan number?\nCustomer: Yossi Malka. I don't know number I took mortgage in 2021, NIS 600,000,\nAgent: two tracks, Maalot Fixed Mortgage and prime track.\nCustomer: I want to close by end December, if fee crazy, I'm filing complaint with Banking Supervision Department.\nAgent: borrower may repay full or part, before due date. early repayment request must submitted writing at least 10 days before repayment date. prime track, no early repayment fee charged, other than operational fee NIS 60. Maalot Fixed Mortgage capitalization fee charged, calculated according to difference between loan's rate and average rate repayment date. borrower who gave notice repayment at least 30 days advance receive 10% discount capitalization fee. borrower repays loan after at least 5 years since taken out receive additional 20% discount capitalization fee. capitalization fee not charged when average rate repayment date higher than loan's rate. exact fee provided borrower writing within 3 business days request, valid 14 days. repayment does not cancel building insurance, must cancelled separately insurance company. borrower who repays part loan may choose between shortening term and reducing monthly payment. repayment request may submitted branch, bank's website or form sent mail, no need in person sign. repayment amount collected from borrower's account bank only, not third party's account.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 2,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4038800705467372,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "bank_07|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "my name is Tzvia Nahum. I'm 71. this is Shmuel from Tamar Bank. I do 5 transactions a month with a teller, because I don't use the internet. On Tamar Plus track, with management fee of NIS 29 per month, withdrawals from any ATM without fee, and debit card insurance are included. On Basic track, with management fee of NIS 10 per month, 10 transactions in direct channels and 2 transactions through a teller are included; each additional transaction through a teller will be charged NIS 6. The Basic track does not include debit card insurance, and withdrawal from another bank's ATM will be charged NIS 5. A customer aged 67 or over is eligible for Vatik Tamar track, with management fee of NIS 5 per month, which includes 6 transactions through a teller without fee; eligibility requires an identity document only. A switch will take effect on the 1st of the month following the request, and there will be no double charge for that month. A customer who does not use direct channels may request account statements by mail, at a cost of NIS 4 per month, except on the Vatik Tamar track, where mailing is included free.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 2,
+  "requested_keep": 0.4,
+  "actual_keep": 0.39959839357429716,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "health_02|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "I've been waiting 9 days for Form 17 CT and nobody's answering; doctor said urgent\nSigal Merhav Health Fund.\nEli Ben Haim. request submitted November 6 doctor submitted not me. institute told if no approval by Tuesday my appointment November 19 cancelled I go back to the end of line at least two months. I can't sleep.\nI don't understand why I pay institute NIS 350 with Merhav Yahalom it's free.\nco-payment some cases, other cases isn't. depends which institute. There are institutes in network and some aren't.\nI don't want 'it depends' one more. I want to know when I get form how much I pay. if it doesn't come by tomorrow I'm going to do test privately and you're going to pay me back every shekel.\nMerhav Yahalom terms give two minutes.\nImaging Tests (Form 17) – Merhav Health Fund.\nrequest for approval of CT or MRI submitted by physician fund respond 7 business days.\nrequest marked urgent by physician handled 2 business days.\napproval issued only to institute has agreement with fund valid for 90 days from issue date.\ntest at institute with agreement involves co-payment NIS 150.\nMerhav Yahalom plan exempt co-payment provided that test done at preferred-network institute.\nmember test privately without approval not receive refund Merhav Yahalom members receive up to 50% cost no more than NIS 600 subject to presenting referral and invoice.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 2,
+  "requested_keep": 0.4,
+  "actual_keep": 0.4129263913824057,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ },
+ "util_08|en|deepseek_flash_think_high_v2_k40|0.4": {
+  "text": "Aharon Vaknin, we installed 10 kW solar system through Solarit Ltd., Net Meter plan. Installation completed June 15, system producing electricity five months. my bills, four bills, no credit. paying as if I don't have system. rep promised, credit from the first bill. I invested NIS 42,000, took out loan, credit cover repayment.\n\nYifat from Solarit Ltd. system connected to grid June 15, bidirectional meter only installed September 3.\n\nNobody told me special meter needed. electricity produced July and August went down drain? September and October? meter already installed, still no credit on bill. neighbor installed similar system, worked from first month.\n\nmeter installed September 3, readings saved, credit hasn't appeared bills. check plan terms period before meter, when credit supposed appear.\n\nif it's your delay, don't just want credit, want compensation. I'm paying off loan without income promised. if I produce more than I use, do you pay difference cash, or stay as a credit? rep told me it's cash, I'm not sure anything he said.\n\nrecording complaint about delay. meter request only sent our side August, delay on our side not yours.\n\nrecord rep, name Tzachi, promised credit from first bill. I don't want anyone telling me later I never said so. I have his message, if needed.\n\ncomplaint number 63118, forwarded to Public Inquiries Officer. terms: period before meter, credit appears, compensation and payment surplus production.\n\nNet Meter Plan. Offsetting possible only from date bidirectional meter installed, production prior date not measured and does not entitle customer credit. company install bidirectional meter within 30 days system connected grid. If meter installed after period attributable company, customer credited compensation estimated production 140 kWh per installed kilowatt each month delay. credit production appear second bill after meter installed, retroactive credit readings since installation. Production surpluses not paid cash, accumulated credit future bills up to 24 months. unused credit balance paid customer reduced rate. company not responsible promises anyone not acting behalf, review claim writing. complaint handled within 30 days, response writing. customer wishing expand system must submit new application, plan apply capacity after expansion.",
+  "latency_ms": null,
+  "teacher_failed": false,
+  "attempts": 2,
+  "requested_keep": 0.4,
+  "actual_keep": 0.39976825028968715,
+  "length_miss": false,
+  "prompt_sha": "2216188c917dda95"
+ }
+}
