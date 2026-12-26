@@ -17,13 +17,12 @@ from config import (
     FAKE_DIR,
     LANGUAGES,
     SPEC_PATH,
-    TEACHERS,
     TRIAL_CASES,
-    Teacher,
     results_path,
 )
 from dotenv import load_dotenv
 from providers import ChatCompletionsProvider
+from teachers import TEACHERS, Teacher
 
 from hebrew_token_tax.compressors import timed
 from hebrew_token_tax.llm import FREE, FakeProvider, LLMClient, LLMRequest, guard_spend

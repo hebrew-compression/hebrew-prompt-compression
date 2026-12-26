@@ -3,7 +3,7 @@
 from typing import Any
 
 import openai
-from config import Teacher
+from teachers import Teacher
 
 from hebrew_token_tax.llm import (
     LLMRequest,

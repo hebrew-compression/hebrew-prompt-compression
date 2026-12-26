@@ -31,12 +31,12 @@ from config import (
     SAVINGS_BAR,
     SAVINGS_BORDERLINE,
     SPEC_PATH,
-    TEACHERS,
     TRIAL_CASES,
     results_path,
 )
 from dotenv import load_dotenv
 from matplotlib.figure import Figure
+from teachers import TEACHERS
 
 from hebrew_token_tax.llm import (
     AnthropicProvider,
