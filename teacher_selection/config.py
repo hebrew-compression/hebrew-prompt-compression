@@ -179,7 +179,7 @@ CHATBOT = Role("openai", "gpt-6.1-terra", "low", 4000)
 JUDGE = Role("anthropic", "claude-sonnet-5-5", "medium", 8000)
 EVAL_PRICES = {"gpt-6.1-terra": Price(1.0, 5.0), "claude-sonnet-5-5": Price(2.0, 10.0)}
 
-BUDGET_CAPS = {"openai": 3.0, "anthropic": 3.0, "deepseek": 12.0}
+BUDGET_CAPS = {"openai": 3.0, "anthropic": 3.0, "deepseek": 15.0}
 
 DEFAULT_OUTPUT_TOKENS = {
     "deepseek_v4_pro": 8000,
