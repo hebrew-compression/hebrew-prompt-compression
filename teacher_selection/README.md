@@ -12,22 +12,39 @@ Choose the open-weight teacher that will label the training data for the student
 In Test 3 the teachers were GPT-6.1 Sol and Claude Opus 5.5. Their terms restrict training other models on their outputs, so we use them only as the quality ceiling (evaluation use is allowed). The training teacher has to be open-weight, under a license that allows distillation.
 
 ## Hebrew and English
-Teacher selection and all results so far are Hebrew (48 cases), since Hebrew is the project's focus. Yair asked to show English as well, so the same teacher and prompt will be run on the English cases (`feasibility_test/data/03/cases_en.json`) and compared with Sol, Opus and LLMLingua-2 from Test 3. It shows whether a result is specific to Hebrew. The keep rate for the English run is written in this file before the run.
+**The project continues in Hebrew only** (agreed with Yair, 23 Dec 2026). English was tested once, at the teacher stage, to see whether the result is specific to Hebrew. The student will be trained and tested in Hebrew.
+
+The same teacher (`deepseek_flash_think_high_v2_k40`) on the 48 cases of each language:
+
+| Language | Original correct | Teacher saved | Teacher correct | LLMLingua-2 saved | LLMLingua-2 correct |
+|---|---|---|---|---|---|
+| Hebrew | 95.8% | 54.6% | 93.6% | 50.8% | 86.1% |
+| English | 96.5% | 55.6% | 95.1% | 52.4% | 94.4% |
+
+In English the teacher and LLMLingua-2 are within noise of each other, so there is little left to improve. In Hebrew LLMLingua-2 loses about 9 points of accuracy, and that is the gap this project works on. LLMLingua-2 is from Test 3.
 
 Folder layout. One copy of the code serves both languages; only the outputs are split by language:
 
 ```
 teacher_selection/
-  config.py  compress.py  evaluate.py  providers.py   shared code (language set in config.py)
+  config.py                       settings: paths, languages, eval models, prices, budget caps, bars
+  teachers/
+    selected.py                   the teachers in use: v2 (keep 0.5) and v2_k40 (keep 0.4)
+    archived.py                   the other 12 teachers, kept so their results can be reproduced
+    base.py                       the Teacher class
+    __init__.py                   joins both lists into TEACHERS
+  compress.py  evaluate.py        the two stages (language set with --lang)
+  providers.py                    API client for DeepSeek and vLLM
   data/cache/                     LLM response cache, shared (the key is the full prompt, so languages do not collide)
   results/
     he/                           Hebrew outputs
       <teacher_id>/               compressions.json, compress_summary.json
       eval/                       answers.json, judgements.json
       summary.md, summary.csv, correct_facts.png, saved_vs_correct.png, hand-drawn charts
-    en/                           same layout; created by the first English run
+    en/                           same layout, for the one English run
     Teacher_Selection_Eval.pdf    one-page Hebrew summary of the latest results
 ```
+
 
 ## Candidates
 
@@ -36,7 +53,7 @@ Gemma 4 31B and DictaLM 3.0 24B (local, free, on the college VM), then DeepSeek 
 - **Fallbacks if no candidate qualifies:** Qwen3.5-397B, GLM-5.3-Flash (not through Z.ai's own API), then DictaLM 3.0 24B Thinking.
 
 ## Fixed setup (same as Test 3; only the teacher changes)
-- Hebrew (English planned, see above): `feasibility_test/data/03/cases_he.json` (48 test cases), keep rate 0.5 unless a teacher sets its own (`keep_rate` in `config.py`; see the 14 Dec note).
+- Hebrew: `feasibility_test/data/03/cases_he.json` (48 test cases), keep rate 0.5 unless a teacher sets its own (`keep_rate` in `teachers/`; see the 14 Dec note).
 - Same teacher prompt, length feedback, deletion-only validator, chatbot (GPT-6.1 Terra, low) and judge (Claude Sonnet 5.5, medium). The prompts are loaded from `feasibility_test/notebooks/03_spec.md`.
 - Same teacher loop: up to 3 attempts per case. Invalid output is retried; output more than 0.10 above the keep rate is retried with length feedback; the closest valid output is kept.
 - Output is text (as in Test 3), so Test 3 scores carry over.
@@ -62,6 +79,11 @@ Gemma 4 31B and DictaLM 3.0 24B (local, free, on the college VM), then DeepSeek 
   - Outcome (13 Dec 2026): moot. `deepseek_flash_think_low` also failed the accuracy bar (77.0% vs 92%), so the deviation did not decide anything.
 - **14 Dec 2026, keep 0.54 (`deepseek_flash_think_high_k54`):** Flash high at keep 0.5 saved 47.7% of tokens vs 43.3% (Sol) and 44.6% (Opus), so it was compared at a harder setting. Keep 0.54 was chosen to match their savings (~44%; estimated from tokens kept ≈ 1.04 × words kept). Same prompt, validator, chatbot, judge and bars. Decided before the run; this note was written to the README after the results.
 - **19 Dec 2026, results layout:** the Hebrew results moved into `results/he/` (30 files, all 100% renames, content unchanged; commit `0b156b8`), and `RESULTS_DIR` in `config.py` now ends in the language. English results will go to `results/en/`.
+- **14 Dec 2026, extra prompt rule (`deepseek_flash_think_high_v2`):** 94.4% correct at 45.3% saved, 0 failed. The rule was written after reading the failures on these 48 cases, so the result has to be confirmed on new cases. Note written after the results.
+- **18 Dec 2026, keep 0.4 (`deepseek_flash_think_high_v2_k40`):** 93.6% correct at 54.6% saved, 1 failed. The 48 cases are now the dev set. Note written after the results.
+- **20 Dec 2026, English run:** `deepseek_flash_think_high_v2_k40` on the 48 English cases: 95.1% correct at 55.6% saved, 0 failed (original 96.5%). The keep rate was not written here before the run, as we had planned.
+- **23 Dec 2026, scope:** Hebrew only from here on (agreed with Yair).
+- **26 Dec 2026, code layout:** the teachers moved from `config.py` to `teachers/`. All 14 are identical before and after. `--lang` replaced the fixed language in `config.py`.
 
 ## What we measure
 - Tokens saved (%)
@@ -71,15 +93,3 @@ Gemma 4 31B and DictaLM 3.0 24B (local, free, on the college VM), then DeepSeek 
 - Output tokens per case (thinking included), time per case, cost
 
 Accuracy and facts kept are computed **on the successful cases only**, and next to them we report `original`'s score **on the same cases**, so a teacher that fails on the hardest cases does not look better than it is.
-
-## Files
-
-| File | Runs on | What it does |
-|---|---|---|
-| `config.py` | – | Teacher registry (incl. per-teacher `keep_rate`), eval models, prices, budget caps, paths |
-| `providers.py` | – | `ChatCompletionsProvider`: one OpenAI-compatible client for vLLM and DeepSeek |
-| `compress.py` | VM or Windows | Teacher stage → `results/he/<teacher_id>/compressions.json` + `compress_summary.json` |
-| `evaluate.py` | Windows | Chatbot + judge for the teachers and `original` → `results/he/summary.md`, `summary.csv` (one row per case and method), `correct_facts.png`, `saved_vs_correct.png` |
-| `requirements-vm.txt` | VM | Slim install without torch, transformers or llmlingua |
-| `results_and_conclusions.md` | – | Every candidate and its verdict, results tables, chart, conclusions, cost and next steps |
-| `results/` | – | `he/`: per-teacher outputs, eval answers and verdicts, charts. `en/`: the same, once English is run. The one-page Hebrew PDF stays in `results/` (listed in results_and_conclusions.md) |

@@ -32,9 +32,9 @@
 
 - **[Feasibility Test](./feasibility_test/)** - Experiments and benchmarks evaluating our hypothesis and POC
 
-- **[Segmentation Check](./segmentation_check/)** - Testing and selcting the best text segmentation model(DictaBert-joint vs DictaBert-joint tiny) based on the segmentation results and latency
+- **[Segmentation Check](./segmentation_check/)** - Testing and selecting the best text segmentation model (DictaBERT-joint vs DictaBERT-joint tiny) by segmentation accuracy and latency
 
-- **[Teacher Selection](./teacher_selection/)** - Scripts and notebooks for selecting and evaluating teacher models for distilation.
+- **[Teacher Selection](./teacher_selection/)** - Selecting and evaluating the teacher model that will label the training data (distillation). Results in [results and conclusions](./teacher_selection/results_and_conclusions.md).
   
 ## Why
 
@@ -55,6 +55,18 @@ A compressor that runs locally between a chatbot backend and the LLM API, and sh
 - **Distilled:** a strong LLM "teacher" compresses many examples; a small student model learns to copy its decisions and runs in milliseconds, with no LLM call.
 - **Local and private:** the compressor runs on your own servers, so no data leaves your infrastructure before the request goes to your LLM provider.
 
+## Results so far
+
+We compared the teacher model with other ways to shorten the same 48 Hebrew customer-service cases (144 questions):
+
+<p align="center">
+  <img src="assets/teacher_results_he.png" alt="Tokens saved vs questions answered correctly in Hebrew: full text 95.8% correct; our teacher saves 54.6% at 93.6%; Sol 43.3% at 94.4%; Opus 44.6% at 95.1%; LLMLingua-2 50.8% at 86.1%; translate and LLMLingua-2 62.9% at 69.4%" width="760" />
+</p>
+
+- **Against LLMLingua-2:** our teacher saves slightly more tokens (54.6% vs 50.8%) and the chatbot answers more questions correctly (93.6% vs 86.1%).
+- **Against GPT-6.1 Sol and Claude Opus 5.5:** accuracy is about the same, with about 10 points more tokens saved.
+
+This is the teacher, not the final product. The small model that will learn from it is the next step. We also used these 48 cases to choose the teacher's settings, so the result still has to be confirmed on new cases. Differences of 2 to 4 points are within noise.
 
 ## License
 

@@ -37,3 +37,5 @@ Accuracy bar: 92.0% (absolute), because today's original scored 96.5%, inside 92
 ![Tokens saved vs. correct](saved_vs_correct.png)
 
 Spend on this eval: $0.918
+
+Note: the cut-off calls and the spend above also count the earlier Hebrew runs. English alone had 0 cut-off calls and cost about $0.21 to evaluate.

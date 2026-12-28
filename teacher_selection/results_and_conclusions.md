@@ -10,6 +10,8 @@ Setup, decision rule and dated notes: [README.md](README.md). Hebrew, 48 test ca
 
 **18 Dec.** The same rule at keep 0.4 (`deepseek_flash_think_high_v2_k40`) saves 54.6% of tokens at 93.6% correct. One case of 48 failed and was left as the original text, so accuracy is over 47 cases. On the 47 cases both runs completed, keep 0.4 answered 132 of 141 questions correctly and v2 (keep 0.5) 133: no difference we can measure. Keep 0.4 costs about 10% more per case (more retries). The 48 cases are now the dev set. Keep 0.4 was tried after reading them, so the choice between 0.5 and 0.4 has to be confirmed on unseen cases.
 
+**23 Dec.** The project continues in Hebrew only (agreed with Yair). The one English run is in [results/en/summary.md](results/en/summary.md); this file covers Hebrew.
+
 ## Models tested
 
 | Model | Runs on | Price per 1M tokens (in / out) | License |
@@ -109,7 +111,7 @@ Keep 0.4 costs about 10% more per case than keep 0.5: the mean output is the sam
 
 1. **Write the decision rule between keep 0.5 and keep 0.4 in the README,** before any new data.
 2. **Confirm on unseen cases,** in the same format as the test cases (history, document, 3 questions with correct answers and critical facts), run with original, Flash high, v2 and v2 at keep 0.4. Keep these cases out of training.
-3. **English:** run the same teacher on the English cases at keep 0.5 and compare with Sol, Opus and LLMLingua-2 (requested by Yair).
+3. **English:** done at keep 0.4 on 20 Dec ([results](results/en/summary.md)); no further English work is planned.
 4. **With Yair:** the accuracy bar and the budget (~₪912 to ₪1,009 per 10K is over the ₪400–500 plan; 3,000 to 5,000 cases fit it).
 5. **Before any large run:** raise the teacher's `max_output_tokens` above 64K, since the longest v2 call reached 61.8K and two keep 0.4 calls were cut off at 64K.
 
