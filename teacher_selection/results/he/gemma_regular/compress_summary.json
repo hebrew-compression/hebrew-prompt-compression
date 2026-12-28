@@ -1,0 +1,24 @@
+{
+  "cases": 48,
+  "failed": 14,
+  "length_misses": 11,
+  "mean_actual_keep": 0.599,
+  "mean_attempts": 2.35,
+  "cases_run": 45,
+  "new_calls": 77,
+  "cached_calls": 29,
+  "minutes": 22.859,
+  "minutes_per_case": 0.508,
+  "usage": [
+    {
+      "role": "gemma_regular",
+      "model": "google/gemma-4-31B-it",
+      "calls": 113,
+      "cost_usd": 0.0,
+      "mean_output_tokens": 606,
+      "max_output_tokens": 1202,
+      "output_limit": 10000,
+      "cut_off": 0
+    }
+  ]
+}

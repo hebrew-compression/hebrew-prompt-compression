@@ -30,12 +30,7 @@ especially the dangerous error: cutting off a letter that belongs to the word
 | `results/sample.csv` | Output of `sample_words.py`: the 100 random words + their sentences |
 | `results/review.csv` | Output of `run_segmentation.py`: sample + trap rows with both models' splits, plus empty columns we label by hand |
 
-## How to run
 
-```bash
-python sample_words.py        # once; seed 53, so the sample is reproducible
-python run_segmentation.py    # first run downloads both models (~5–10 min total on CPU)
-```
 
 
 ## What models do we run
@@ -76,7 +71,7 @@ Note: in the output, "token" means a whole word (not the subword token from the 
 Grouping tokens into words is bookkeeping (always correct).
 The split itself is learned, and that's what this check tests.
 
-## Columns in `review.csv`
+## Columns in `review.csv` and review_2.csv
 
 | Column | Meaning |
 |---|---|
@@ -95,23 +90,10 @@ The split itself is learned, and that's what this check tests.
 | `note` | Ours: error type (optional) |
 
 
-## How to label
+## Labeling Decision Rule
 
 - `correct`: Y / N for the base model's split.
 - `correct_split`: only if N, the right split (e.g. `ה + החזר`).
 - Judge only **where the word starts**; prefixes grouped as one block (`וה + חתול`) count as correct.
 - Look hardest at rows with `agree = False`: one model is wrong for sure.
 
-## FAQ
-
-**DictaBERT vs. DictaBERT-joint?**
-DictaBERT is the raw Hebrew BERT: it only outputs vectors and can't split anything. DictaBERT-joint is DictaBERT fine-tuned on several tasks, including prefix splitting. This check uses only DictaBERT-joint. Plain DictaBERT becomes our student later.
-
-**Why send the whole sentence if we check one word?**
-The split depends on context ("מספר" = "number" or "from a book"). The model splits every word in the sentence, and we pick out ours by matching the word text.
-
-**Why traps, if we already have a random sample?**
-Most trap words never came up in the random 100. Traps make sure the riskiest case (a letter that belongs to the word) gets tested.
-
-**Where do trap sentences come from?**
-From our own cases: up to 2 real sentences per trap word. If a trap sentence is already in the sample, the duplicate is dropped. Matching is on the exact word, so "המכשיר" doesn't count as "מכשיר".

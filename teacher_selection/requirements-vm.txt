@@ -1,0 +1,9 @@
+# Slim install for the teacher VM; then: pip install --no-deps -e ./feasibility_test
+openai==3.50.0
+anthropic==2.3.0
+tiktoken==0.14.0
+pydantic==2.14.1
+pandas==3.1.0
+matplotlib==3.11.2
+tqdm==4.70.1
+python-dotenv==1.2.4

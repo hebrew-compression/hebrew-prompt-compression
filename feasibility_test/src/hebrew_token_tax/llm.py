@@ -647,9 +647,9 @@ class LLMClient:
         return cut_off and record["request"]["max_output_tokens"] < request.max_output_tokens
 
     def call(self, request: LLMRequest) -> LLMResult:
-        """Return the cached reply, or check the budget, call the provider (with backoff),
-        cache the reply and pay once. A reply cut off at a lower limit is requested again; its
-        earlier cost stays counted in the new record."""
+        """If the reply is cached, return it for free. Otherwise check the budget, call the
+        model (with retries), save the reply and record the cost. A cached reply cut off at a
+        lower output limit is requested again; what it cost stays counted."""
         path = self.cache_path(request)
         earlier_cost = 0.0
         if path.exists():

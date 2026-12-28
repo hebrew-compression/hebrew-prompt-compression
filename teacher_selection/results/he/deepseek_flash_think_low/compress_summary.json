@@ -1,0 +1,24 @@
+{
+  "cases": 48,
+  "failed": 3,
+  "length_misses": 0,
+  "mean_actual_keep": 0.501,
+  "mean_attempts": 1.29,
+  "cases_run": 45,
+  "new_calls": 57,
+  "cached_calls": 0,
+  "minutes": 17.335,
+  "minutes_per_case": 0.385,
+  "usage": [
+    {
+      "role": "deepseek_flash_think_low",
+      "model": "deepseek-flash",
+      "calls": 62,
+      "cost_usd": 1.3285,
+      "mean_output_tokens": 17565,
+      "max_output_tokens": 32000,
+      "output_limit": 32000,
+      "cut_off": 1
+    }
+  ]
+}
