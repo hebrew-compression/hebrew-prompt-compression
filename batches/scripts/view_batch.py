@@ -15,19 +15,28 @@ from __future__ import annotations
 import argparse
 import functools
 import html
-import importlib
 import json
 import re
 import sys
 from pathlib import Path
-from types import ModuleType
+from types import SimpleNamespace
 
 
 @functools.cache
-def gen() -> ModuleType:
-    """generate_batch.py from the same folder, for its length table and helpers."""
-    sys.path.insert(0, str(Path(__file__).resolve().parent))
-    return importlib.import_module("generate_batch")
+def gen() -> SimpleNamespace:
+    """The batchgen helpers this viewer needs: length table, speaker prefixes, IDs, word count."""
+    scripts_dir = str(Path(__file__).resolve().parent)
+    if scripts_dir not in sys.path:
+        sys.path.insert(0, scripts_dir)
+    from batchgen import case_text, schedule, spec
+
+    return SimpleNamespace(
+        AGENT=spec.AGENT,
+        CUSTOMER=spec.CUSTOMER,
+        LENGTH_PATTERN=spec.LENGTH_PATTERN,
+        from_run_id=schedule.from_run_id,
+        word_count=case_text.word_count,
+    )
 
 
 STYLE_NAMES = {
