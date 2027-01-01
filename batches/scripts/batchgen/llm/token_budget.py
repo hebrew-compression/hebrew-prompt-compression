@@ -2,8 +2,8 @@
 
 Origin: original generate_batch.py line 507 (TokenCounter) and lines 515-567
 (ContextBudgetError, Budget, vllm_token_counter).
-Changes: moved verbatim; Message (line 506) moved to llm_client.py and make_messages
-(lines 510-512) moved to prompt_builder.py; logic unchanged.
+Changes: moved verbatim; Message (line 506) moved to llm/client.py and make_messages
+(lines 510-512) moved to llm/prompt_builder.py; logic unchanged.
 """
 
 from __future__ import annotations
@@ -13,7 +13,7 @@ import urllib.request
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass
 
-from batchgen.llm_client import Message
+from batchgen.llm.client import Message
 
 TokenCounter = Callable[[Sequence[Message]], int]
 

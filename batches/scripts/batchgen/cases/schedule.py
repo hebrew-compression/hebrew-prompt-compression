@@ -2,7 +2,7 @@
 
 Origin: original generate_batch.py lines 142-181 (CaseSlot, build_schedule, chunked,
 _RUN_ID, to_run_id, from_run_id).
-Changes: moved verbatim; now imports DOMAINS and Domain from batchgen.spec.
+Changes: moved verbatim; now imports DOMAINS and Domain from batchgen.cases.spec.
 """
 
 from __future__ import annotations
@@ -11,7 +11,7 @@ import re
 from collections.abc import Iterator, Sequence
 from dataclasses import dataclass
 
-from batchgen.spec import DOMAINS, Domain
+from batchgen.cases.spec import DOMAINS, Domain
 
 
 @dataclass(frozen=True)

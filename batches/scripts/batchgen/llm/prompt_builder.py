@@ -4,7 +4,7 @@ Origin: original generate_batch.py lines 127-134 (HARNESS_NOTE), lines 399-401
 (load_system_prompt), lines 415-465 (summarize_case, DOC_TARGET_CAP, doc_request_target,
 build_request), and lines 510-512 (make_messages).
 Changes: grouped all prompt-building code together (load_existing, lines 404-412, moved
-to storage.py); logic unchanged.
+to runner/storage.py); logic unchanged.
 """
 
 from __future__ import annotations
@@ -12,10 +12,10 @@ from __future__ import annotations
 from collections.abc import Sequence
 from pathlib import Path
 
-from batchgen.case_text import doc_title, first_agent_line
-from batchgen.llm_client import Message
-from batchgen.schedule import CaseSlot
-from batchgen.spec import LENGTH_PATTERN
+from batchgen.cases.schedule import CaseSlot
+from batchgen.cases.spec import LENGTH_PATTERN
+from batchgen.cases.text import doc_title, first_agent_line
+from batchgen.llm.client import Message
 
 HARNESS_NOTE = """
 ## Harness note (replaces the "Generating in chunks" section)

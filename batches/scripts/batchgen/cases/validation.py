@@ -3,7 +3,7 @@
 Origin: original generate_batch.py lines 189-193 (CheckResult) and lines 244-391
 (_all_strings, _check_structure, _check_history, _check_lengths,
 _check_answers_and_facts, check_case, check_uniqueness, ordered_case).
-Changes: text helpers (lines 196-241) moved to case_text.py and imported here;
+Changes: text helpers (lines 196-241) moved to cases/text.py and imported here;
 validation logic unchanged.
 
 Errors reject a case (it is requested again with the error list); warnings are only reported.
@@ -14,9 +14,8 @@ from __future__ import annotations
 from collections.abc import Iterable, Sequence
 from dataclasses import dataclass, field
 
-from batchgen.case_text import company_key, doc_title, in_range, word_count
-from batchgen.schedule import CaseSlot
-from batchgen.spec import (
+from batchgen.cases.schedule import CaseSlot
+from batchgen.cases.spec import (
     AGENT,
     ANSWER_WORDS,
     CUSTOMER,
@@ -28,6 +27,7 @@ from batchgen.spec import (
     LENGTH_PATTERN,
     N_QUESTIONS,
 )
+from batchgen.cases.text import company_key, doc_title, in_range, word_count
 
 
 @dataclass

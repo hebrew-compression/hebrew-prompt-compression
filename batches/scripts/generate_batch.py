@@ -51,13 +51,13 @@ from collections.abc import Sequence
 from datetime import datetime, timezone
 from pathlib import Path
 
-from batchgen.case_text import word_count
-from batchgen.generator import RunConfig, generate_dataset
-from batchgen.llm_client import build_llm
-from batchgen.prompt_builder import build_request, load_system_prompt, make_messages
-from batchgen.schedule import build_schedule, chunked
-from batchgen.storage import load_existing
-from batchgen.token_budget import Budget, TokenCounter, vllm_token_counter
+from batchgen.cases.schedule import build_schedule, chunked
+from batchgen.cases.text import word_count
+from batchgen.llm.client import build_llm
+from batchgen.llm.prompt_builder import build_request, load_system_prompt, make_messages
+from batchgen.llm.token_budget import Budget, TokenCounter, vllm_token_counter
+from batchgen.runner.generator import RunConfig, generate_dataset
+from batchgen.runner.storage import load_existing
 
 log = logging.getLogger("generate_batch")
 

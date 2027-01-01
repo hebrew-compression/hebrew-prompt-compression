@@ -14,15 +14,15 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from batchgen.case_text import word_count
-from batchgen.llm_client import ChatClient
-from batchgen.progress import Progress
-from batchgen.prompt_builder import build_request, make_messages
-from batchgen.reply_parser import parse_cases
-from batchgen.schedule import build_schedule, chunked, from_run_id, to_run_id
-from batchgen.storage import read_json, write_json_atomic
-from batchgen.token_budget import Budget, ContextBudgetError, TokenCounter
-from batchgen.validation import check_case, check_uniqueness, ordered_case
+from batchgen.cases.schedule import build_schedule, chunked, from_run_id, to_run_id
+from batchgen.cases.text import word_count
+from batchgen.cases.validation import check_case, check_uniqueness, ordered_case
+from batchgen.llm.client import ChatClient
+from batchgen.llm.prompt_builder import build_request, make_messages
+from batchgen.llm.reply_parser import parse_cases
+from batchgen.llm.token_budget import Budget, ContextBudgetError, TokenCounter
+from batchgen.runner.progress import Progress
+from batchgen.runner.storage import read_json, write_json_atomic
 
 # Same logger name as before the split, so log filters set on "generate_batch" still apply.
 log = logging.getLogger("generate_batch")

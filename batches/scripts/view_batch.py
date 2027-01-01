@@ -28,14 +28,14 @@ def gen() -> SimpleNamespace:
     scripts_dir = str(Path(__file__).resolve().parent)
     if scripts_dir not in sys.path:
         sys.path.insert(0, scripts_dir)
-    from batchgen import case_text, schedule, spec
+    from batchgen.cases import schedule, spec, text
 
     return SimpleNamespace(
         AGENT=spec.AGENT,
         CUSTOMER=spec.CUSTOMER,
         LENGTH_PATTERN=spec.LENGTH_PATTERN,
         from_run_id=schedule.from_run_id,
-        word_count=case_text.word_count,
+        word_count=text.word_count,
     )
 
 

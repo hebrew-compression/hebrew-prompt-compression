@@ -2,15 +2,15 @@
 
 Origin: original generate_batch.py lines 196-241 (word_count, in_range, doc_title,
 first_agent_line, _GENERIC_COMPANY_WORDS, _INTRO, _norm_word, company_key).
-Changes: extracted from the validation section so validation.py, prompt_builder.py, and
-view_batch.py can share these helpers; logic unchanged.
+Changes: extracted from the validation section so cases/validation.py, llm/prompt_builder.py,
+and view_batch.py can share these helpers; logic unchanged.
 """
 
 from __future__ import annotations
 
 import re
 
-from batchgen.spec import AGENT
+from batchgen.cases.spec import AGENT
 
 
 def word_count(text: str) -> int:
