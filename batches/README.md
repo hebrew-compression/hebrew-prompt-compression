@@ -11,7 +11,22 @@ batches/
     batch_prompt_v2.md        instructions for the model: what a case looks like and every rule it must follow
     topics.json               (planned) sub-areas per domain + customer goals, assigned to cases by the script
   scripts/
-    generate_batch.py         builds the requests, calls the model, checks every case, retries, saves
+    generate_batch.py         CLI entry point: parses flags, connects to the server, runs dry-run or generation
+    batchgen/                 job-specific modules used by generate_batch.py
+      cases/                  dataset rules, scheduling, text helpers, and validation
+        spec.py               domains, key order, LENGTH_PATTERN, hard limits
+        schedule.py           case slots (128 IDs + style positions), chunking, run-ID mapping
+        text.py               text helpers: word count, doc title, agent intro company key
+        validation.py         the prompt's self-check and uniqueness checks in code
+      llm/                    model I/O: client, prompts, reply parsing, token budget
+        client.py             OpenAI-compatible chat client and factory
+        prompt_builder.py     system prompt + harness note, per-chunk request building
+        reply_parser.py       extracts case dicts from raw model replies
+        token_budget.py       context-window budget and vLLM /tokenize counter
+      runner/                 run execution: loop, persistence, and progress UI
+        generator.py          the generation loop: request, validate, retry, save
+        storage.py            atomic JSON writes, resume reads, loading --existing datasets
+        progress.py           tqdm progress bar or log-line ETA
     view_batch.py             turns a run's batch.json into review.html (readable right-to-left page)
   feasibility/
     cases_he.json             the 48 original test cases (made with Claude). Test only, never training.
@@ -45,7 +60,7 @@ Keys, in this order: `id`, `domain`, `history`, `doc`, `questions`, `correct_ans
 The model writes `ins_01`; the saved file gets the run number: `ins_1_01` = insurance case 01 from run 1.
 
 ## The 8 styles
-The case number decides the style: 01–08 follow the table, 09–16 repeat it. The table is written in `batch_prompt_v2.md` and copied into `generate_batch.py` (`LENGTH_PATTERN`), which uses it to put each case's target lengths into the request and to check the result. If you change it, change both.
+The case number decides the style: 01–08 follow the table, 09–16 repeat it. The table is written in `batch_prompt_v2.md` and copied into `scripts/batchgen/cases/spec.py` (`LENGTH_PATTERN`), which uses it to put each case's target lengths into the request and to check the result. If you change it, change both.
 
 | Style | Length | History words | Doc words | Customer | Agent |
 |---|---|---|---|---|---|

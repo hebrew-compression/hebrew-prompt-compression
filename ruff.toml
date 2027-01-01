@@ -1,4 +1,4 @@
-src = ["feasibility_test/src", "segmentation_check"]
+src = ["feasibility_test/src", "segmentation_check", "batches/scripts"]
 
 [lint]
 extend-select = ["I"]
