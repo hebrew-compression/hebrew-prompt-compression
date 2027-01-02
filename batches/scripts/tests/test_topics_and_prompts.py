@@ -11,10 +11,10 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
-from batchgen.cases.schedule import build_schedule  # noqa: E402
-from batchgen.cases.spec import DOMAINS  # noqa: E402
-from batchgen.cases.topics import load_topics  # noqa: E402
-from batchgen.llm.prompt_builder import HARNESS_NOTE, build_request, load_system_prompt  # noqa: E402
+from batchgen.cases.schedule import build_schedule
+from batchgen.cases.spec import DOMAINS
+from batchgen.cases.topics import load_topics
+from batchgen.llm.prompt_builder import HARNESS_NOTE, build_request, load_system_prompt
 
 PROMPT_V2 = REPO_ROOT / "batches" / "prompts" / "batch_prompt_v2.md"
 PROMPT_V3 = REPO_ROOT / "batches" / "prompts" / "batch_prompt_v3.md"

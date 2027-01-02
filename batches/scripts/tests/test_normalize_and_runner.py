@@ -14,13 +14,13 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
-from batchgen.cases.normalize import normalize_case  # noqa: E402
-from batchgen.cases.schedule import CaseSlot  # noqa: E402
-from batchgen.cases.topics import load_topics  # noqa: E402
-from batchgen.cases.validation import check_case  # noqa: E402
-from batchgen.llm.client import Message, Reply  # noqa: E402
-from batchgen.llm.prompt_builder import load_system_prompt  # noqa: E402
-from batchgen.runner.generator import RunConfig, generate_dataset  # noqa: E402
+from batchgen.cases.normalize import normalize_case
+from batchgen.cases.schedule import CaseSlot
+from batchgen.cases.topics import load_topics
+from batchgen.cases.validation import check_case
+from batchgen.llm.client import Message, Reply
+from batchgen.llm.prompt_builder import load_system_prompt
+from batchgen.runner.generator import RunConfig, generate_dataset
 
 PROMPT_V4 = REPO_ROOT / "batches" / "prompts" / "batch_prompt_v4.md"
 TOPICS_FILE = REPO_ROOT / "batches" / "prompts" / "topics.json"

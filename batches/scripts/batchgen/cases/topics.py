@@ -71,10 +71,10 @@ class TopicBank:
 
 
 def load_topics(path: Path) -> TopicBank:
-    """Read and validate topics.json, raising ValueError with a clear message on bad schema."""
+    """Read and validate topics.json, raising TypeError/ValueError with a clear message on bad schema."""
     raw = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(raw, dict):
-        raise ValueError(f"{path} must contain a JSON object")
+        raise TypeError(f"{path} must contain a JSON object")
 
     raw_goals = raw.get("goals")
     if not isinstance(raw_goals, list) or not raw_goals or not all(isinstance(g, str) and g.strip() for g in raw_goals):
@@ -87,7 +87,7 @@ def load_topics(path: Path) -> TopicBank:
     domains: dict[str, DomainTopics] = {}
     for name, entry in raw_domains.items():
         if not isinstance(entry, dict):
-            raise ValueError(f"{path}: domain {name!r} must be an object")
+            raise TypeError(f"{path}: domain {name!r} must be an object")
         desc = entry.get("description", "")
         subs = entry.get("sub_areas")
         if not isinstance(desc, str) or not desc.strip():
