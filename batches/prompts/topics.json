@@ -1,36 +1,155 @@
 {
-    "version": 1,
-    "goals": [
-        "complaint",
-        "refund",
-        "plan change",
-        "technical problem",
-        "billing question",
-        "cancellation",
-        "eligibility",
-        "delay",
-        "dispute",
-        "moving or transfer",
-        "discount",
-        "debt"
-    ],
-    "sub_areas": {
-        "insurance": [
-            "car",
-            "home",
-            "travel",
-            "health",
-            "life",
-            "pet",
-            "phone or gadget",
-            "small business"
-        ],
-        "telecom": [],
-        "banking": [],
-        "health_fund": [],
-        "online_shopping": [],
-        "utilities": [],
-        "it_support": [],
-        "travel": []
+  "version": 2,
+  "goals": [
+    "complaint",
+    "refund",
+    "plan change",
+    "technical problem",
+    "billing question",
+    "cancellation",
+    "eligibility",
+    "delay",
+    "dispute",
+    "moving or transfer",
+    "discount",
+    "debt"
+  ],
+  "domains": {
+    "insurance": {
+      "description": "Fictional Israeli insurance company serving private consumers or small businesses (claims, coverage, deductibles, renewals, cancellations).",
+      "sub_areas": [
+        "car insurance",
+        "home and contents insurance",
+        "travel insurance",
+        "private health insurance",
+        "life insurance",
+        "pet insurance",
+        "phone and gadget insurance",
+        "small business insurance",
+        "dental insurance",
+        "mortgage and building insurance",
+        "personal accident insurance",
+        "bicycle and electric scooter insurance"
+      ]
+    },
+    "telecom": {
+      "description": "Fictional Israeli mobile, home fiber/internet, landline, or TV telecom provider. Covers phone lines, SIM/eSIM, roaming, and internet service (not standalone software or repair labs, which belong to it_support).",
+      "sub_areas": [
+        "mobile postpaid plan",
+        "international roaming package",
+        "home fiber internet",
+        "eSIM and SIM replacement",
+        "home landline and triple bundle",
+        "TV and streaming package",
+        "business mobile fleet",
+        "prepaid mobile line",
+        "router rental and home Wi-Fi service",
+        "number porting and line transfer",
+        "overseas calling add-on",
+        "data top-up and speed throttling"
+      ]
+    },
+    "banking": {
+      "description": "Fictional Israeli retail bank or credit card issuer serving private or small-business customers.",
+      "sub_areas": [
+        "checking account and monthly fees",
+        "credit card transaction dispute",
+        "personal and car loan",
+        "mortgage and refinancing",
+        "savings plan and fixed deposit",
+        "foreign currency and international wire transfer",
+        "overdraft and credit line limit",
+        "debit or credit card replacement and loss",
+        "standing order and direct debit",
+        "business checking account",
+        "student or young-adult account",
+        "bank guarantee and checkbook services"
+      ]
+    },
+    "health_fund": {
+      "description": "Fictional Israeli health fund (קופת חולים) covering basic basket and supplementary plans (שב״ן), clinics, Form 17 referrals, and reimbursements.",
+      "sub_areas": [
+        "specialist doctor referral and Form 17",
+        "MRI and CT imaging approval",
+        "physiotherapy and complementary medicine",
+        "prescription medication subsidy",
+        "dental care under supplementary plan",
+        "pregnancy and fertility treatments",
+        "mental health and therapy reimbursement",
+        "child development treatments",
+        "optometry and glasses subsidy",
+        "emergency room visit reimbursement",
+        "private surgery co-pay and waiting period",
+        "home nursing and medical equipment rental"
+      ]
+    },
+    "online_shopping": {
+      "description": "Fictional Israeli e-commerce store, online marketplace, or parcel courier and home delivery service.",
+      "sub_areas": [
+        "electronics and home appliances order",
+        "clothing and footwear return or exchange",
+        "supermarket and grocery home delivery",
+        "furniture order and home assembly",
+        "damaged or defective item on arrival",
+        "courier delivery delay and missed time slot",
+        "pickup point and parcel locker collection",
+        "promo code, coupon, and cashback credit",
+        "gift card and store credit refund",
+        "subscription box renewal and cancellation",
+        "wrong item or missing piece in shipment",
+        "imported goods customs and shipping fee"
+      ]
+    },
+    "utilities": {
+      "description": "Fictional Israeli electricity supplier, municipal water corporation, or domestic cooking/heating gas provider.",
+      "sub_areas": [
+        "smart electricity meter and time-of-use tariff",
+        "electricity bill estimation vs actual reading",
+        "water leak credit and abnormal consumption",
+        "municipal water household headcount update",
+        "home cooking gas cylinder or central gas billing",
+        "gas safety inspection and technician visit",
+        "moving apartment and utility account transfer",
+        "solar panel feed-in credit",
+        "overdue debt settlement and reconnection fee",
+        "senior citizen or disability utility discount",
+        "direct debit failure and late interest",
+        "meter replacement and accuracy test"
+      ]
+    },
+    "it_support": {
+      "description": "Help desk of a fictional software, cloud, or consumer-device company serving individuals or small businesses (subscriptions, cloud backup, antivirus, account lockout/2FA, repair labs, data recovery, purchased routers). Not internet or phone lines: those belong to telecom.",
+      "sub_areas": [
+        "software subscription renewal and cancellation",
+        "cloud backup storage limit and sync",
+        "multi-device antivirus licence",
+        "account lockout and two-step verification (2FA)",
+        "laptop repair lab and hardware warranty",
+        "data recovery from damaged drive",
+        "purchased home Wi-Fi router troubleshooting",
+        "mobile app subscription refund",
+        "VPN service access and device limit",
+        "business email and team workspace seats",
+        "smart home gadget firmware and warranty",
+        "password manager and security key recovery"
+      ]
+    },
+    "travel": {
+      "description": "Fictional airline, hotel chain, travel agency, or package-tour company (flights, baggage, hotels, packages, refunds/vouchers, upgrades, pets, travel documents).",
+      "sub_areas": [
+        "flight cancellation and compensation",
+        "long flight delay and meal or hotel voucher",
+        "checked baggage allowance and lost luggage",
+        "hotel booking date or room change",
+        "package tour cancellation fees",
+        "cash refund versus future travel voucher",
+        "seat upgrade and special meal request",
+        "travelling with a pet",
+        "passport, visa, or name correction policy",
+        "car rental insurance and deposit dispute",
+        "frequent-flyer points and lounge access",
+        "overbooking and denied boarding"
+      ]
     }
+  }
 }

@@ -6,7 +6,7 @@ CUSTOMER, AGENT, FORBIDDEN_QUOTES).
 Changes: moved verbatim; HARNESS_NOTE (lines 127-134) was moved to llm/prompt_builder.py
 so this file contains only dataset rules.
 
-Keep in sync with the prompt file (batches/prompts/batch_prompt_v2.md): the prompt tells the
+Keep in sync with the prompt file (batches/prompts/batch_prompt_v4.md): the prompt tells the
 model these rules, and cases/validation.py checks them in code.
 """
 

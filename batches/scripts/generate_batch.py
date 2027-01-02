@@ -2,23 +2,25 @@
 (or any other OpenAI-compatible API, e.g. DeepSeek, by changing --base-url and --model).
 
 The generation prompt lives in its own Markdown file
-(default: batches/prompts/batch_prompt_v2.md), so you can edit the prompt
-without touching this code.
+(default: batches/prompts/batch_prompt_v4.md), and per-domain scopes, sub-areas,
+and goals live in batches/prompts/topics.json, so you can edit both without
+touching this code.
 
 How it works:
-  1. The 128 case IDs (8 domains x 16, see DOMAINS) are split into chunks
-     (default 5 cases, so request + answer fit the server's context window).
+  1. The case IDs (8 domains x --per-domain, default 16) are split into chunks
+     (use --chunk-size 1 for Gemma 4 31B so docs hit full length).
   2. Each chunk is one stateless call to the server through the `openai` library:
-       system = the prompt file + a short harness note (JSON-only replies, no "continue")
-       human  = the IDs to write + a one-line summary of every earlier case and of
-                every existing case given with --existing, so the model can follow
-                the "never reuse names/companies/plans" rules.
+       system = the prompt file (legacy v2/v3 files still get HARNESS_NOTE appended)
+       human  = active domain scope + IDs/scenarios to write + one-line summaries
+                of earlier cases in the same domain so the model avoids repeats.
+                --existing datasets are enforced in code without stuffing the prompt.
   3. Before each call the request is measured with vLLM's /tokenize endpoint.
      If it no longer leaves room for the answer, the run stops with a clear message
      (it never sends a request that cannot fit). Servers without /tokenize (hosted
      APIs) skip this check.
-  4. The reply is parsed and every case is checked against the prompt's self-check
-     (plus: the company in the agent's introduction must not repeat an earlier one).
+  4. The reply is parsed, safe formatting slips (Hebrew abbreviation quotes,
+     collapsed history lines) are normalized, and every case is checked against the
+     prompt's self-check plus uniqueness against this run and --existing.
      Valid cases are kept; only the failed IDs are requested again, with the list of
      errors, up to --max-attempts times. The reasons are also written to the log.
   5. batch.json is rewritten after every call, so a stopped run resumes where it ended.
@@ -53,6 +55,7 @@ from pathlib import Path
 
 from batchgen.cases.schedule import build_schedule, chunked
 from batchgen.cases.text import word_count
+from batchgen.cases.topics import DEFAULT_TOPICS_FILE, load_topics
 from batchgen.llm.client import build_llm
 from batchgen.llm.prompt_builder import build_request, load_system_prompt, make_messages
 from batchgen.llm.token_budget import Budget, TokenCounter, vllm_token_counter
@@ -75,9 +78,14 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
     p.add_argument("--base-url", default="http://127.0.0.1:8000/v1", help="OpenAI-compatible endpoint (default: local vLLM)")
     p.add_argument("--api-key-env", default=None,
                    help="NAME of the environment variable holding the API key (hosted APIs only; local vLLM needs none)")
-    p.add_argument("--prompt-file", type=Path, default=Path("batches/prompts/batch_prompt_v2.md"))
+    p.add_argument("--prompt-file", type=Path, default=Path("batches/prompts/batch_prompt_v4.md"))
+    p.add_argument("--topics-file", type=Path, default=DEFAULT_TOPICS_FILE,
+                   help="per-domain scopes, sub-areas, and goals JSON (use --no-topics to disable)")
+    p.add_argument("--no-topics", action="store_true", help="do not inject domain scopes or topics")
+    p.add_argument("--per-domain", type=int, default=None,
+                   help="cases per domain for this run (e.g. 8 for 64 cases; default uses 16)")
     p.add_argument("--existing", type=Path, nargs="*", default=[],
-                   help="earlier datasets whose people/companies/plans must not be reused (e.g. the 48 test cases)")
+                   help="earlier datasets whose people/companies/plans must not be reused (checked in code)")
     p.add_argument("--out-dir", type=Path, default=Path("batches/generated"))
     p.add_argument("--chunk-size", type=int, default=5, help="cases per call (5 fits max-model-len 12288)")
     p.add_argument("--doc-boost", type=float, default=1.3,
@@ -112,6 +120,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         sys.stdout.reconfigure(encoding="utf-8")  # Hebrew output on Windows consoles
 
     system_prompt = load_system_prompt(args.prompt_file)
+    topics = None if args.no_topics else load_topics(args.topics_file)
     existing = load_existing(args.existing)
     budget = Budget(args.max_model_len, args.max_tokens, args.min_tokens_per_case)
 
@@ -125,8 +134,11 @@ def main(argv: Sequence[str] | None = None) -> int:
             return 2
         log.warning("No /tokenize on %s: the context-size check is off (fine for hosted APIs)", args.base_url)
     except (urllib.error.URLError, OSError, KeyError, ValueError) as err:
-        log.error("Cannot reach the server at %s (%s). For local vLLM: `vllm-status`", args.base_url, err)
-        return 2
+        if args.dry_run:
+            log.warning("Cannot reach %s (%s); skipping /tokenize in --dry-run", args.base_url, err)
+        else:
+            log.error("Cannot reach the server at %s (%s). For local vLLM: `vllm-status`", args.base_url, err)
+            return 2
     if server_max and server_max != budget.max_model_len:
         log.info("Server reports max_model_len %d; using it instead of %d", server_max, budget.max_model_len)
         budget.max_model_len = server_max
@@ -135,6 +147,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     cfg = RunConfig(
         run=args.run,
         chunk_size=args.chunk_size,
+        per_domain=args.per_domain,
         max_attempts=args.max_attempts,
         strict_lengths=args.strict_lengths,
         length_tolerance=args.length_tolerance,
@@ -146,6 +159,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             "model": args.model,
             "run": args.run,
             "prompt_file": str(args.prompt_file),
+            "topics_file": None if args.no_topics else str(args.topics_file),
+            "per_domain": args.per_domain,
             "existing": [str(p) for p in args.existing],
             "chunk_size": args.chunk_size,
             "doc_boost": args.doc_boost,
@@ -160,11 +175,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     )
 
     if args.dry_run:
-        selected = [s for s in build_schedule() if not args.ids or s.id in set(args.ids)]
+        full = build_schedule(per_domain=cfg.per_domain, topics=topics, run=cfg.run)
+        selected = [s for s in full if not args.ids or s.id in set(args.ids)]
         first_chunk = next(chunked(selected, cfg.chunk_size))
-        request = build_request(first_chunk, earlier=[], feedback=[], existing=existing, doc_boost=args.doc_boost)
+        request = build_request(first_chunk, earlier=[], feedback=[], doc_boost=cfg.doc_boost)
         print(f"System prompt: {word_count(system_prompt)} words from {args.prompt_file}")
-        print(f"Existing cases: {len(existing)} from {[str(p) for p in args.existing]}")
+        print(f"Existing cases (checked in code only): {len(existing)} from {[str(p) for p in args.existing]}")
         if count_tokens is not None:
             tokens = count_tokens(make_messages(system_prompt, request))
             print(f"First request: {tokens} tokens; answer room {budget.max_model_len - tokens} "
@@ -176,7 +192,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     out_dir = args.out_dir / run_name
     log.info("=== %s -> %s", args.model, out_dir)
     summary = generate_dataset(build_llm(args), system_prompt, out_dir, cfg,
-                               existing=existing, count_tokens=count_tokens)
+                               existing=existing, topics=topics, count_tokens=count_tokens)
     log.info("=== %d/%d cases, failed: %s", summary.accepted, summary.total, summary.failed_ids or "none")
     if summary.stopped:
         log.error("=== stopped early: %s", summary.stopped)

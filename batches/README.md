@@ -8,19 +8,23 @@ Every case is one chatbot request: a chat history between a customer and an agen
 batches/
   README.md                   this file
   prompts/
-    batch_prompt_v2.md        instructions for the model: what a case looks like and every rule it must follow
-    topics.json               (planned) sub-areas per domain + customer goals, assigned to cases by the script
+    batch_prompt_v2.md        legacy prompt (used in runs 1, 91-93; still supported)
+    batch_prompt_v3.md        legacy prompt (used in run94; adds Hebrew quality rules, still supported)
+    batch_prompt_v4.md        active prompt: self-contained rules for a case and JSON reply format
+    topics.json               per-domain scopes, 12 sub-areas per domain, and 12 customer goals
   scripts/
     generate_batch.py         CLI entry point: parses flags, connects to the server, runs dry-run or generation
     batchgen/                 job-specific modules used by generate_batch.py
-      cases/                  dataset rules, scheduling, text helpers, and validation
+      cases/                  dataset rules, topics, scheduling, normalization, text helpers, and validation
         spec.py               domains, key order, LENGTH_PATTERN, hard limits
-        schedule.py           case slots (128 IDs + style positions), chunking, run-ID mapping
+        topics.py             loads topics.json and assigns non-repeating (sub_area, goal) pairs across runs
+        schedule.py           case slots (IDs, style positions, topics), chunking, run-ID mapping
         text.py               text helpers: word count, doc title, agent intro company key
+        normalize.py          safe pre-validation fixes (Hebrew abbreviation quotes, history line breaks)
         validation.py         the prompt's self-check and uniqueness checks in code
       llm/                    model I/O: client, prompts, reply parsing, token budget
         client.py             OpenAI-compatible chat client and factory
-        prompt_builder.py     system prompt + harness note, per-chunk request building
+        prompt_builder.py     system prompt loading and compact per-chunk request building
         reply_parser.py       extracts case dicts from raw model replies
         token_budget.py       context-window budget and vLLM /tokenize counter
       runner/                 run execution: loop, persistence, and progress UI
@@ -60,7 +64,7 @@ Keys, in this order: `id`, `domain`, `history`, `doc`, `questions`, `correct_ans
 The model writes `ins_01`; the saved file gets the run number: `ins_1_01` = insurance case 01 from run 1.
 
 ## The 8 styles
-The case number decides the style: 01–08 follow the table, 09–16 repeat it. The table is written in `batch_prompt_v2.md` and copied into `scripts/batchgen/cases/spec.py` (`LENGTH_PATTERN`), which uses it to put each case's target lengths into the request and to check the result. If you change it, change both.
+The case number decides the style: 01–08 follow the table, 09–16 repeat it. The table is written in `batch_prompt_v4.md` and copied into `scripts/batchgen/cases/spec.py` (`LENGTH_PATTERN`), which uses it to put each case's target lengths into the request and to check the result. If you change it, change both.
 
 | Style | Length | History words | Doc words | Customer | Agent |
 |---|---|---|---|---|---|
@@ -76,11 +80,11 @@ The case number decides the style: 01–08 follow the table, 09–16 repeat it. 
 Why styles: the compressor must handle every kind of chat (lots of filler, almost none, slang), and the 48 test cases use the same 8, so training matches testing.
 
 ## How a run works
-1. The script reads the prompt and the 48 test cases (`--existing`) and plans the run's 128 slots: ID, domain, style.
-2. For each request (default: 1 case) it writes: the case ID, its style, its target lengths (doc target asked 30% longer, see below), a one-line summary of each of the 48 test cases and of the run's earlier cases, so the model doesn't reuse their companies, people or stories.
+1. The script reads `batch_prompt_v4.md`, `topics.json`, and the 48 test cases (`--existing`), and plans the run's slots (`8 × --per-domain`, default 16): ID, domain, style, and a deterministic `(sub_area, goal)` pair.
+2. For each request (default: 1 case) it sends: the active domain's scope, the case ID, style, assigned sub-area & goal, target lengths (doc target asked 30% longer, see below), and one-line summaries of earlier cases **in the same domain only**. The 48 test cases are checked in code rather than stuffed into the prompt.
 3. Before sending, it asks the server how many tokens the request is. If the answer would not fit in the server's limit, it stops safely; the run can resume.
 4. It sends the request to Gemma (vLLM server on the VM) and saves the raw reply in `raw/`.
-5. It checks every case in code: keys, no ASCII quotes, chat format, doc 120–250 words, answers are exact substrings, Q3 only in the chat, facts cover the answers, no repeated doc title or company (within the run and against the 48).
+5. It normalizes safe formatting slips (`ש"ח` → `ש״ח`, `צ'ק` → `צ׳ק`, blank or single-line chat breaks) and then checks every case in code: keys, no forbidden quotes, chat format, doc 120–250 words, answers are exact substrings, Q3 only in the chat, facts cover the answers, no repeated doc title or company (within the run and against `--existing`).
 6. Good cases are kept. Bad ones are requested again with the exact errors, up to 3 attempts; the reasons are written to the log.
 7. After every request it saves `batch.json` and `report.json`. A stopped run resumes where it ended.
 
@@ -93,7 +97,7 @@ The code checks format, not quality. Read ~10–15 cases of every run on `review
 | Doc target boost (`--doc-boost`) | 1.3 | Gemma writes docs ~20–30% shorter than asked; asking for more lands inside 120–250 |
 | Thinking (`--thinking`) | off | 6× slower and no better (see experiments) |
 | Temperature | 0.7 | Variety comes from the topic bank, not randomness; higher temperature breaks more rules |
-| Run size | 128 now; 64 planned (8 per domain) | Each request lists the run's earlier cases; past ~100 cases it no longer fits the 12,288-token limit |
+| Run size | `--per-domain 8` (64) or default 16 (128) | Same-domain earlier summaries cap prompt growth at 7–15 lines so 128-case runs also fit `12,288` comfortably |
 
 ## Generation setup (college VM)
 - Model: google/gemma-4-31B-it, snapshot 842da3794eaa0b77d5f08bae87a17459d91ff475 (Apache 2.0)
@@ -118,10 +122,7 @@ One setting changed per row. Experiment runs (`run91`–`run93`) are not trainin
 - Estimate with the A2 settings, one request at a time: ~3.2 min per accepted case (1K ≈ 2–3 days). Running 2–4 requests in parallel should cut this; to be measured.
 
 ## Open items
-- Quality read of A2's cases (gate before the 1K stage).
-- Topic bank: the script assigns each case a sub-area + goal from `prompts/topics.json` and keeps a ledger across runs, so stories don't repeat (e.g. two water-damage cases in a row).
-- Cross-run check: new runs reject doc titles and companies that repeat any earlier run (checked in code, not sent to the model).
+- Pilot run (`run95`) with `batch_prompt_v4.md`, `topics.json`, same-domain filtering, and quote/history normalization; quality read of `review.html` (gate before the 1K stage).
+- Cross-run check: pass earlier runs' `batch.json` files via `--existing` so new runs reject doc titles and companies that repeat any earlier run (checked in code, not sent to the model).
 - Parallel requests (`--workers N`), after a benchmark of 1–4 at once.
-- `--per-domain 8` for runs of 64 (8 per domain = one cycle of the 8 styles).
-- Auto-fix `ש"ח` → `ש״ח` instead of rejecting the case (to decide).
 - ID clash: the 48 test cases use `ins_01` like the generated ones; the copy in `feasibility/` will be renamed to `ins_0_01` with an `orig_id` field.

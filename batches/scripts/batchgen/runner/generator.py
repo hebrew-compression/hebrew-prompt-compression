@@ -14,8 +14,10 @@ from collections.abc import Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from batchgen.cases.normalize import normalize_case
 from batchgen.cases.schedule import build_schedule, chunked, from_run_id, to_run_id
 from batchgen.cases.text import word_count
+from batchgen.cases.topics import TopicBank
 from batchgen.cases.validation import check_case, check_uniqueness, ordered_case
 from batchgen.llm.client import ChatClient
 from batchgen.llm.prompt_builder import build_request, make_messages
@@ -33,6 +35,7 @@ class RunConfig:
     """Settings for one generation run."""
     run: int
     chunk_size: int = 5
+    per_domain: int | None = None  # cases per domain (None uses DOMAINS default of 16)
     max_attempts: int = 3
     strict_lengths: bool = False
     length_tolerance: float = 0.10
@@ -59,10 +62,11 @@ def generate_dataset(
     cfg: RunConfig,
     *,
     existing: Sequence[dict] = (),
+    topics: TopicBank | None = None,
     count_tokens: TokenCounter | None = None,
 ) -> RunSummary:
     """Generate all cases of one run, chunk by chunk, checking, retrying and saving as it goes."""
-    full_schedule = build_schedule()
+    full_schedule = build_schedule(per_domain=cfg.per_domain, topics=topics, run=cfg.run)
     schedule = full_schedule
     if cfg.ids:
         wanted = set(cfg.ids)
@@ -119,7 +123,7 @@ def generate_dataset(
             label = f"{todo[0].id}..{todo[-1].id} attempt {attempt}"
 
             earlier = [accepted[s.id] for s in full_schedule if s.id in accepted]
-            request = build_request(todo, earlier, feedback, existing, cfg.doc_boost)
+            request = build_request(todo, earlier, feedback, doc_boost=cfg.doc_boost)
             messages = make_messages(system_prompt, request)
 
             max_tokens: int | None = cfg.budget.max_tokens
@@ -163,6 +167,9 @@ def generate_dataset(
                     feedback.append(f"{slot.id}: missing from your reply")
                     still_todo.append(slot)
                     continue
+                case, norm_notes = normalize_case(case)
+                if norm_notes:
+                    log.info("    %s: %s", slot.id, "; ".join(norm_notes))
                 result = check_case(case, slot, strict_lengths=cfg.strict_lengths, tolerance=cfg.length_tolerance)
                 if not result.errors:
                     result.errors += check_uniqueness(case, accepted, existing)
